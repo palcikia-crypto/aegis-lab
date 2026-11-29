@@ -1,19 +1,19 @@
 {
- "ts": "2026-11-29 07:00:38 UTC",
+ "ts": "2026-11-29 08:01:09 UTC",
  "ok": true,
- "latency_s": 5.7,
+ "latency_s": 10.0,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
  "thoughts": "Осмотрел состояние системы и результаты. Торговля идёт с незначительными убытками, последовательные потери вызвали паузу. Буду ставить эксперименты с вариантами параметров, чтобы найти оптимальные значения.",
  "params_applied": [
   {
    "param": "fee_edge_mult",
-   "value": 2.5,
-   "reason": "снижение комиссии для увеличения прибыли"
+   "value": 2.8,
+   "reason": "увеличить прибыльность"
   },
   {
    "param": "ttl_min",
-   "value": 420,
-   "reason": "уменьшение минимального времени жизни ордера"
+   "value": 480,
+   "reason": "уменьшить время ожидания"
   }
  ],
  "experiments": [
@@ -21,45 +21,43 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 70,
-   "wr": 22.9,
-   "pnl": -20.93
+   "trades": 82,
+   "wr": 34.1,
+   "pnl": -22.64
   },
   {
    "name": "exp1",
    "params": {
-    "fee_edge_mult": 2.5,
-    "ttl_min": 420,
-    "ttl_max": 780
+    "fee_edge_mult": 2.8,
+    "ttl_min": 480,
+    "ttl_max": 720
    },
    "score": -1000000000.0,
-   "trades": 88,
-   "wr": 25.0,
-   "pnl": -25.79
+   "trades": 84,
+   "wr": 27.4,
+   "pnl": -27.89
   },
   {
    "name": "exp2",
    "params": {
-    "atr_k": 0.7,
-    "vol_spike_min": 1.5,
-    "rr": 1.2
+    "atr_k": 0.9,
+    "vol_spike_min": 1.7
    },
    "score": -1000000000.0,
-   "trades": 47,
-   "wr": 25.5,
-   "pnl": -13.7
+   "trades": 111,
+   "wr": 33.3,
+   "pnl": -29.17
   },
   {
    "name": "exp3",
    "params": {
-    "max_concurrent": 2,
-    "risk_per_trade": 0.8,
-    "loss_streak_pause": 5
+    "risk_per_trade": 1.2,
+    "loss_streak_pause": 7
    },
    "score": -1000000000.0,
-   "trades": 68,
-   "wr": 29.4,
-   "pnl": -13.59
+   "trades": 82,
+   "wr": 34.1,
+   "pnl": -27.47
   }
  ],
  "experiment_applied": [],
