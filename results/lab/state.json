@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 2585,
+ "steps": 2586,
  "llm_used": 2,
  "llm_day": "20261129",
  "last_plan_ts": 1795913607845,
@@ -25,19 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "новый_вариант",
-   "params": {
-    "fee_edge_mult": 3.8,
-    "ttl_min": 420,
-    "atr_k": 1.1
-   },
-   "module": null,
-   "note": "Попробовать увеличить fee_edge_mult и уменьшить ttl_min, чтобы увеличить частоту трейдов",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
