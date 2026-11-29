@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-11-29 19:06 UTC",
-  "trades": 10,
-  "recorded_total": -6.533,
-  "real_total": -5.098,
-  "realism_bias": 1.435,
-  "avg_bias": 0.143,
+  "updated": "2026-11-29 19:12 UTC",
+  "trades": 12,
+  "recorded_total": -7.007,
+  "real_total": -5.747,
+  "realism_bias": 1.26,
+  "avg_bias": 0.105,
   "ambiguous": 0,
   "kind_mismatch": 0,
   "errors": 0
@@ -128,6 +128,30 @@
    "kind_real": "loss",
    "pnl_recorded": -1.1941,
    "pnl_real": -1.1091,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1795929231908",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "opened": "11-29 05:13",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.7488,
+   "pnl_real": -0.9236,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1795925632984",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "opened": "11-29 04:13",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.2749,
+   "pnl_real": 0.2749,
    "ambiguous": false,
    "match": true
   }
