@@ -1,14 +1,19 @@
 {
- "ts": "2026-11-29 13:11:40 UTC",
+ "ts": "2026-11-29 14:17:28 UTC",
  "ok": true,
- "latency_s": 4.4,
+ "latency_s": 5.7,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Текущая торговля показывает небольшой убыток, система временно приостановлена из-за последовательных убытков. Необходимо проанализировать результаты и найти причину убытков.",
+ "thoughts": "Система торгуется с незначительным убытком, необходимо проанализировать результаты бэктестов и оптимизации, а также проверить реалистичность сделок.",
  "params_applied": [
   {
    "param": "fee_edge_mult",
-   "value": 2.5,
-   "reason": "уменьшить комиссию за сделку"
+   "value": 2.8,
+   "reason": "Увеличить fee_edge_mult для снижения риска"
+  },
+  {
+   "param": "vol_spike_min",
+   "value": 1.5,
+   "reason": "Увеличить vol_spike_min для фильтрации слабых сигналов"
   }
  ],
  "experiments": [
@@ -16,35 +21,31 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 109,
+   "trades": 71,
    "wr": 23.9,
-   "pnl": -31.37
+   "pnl": -25.89
   },
   {
    "name": "exp1",
    "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.4,
-    "rr": 2.0,
-    "fee_edge_mult": 3.0
+    "fee_edge_mult": 2.8,
+    "vol_spike_min": 1.5
    },
    "score": -1000000000.0,
-   "trades": 36,
-   "wr": 25.0,
-   "pnl": -15.26
+   "trades": 83,
+   "wr": 21.7,
+   "pnl": -29.75
   },
   {
    "name": "exp2",
    "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.4,
-    "rr": 1.5,
-    "fee_edge_mult": 3.0
+    "atr_k": 0.9,
+    "rr": 1.8
    },
    "score": -1000000000.0,
-   "trades": 36,
-   "wr": 25.0,
-   "pnl": -16.03
+   "trades": 95,
+   "wr": 25.3,
+   "pnl": -26.99
   }
  ],
  "experiment_applied": [],
