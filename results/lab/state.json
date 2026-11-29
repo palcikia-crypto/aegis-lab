@@ -1,6 +1,6 @@
 {
- "phase": "evaluate",
- "steps": 2610,
+ "phase": "deep_scan",
+ "steps": 2611,
  "llm_used": 5,
  "llm_day": "20261129",
  "last_plan_ts": 1795922120110,
