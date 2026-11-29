@@ -1,19 +1,19 @@
 {
- "ts": "2026-11-29 04:59:54 UTC",
+ "ts": "2026-11-29 06:00:32 UTC",
  "ok": true,
- "latency_s": 5.4,
+ "latency_s": 8.2,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Система находится в небольшом убытке за день, последовательность убытков равна 1. Необходимо проанализировать параметры и экспериментировать с разными вариантами, чтобы найти оптимальные настройки.",
+ "thoughts": "Торговля идёт с незначительными убытками, последовательные потери вызвали паузу. Необходимо проанализировать результаты и найти причину убытков.",
  "params_applied": [
   {
-   "param": "fee_edge_mult",
-   "value": 3.2,
-   "reason": "увеличить fee_edge_mult для снижения количества сделок"
+   "param": "atr_k",
+   "value": 0.8,
+   "reason": "Уменьшить убытки"
   },
   {
-   "param": "ttl_min",
-   "value": 540,
-   "reason": "увеличить ttl_min для снижения количества сделок"
+   "param": "vol_spike_min",
+   "value": 1.6,
+   "reason": "Увеличить точность входов"
   }
  ],
  "experiments": [
@@ -21,45 +21,31 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 122,
-   "wr": 25.4,
-   "pnl": -30.02
+   "trades": 95,
+   "wr": 24.2,
+   "pnl": -26.46
   },
   {
    "name": "exp1",
    "params": {
-    "fee_edge_mult": 3.2,
-    "ttl_min": 540,
-    "ttl_max": 780
+    "atr_k": 0.8,
+    "vol_spike_min": 1.6
    },
    "score": -1000000000.0,
-   "trades": 88,
-   "wr": 19.3,
-   "pnl": -28.32
+   "trades": 70,
+   "wr": 22.9,
+   "pnl": -20.93
   },
   {
    "name": "exp2",
    "params": {
-    "max_concurrent": 2,
-    "risk_per_trade": 1.2,
-    "vol_spike_min": 1.6
+    "rr": 1.2,
+    "fee_edge_mult": 3.5
    },
    "score": -1000000000.0,
-   "trades": 106,
-   "wr": 23.6,
-   "pnl": -31.17
-  },
-  {
-   "name": "exp3",
-   "params": {
-    "atr_k": 1.0,
-    "rr": 1.8,
-    "spread_buffer": 0.0003
-   },
-   "score": -1000000000.0,
-   "trades": 90,
-   "wr": 27.8,
-   "pnl": -22.68
+   "trades": 82,
+   "wr": 26.8,
+   "pnl": -21.47
   }
  ],
  "experiment_applied": [],
