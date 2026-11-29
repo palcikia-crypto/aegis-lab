@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 2592,
- "llm_used": 2,
+ "phase": "evaluate",
+ "steps": 2593,
+ "llm_used": 3,
  "llm_day": "20261129",
- "last_plan_ts": 1795913607845,
+ "last_plan_ts": 1795916353446,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,18 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "test1",
+   "params": {
+    "risk_per_trade": 1.2,
+    "loss_streak_pause": 5
+   },
+   "module": null,
+   "note": "Попробовать увеличить риск на трейд и уменьшить паузу после серии проигрышных трейдов",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
