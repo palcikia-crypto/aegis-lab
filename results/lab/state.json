@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 2601,
+ "steps": 2602,
  "llm_used": 4,
  "llm_day": "20261129",
  "last_plan_ts": 1795919242923,
@@ -25,18 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "test1",
-   "params": {
-    "fee_edge_mult": 3.5,
-    "ttl_min": 480
-   },
-   "module": null,
-   "note": "Попробовать увеличить fee_edge_mult и уменьшить ttl_min для увеличения прибыли",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
