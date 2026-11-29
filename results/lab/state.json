@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 2678,
+ "steps": 2679,
  "llm_used": 6,
  "llm_day": "20261129",
  "last_plan_ts": 1795946960073,
@@ -25,15 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "retrain_ml",
-   "params": {},
-   "module": null,
-   "note": "Переобучить ML-гейт",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
