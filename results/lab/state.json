@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 2677,
- "llm_used": 5,
+ "phase": "evaluate",
+ "steps": 2678,
+ "llm_used": 6,
  "llm_day": "20261129",
- "last_plan_ts": 1795922120110,
+ "last_plan_ts": 1795946960073,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,22 +25,30 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "retrain_ml",
+   "params": {},
+   "module": null,
+   "note": "Переобучить ML-гейт",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
  "ckpts": 0,
  "pending": null,
  "triggers": {
-  "ml_shift": 1795344718084,
+  "ml_shift": 1795946960034,
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1795377598196
  },
- "ml_seen_ts": 1795780174405,
- "ml_last_auc": 0.549,
+ "ml_seen_ts": 1795946491814,
+ "ml_last_auc": 0.487,
  "patterns_seen_ts": "2026-11-28 15:35 UTC",
  "hunt_clean": 2,
- "last_escalation": null,
+ "last_escalation": "ml_shift",
  "deep_scan": {
   "ts": "2026-11-28 12:25 UTC",
   "days": 90,
