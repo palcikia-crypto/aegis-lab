@@ -1,68 +1,103 @@
 {
- "equity": 890.1068073357199,
+ "equity": 893.6861030629466,
  "day_key": 20786,
- "day_start_equity": 890.1068073357199,
- "consec_losses": 0,
- "paused_until": 1795790280000,
+ "day_start_equity": 893.6994858261633,
+ "consec_losses": 1,
+ "paused_until": 1795970040000,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SOXLUSDT-1795976940000",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "entry": 38.76,
+   "dist": 0.209714,
+   "rr": 1.5,
+   "tp": 39.074571,
+   "sl": 38.550286,
+   "qty": 4.292,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1795976940000,
+   "expires_ts": 1795977840000,
+   "status": "open",
+   "source": "sim",
+   "strategy": "trend_follow",
+   "regime": "trend_up",
+   "features": {
+    "close": 38.76,
+    "ema_fast": 38.674667,
+    "ema_slow": 38.637922,
+    "momentum": 0.12,
+    "vol_spike": 2.249,
+    "atr15": 0.262143,
+    "rsi14": 58.57,
+    "bb_z": 1.478,
+    "don_hi": 38.85,
+    "don_lo": 37.33,
+    "adx15": 46.83,
+    "atr_pct": 0.766,
+    "ts": 1795976940000
+   }
+  }
+ ],
  "adapt": {
   "baseline|trend_down": {
-   "n": 56,
-   "ewma": -0.4599,
-   "blocked": 16
-  },
-  "baseline|trend_up": {
-   "n": 20,
-   "ewma": -0.4445,
-   "blocked": 30
-  },
-  "trend_follow|trend_down": {
-   "n": 124,
-   "ewma": -0.4371,
-   "blocked": 15
-  },
-  "trend_follow|trend_up": {
    "n": 43,
-   "ewma": -0.4042,
-   "blocked": 34
+   "ewma": -0.514,
+   "blocked": 28
   },
   "baseline|range": {
-   "n": 72,
-   "ewma": -0.3819,
-   "blocked": 30
+   "n": 71,
+   "ewma": -0.5232,
+   "blocked": 2
+  },
+  "baseline|trend_up": {
+   "n": 48,
+   "ewma": -0.4385,
+   "blocked": 3
   },
   "mean_reversion|range": {
-   "n": 23,
-   "ewma": -0.4783,
-   "blocked": 14
+   "n": 16,
+   "ewma": -0.4092,
+   "blocked": 22
+  },
+  "trend_follow|trend_down": {
+   "n": 120,
+   "ewma": -0.4626,
+   "blocked": 24
+  },
+  "trend_follow|trend_up": {
+   "n": 84,
+   "ewma": -0.1025,
+   "blocked": 3
   },
   "baseline|volatile": {
-   "n": 13,
-   "ewma": -0.5152,
-   "blocked": 15
+   "n": 34,
+   "ewma": -0.6417,
+   "blocked": 1
   },
   "breakout|volatile": {
-   "n": 26,
-   "ewma": -0.506,
-   "blocked": 5
+   "n": 19,
+   "ewma": -0.4691,
+   "blocked": 32
   },
   "breakout|trend_down": {
-   "n": 29,
-   "ewma": -0.5706,
-   "blocked": 27
+   "n": 22,
+   "ewma": -0.6884,
+   "blocked": 23
   },
   "breakout|trend_up": {
-   "n": 20,
-   "ewma": -0.4699,
-   "blocked": 12
+   "n": 17,
+   "ewma": -0.4108,
+   "blocked": 6
   }
  },
  "stats": {
-  "trades": 426,
-  "wins": 133,
-  "losses": 293,
-  "pnl": -109.8931926642805
+  "trades": 474,
+  "wins": 157,
+  "losses": 317,
+  "pnl": -106.31389693705438
  },
- "updated": 1795951644654
+ "updated": 1795977775217
 }
