@@ -1,6 +1,6 @@
 {
  "phase": "cooldown",
- "steps": 2814,
+ "steps": 2815,
  "llm_used": 6,
  "llm_day": "20261129",
  "last_plan_ts": 1795946960073,
