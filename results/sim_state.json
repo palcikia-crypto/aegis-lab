@@ -1,68 +1,68 @@
 {
- "equity": 874.0325034270172,
+ "equity": 868.7543137146308,
  "day_key": 20787,
- "day_start_equity": 874.0325034270172,
- "consec_losses": 3,
- "paused_until": 1795954500000,
+ "day_start_equity": 869.1692745698894,
+ "consec_losses": 0,
+ "paused_until": 1795832400000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
-  "baseline|trend_up": {
-   "n": 158,
-   "ewma": -0.6223,
-   "blocked": 36
-  },
-  "trend_follow|trend_up": {
-   "n": 41,
-   "ewma": -0.3855,
-   "blocked": 38
+  "baseline|range": {
+   "n": 167,
+   "ewma": -0.4087,
+   "blocked": 27
   },
   "baseline|trend_down": {
-   "n": 213,
-   "ewma": -0.5318,
-   "blocked": 24
+   "n": 93,
+   "ewma": -0.2761,
+   "blocked": 0
+  },
+  "baseline|trend_up": {
+   "n": 180,
+   "ewma": -0.3663,
+   "blocked": 15
   },
   "baseline|volatile": {
-   "n": 32,
-   "ewma": -0.4556,
-   "blocked": 1
-  },
-  "baseline|range": {
-   "n": 113,
-   "ewma": -0.3753,
-   "blocked": 1
+   "n": 48,
+   "ewma": -0.583,
+   "blocked": 22
   },
   "trend_follow|trend_down": {
-   "n": 75,
-   "ewma": -0.46,
-   "blocked": 12
-  },
-  "breakout|volatile": {
-   "n": 11,
-   "ewma": -0.3531,
-   "blocked": 37
-  },
-  "breakout|trend_down": {
-   "n": 14,
-   "ewma": -0.5422,
+   "n": 84,
+   "ewma": -0.6346,
    "blocked": 23
   },
+  "trend_follow|trend_up": {
+   "n": 72,
+   "ewma": -0.5503,
+   "blocked": 1
+  },
+  "breakout|volatile": {
+   "n": 22,
+   "ewma": -0.3946,
+   "blocked": 27
+  },
+  "breakout|trend_down": {
+   "n": 15,
+   "ewma": -0.4451,
+   "blocked": 29
+  },
   "breakout|trend_up": {
-   "n": 17,
-   "ewma": -0.4897,
-   "blocked": 20
+   "n": 16,
+   "ewma": -0.3523,
+   "blocked": 27
   },
   "mean_reversion|range": {
-   "n": 21,
-   "ewma": -0.4129,
-   "blocked": 36
+   "n": 22,
+   "ewma": -0.5383,
+   "blocked": 12
   }
  },
  "stats": {
-  "trades": 695,
-  "wins": 261,
-  "losses": 434,
-  "pnl": -125.96749657298338
+  "trades": 719,
+  "wins": 265,
+  "losses": 454,
+  "pnl": -131.24568628536977
  },
- "updated": 1795999440296
+ "updated": 1796042670201
 }
