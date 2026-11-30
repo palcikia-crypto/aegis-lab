@@ -1,9 +1,9 @@
 {
- "phase": "cooldown",
- "steps": 2834,
- "llm_used": 1,
+ "phase": "evaluate",
+ "steps": 2835,
+ "llm_used": 2,
  "llm_day": "20261130",
- "last_plan_ts": 1795996938536,
+ "last_plan_ts": 1795999708672,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,24 +25,35 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_adjust",
+   "params": {
+    "risk_per_trade": 0.8,
+    "loss_streak_pause": 5
+   },
+   "module": null,
+   "note": "Попробовать уменьшить риск на сделку и паузу после серии проигрышей",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
  "ckpts": 0,
  "pending": null,
  "triggers": {
-  "ml_shift": 1795946960034,
+  "ml_shift": 1795999708633,
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1795980191092,
   "ml_weak": 1795951883450,
   "realism_mismatch": 1795994240728
  },
- "ml_seen_ts": 1795977775550,
- "ml_last_auc": 0.503,
+ "ml_seen_ts": 1795999440758,
+ "ml_last_auc": 0.57,
  "patterns_seen_ts": "2026-11-29 22:24 UTC",
  "hunt_clean": 1,
- "last_escalation": null,
+ "last_escalation": "ml_shift",
  "deep_scan": {
   "ts": "2026-11-29 19:12 UTC",
   "days": 90,
