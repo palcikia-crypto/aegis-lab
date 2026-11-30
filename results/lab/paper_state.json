@@ -1,118 +1,15 @@
 {
- "equity": 967.2485673417357,
+ "equity": 965.7431747819429,
  "day_key": 20787,
  "day_start_equity": 968.1155232004962,
- "consec_losses": 0,
+ "consec_losses": 3,
  "paused_until": 1795212127412,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOXLUSDT-1796074899667",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 39.3,
-   "dist": 0.437143,
-   "rr": 1.5,
-   "tp": 38.644286,
-   "sl": 39.737143,
-   "qty": 2.17,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796074899667,
-   "expires_ts": 1796075619667,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 39.3,
-    "ema_fast": 39.415556,
-    "ema_slow": 39.500866,
-    "momentum": -0.16,
-    "vol_spike": 1.837,
-    "atr15": 0.546429,
-    "rsi14": 20.37,
-    "bb_z": -2.234,
-    "don_hi": 41.46,
-    "don_lo": 39.0,
-    "adx15": null,
-    "atr_pct": 0.0,
-    "ts": 1796074800000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796074899667",
-   "symbol": "SNDKUSDT",
-   "side": "short",
-   "entry": 88.89,
-   "dist": 0.646857,
-   "rr": 1.5,
-   "tp": 87.919714,
-   "sl": 89.536857,
-   "qty": 1.428,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796074899667,
-   "expires_ts": 1796075619667,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 88.89,
-    "ema_fast": 89.018,
-    "ema_slow": 89.292165,
-    "momentum": -0.3,
-    "vol_spike": 1.588,
-    "atr15": 0.808571,
-    "rsi14": 20.0,
-    "bb_z": -1.437,
-    "don_hi": 91.53,
-    "don_lo": 88.97,
-    "adx15": null,
-    "atr_pct": 0.421,
-    "ts": 1796074800000
-   }
-  },
-  {
-   "id": "NVDAUSDT-1796074899667",
-   "symbol": "NVDAUSDT",
-   "side": "short",
-   "entry": 151.45,
-   "dist": 0.672,
-   "rr": 1.5,
-   "tp": 150.442,
-   "sl": 152.122,
-   "qty": 1.31,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796074899667,
-   "expires_ts": 1796075619667,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 151.45,
-    "ema_fast": 151.632222,
-    "ema_slow": 151.915801,
-    "momentum": -0.56,
-    "vol_spike": 2.398,
-    "atr15": 0.84,
-    "rsi14": 17.86,
-    "bb_z": -1.611,
-    "don_hi": 153.68,
-    "don_lo": 150.05,
-    "adx15": null,
-    "atr_pct": 0.579,
-    "ts": 1796074800000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 43,
-   "ewma": -0.2209,
+   "n": 46,
+   "ewma": -0.3306,
    "blocked": 0
   },
   "baseline|volatile": {
@@ -132,10 +29,10 @@
   }
  },
  "stats": {
-  "trades": 109,
+  "trades": 112,
   "wins": 42,
-  "losses": 67,
-  "pnl": -32.75143265826467
+  "losses": 70,
+  "pnl": -34.25682521805745
  },
- "updated": 1796075601148
+ "updated": 1796075954824
 }
