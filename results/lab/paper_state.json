@@ -25,7 +25,7 @@
   "mean_reversion|range": {
    "n": 25,
    "ewma": -0.4246,
-   "blocked": 32
+   "blocked": 33
   }
  },
  "stats": {
@@ -34,5 +34,5 @@
   "losses": 67,
   "pnl": -32.75143265826467
  },
- "updated": 1796074165471
+ "updated": 1796074531825
 }
