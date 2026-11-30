@@ -1,7 +1,7 @@
 {
  "equity": 968.1155232004962,
- "day_key": 20786,
- "day_start_equity": 969.6924355291995,
+ "day_key": 20787,
+ "day_start_equity": 968.1155232004962,
  "consec_losses": 2,
  "paused_until": 1795212127412,
  "halted_until": 0,
@@ -10,7 +10,7 @@
   "baseline|range": {
    "n": 40,
    "ewma": -0.467,
-   "blocked": 10
+   "blocked": 11
   },
   "baseline|volatile": {
    "n": 30,
@@ -34,5 +34,5 @@
   "losses": 65,
   "pnl": -31.884476799504125
  },
- "updated": 1795996648588
+ "updated": 1795996933023
 }
