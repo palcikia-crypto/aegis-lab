@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 2840,
- "llm_used": 2,
+ "phase": "evaluate",
+ "steps": 2841,
+ "llm_used": 3,
  "llm_day": "20261130",
- "last_plan_ts": 1795999708672,
+ "last_plan_ts": 1796001574065,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,26 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "проверка_fee_edge_mult",
+   "params": {
+    "fee_edge_mult": 2.8
+   },
+   "module": null,
+   "note": "Проверка увеличения fee_edge_mult на 0.3",
+   "rejected": []
+  },
+  {
+   "name": "проверка_ttl_min",
+   "params": {
+    "ttl_min": 420
+   },
+   "module": null,
+   "note": "Проверка увеличения ttl_min на 120",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
@@ -36,13 +55,13 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1795980191092,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1795994240728
+  "realism_mismatch": 1796001574032
  },
  "ml_seen_ts": 1795999440758,
  "ml_last_auc": 0.57,
  "patterns_seen_ts": "2026-11-29 22:24 UTC",
  "hunt_clean": 1,
- "last_escalation": "ml_shift",
+ "last_escalation": "realism_mismatch",
  "deep_scan": {
   "ts": "2026-11-29 19:12 UTC",
   "days": 90,
