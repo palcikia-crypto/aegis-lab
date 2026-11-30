@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 2988,
+ "steps": 2989,
  "llm_used": 6,
  "llm_day": "20261130",
  "last_plan_ts": 1796009066776,
@@ -50,7 +50,7 @@
    "note": "охота: пробой сжатого Donchian-канала"
   }
  ],
- "q_idx": 0,
+ "q_idx": 1,
  "best": null,
  "promoted": [],
  "ckpts": 0,
@@ -58,14 +58,14 @@
  "triggers": {
   "ml_shift": 1796042881315,
   "lab_paper_drift": 1795317820514,
-  "hunt_sterile": 1795980191092,
+  "hunt_sterile": 1796053200059,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796045700880
+  "realism_mismatch": 1796053200059
  },
  "ml_seen_ts": 1796042670793,
  "ml_last_auc": 0.533,
- "patterns_seen_ts": "2026-11-30 12:31 UTC",
- "hunt_clean": 2,
+ "patterns_seen_ts": "2026-11-30 15:35 UTC",
+ "hunt_clean": 0,
  "last_escalation": "realism_mismatch",
  "deep_scan": {
   "ts": "2026-11-30 12:25 UTC",
