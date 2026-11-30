@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 2848,
- "llm_used": 3,
+ "phase": "evaluate",
+ "steps": 2849,
+ "llm_used": 4,
  "llm_day": "20261130",
- "last_plan_ts": 1796001574065,
+ "last_plan_ts": 1796004480391,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,19 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "test1",
+   "params": {
+    "fee_edge_mult": 3.2,
+    "ttl_min": 420,
+    "risk_per_trade": 1.2
+   },
+   "module": null,
+   "note": "Проверка влияния изменения fee_edge_mult, ttl_min и risk_per_trade на результаты системы",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
@@ -42,7 +54,7 @@
  "ml_last_auc": 0.57,
  "patterns_seen_ts": "2026-11-29 22:24 UTC",
  "hunt_clean": 1,
- "last_escalation": "realism_mismatch",
+ "last_escalation": null,
  "deep_scan": {
   "ts": "2026-11-29 19:12 UTC",
   "days": 90,
