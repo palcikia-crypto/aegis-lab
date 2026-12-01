@@ -10,7 +10,7 @@
   "baseline|range": {
    "n": 103,
    "ewma": -0.4314,
-   "blocked": 15
+   "blocked": 16
   },
   "baseline|volatile": {
    "n": 31,
@@ -25,7 +25,7 @@
   "mean_reversion|range": {
    "n": 25,
    "ewma": -0.4246,
-   "blocked": 36
+   "blocked": 37
   }
  },
  "stats": {
@@ -34,5 +34,5 @@
   "losses": 102,
   "pnl": -34.840060876347714
  },
- "updated": 1796157930286
+ "updated": 1796158284435
 }
