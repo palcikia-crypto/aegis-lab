@@ -60,7 +60,7 @@ jobs:
     name: Deploy ${{ inputs.project_name }} to Cloudflare Pages
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
       actions: read
     env:
       CF_API: https://api.cloudflare.com/client/v4
