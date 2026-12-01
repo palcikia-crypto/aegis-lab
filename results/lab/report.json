@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-01 09:41 UTC",
+ "ts": "2026-12-01 09:47 UTC",
  "phase": "deep_scan",
- "steps": 3173,
+ "steps": 3174,
  "llm_used_today": 6,
  "llm_day_limit": 6,
  "queue_left": 0,
@@ -31,15 +31,15 @@
   "trades_best": null
  },
  "paper": {
-  "equity": 968.58,
-  "trades": 146,
-  "wins": 58,
-  "pnl": -31.42,
-  "open": 3,
+  "equity": 968.53,
+  "trades": 148,
+  "wins": 59,
+  "pnl": -31.47,
+  "open": 1,
   "active_pack": null
  },
  "paper_realcheck": {
-  "updated": "2026-12-01 09:40 UTC",
+  "updated": "2026-12-01 09:46 UTC",
   "trades": 14,
   "real_total": -8.181,
   "recorded_total": -9.193,
