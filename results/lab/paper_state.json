@@ -1,84 +1,15 @@
 {
- "equity": 967.5783524691853,
+ "equity": 966.3818046190634,
  "day_key": 20788,
  "day_start_equity": 965.3839184720987,
- "consec_losses": 1,
+ "consec_losses": 3,
  "paused_until": 1796083284086,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "BTCUSDT-1796088702405",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "entry": 59299.0,
-   "dist": 227.502857,
-   "rr": 1.5,
-   "tp": 58957.745714,
-   "sl": 59526.502857,
-   "qty": 0.003,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796088702405,
-   "expires_ts": 1796089422405,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 59299.0,
-    "ema_fast": 59329.515556,
-    "ema_slow": 59375.532468,
-    "momentum": -53.0,
-    "vol_spike": 3.294,
-    "atr15": 284.378571,
-    "rsi14": 28.92,
-    "bb_z": -1.296,
-    "don_hi": 59787.0,
-    "don_lo": 57971.4,
-    "adx15": null,
-    "atr_pct": 0.0,
-    "ts": 1796088600000
-   }
-  },
-  {
-   "id": "ETHUSDT-1796088702405",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "entry": 1656.69,
-   "dist": 6.795429,
-   "rr": 1.5,
-   "tp": 1646.496857,
-   "sl": 1663.485429,
-   "qty": 0.12,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796088702405,
-   "expires_ts": 1796089422405,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 1656.69,
-    "ema_fast": 1657.569111,
-    "ema_slow": 1659.144113,
-    "momentum": -1.12,
-    "vol_spike": 4.503,
-    "atr15": 8.494286,
-    "rsi14": 30.83,
-    "bb_z": -1.145,
-    "don_hi": 1673.62,
-    "don_lo": 1621.66,
-    "adx15": null,
-    "atr_pct": 0.0,
-    "ts": 1796088600000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 58,
-   "ewma": 0.1963,
+   "n": 60,
+   "ewma": -0.0245,
    "blocked": 0
   },
   "baseline|volatile": {
@@ -98,10 +29,10 @@
   }
  },
  "stats": {
-  "trades": 124,
+  "trades": 126,
   "wins": 47,
-  "losses": 77,
-  "pnl": -32.421647530815
+  "losses": 79,
+  "pnl": -33.61819538093699
  },
- "updated": 1796089188574
+ "updated": 1796089473515
 }

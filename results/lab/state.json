@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3093,
+ "steps": 3094,
  "llm_used": 3,
  "llm_day": "20261201",
  "last_plan_ts": 1796089192678,
@@ -25,20 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "попытка_улучшить_ML",
-   "params": {
-    "fee_edge_mult": 2.2
-   },
-   "module": {
-    "name": "ml_filter",
-    "error": "не исполняется: __import__ not found"
-   },
-   "note": "Попробовать улучшить модель ML",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
