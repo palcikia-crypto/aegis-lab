@@ -5,7 +5,76 @@
  "consec_losses": 1,
  "paused_until": 1796103274479,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SOXLUSDT-1796126649567",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "entry": 43.33,
+   "dist": 0.487429,
+   "rr": 1.5,
+   "tp": 42.598857,
+   "sl": 43.817429,
+   "qty": 1.947,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796126649567,
+   "expires_ts": 1796127369567,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 43.33,
+    "ema_fast": 43.355778,
+    "ema_slow": 43.507922,
+    "momentum": -0.06,
+    "vol_spike": 1.747,
+    "atr15": 0.609286,
+    "rsi14": 32.58,
+    "bb_z": -0.888,
+    "don_hi": 43.9,
+    "don_lo": 39.55,
+    "adx15": null,
+    "atr_pct": 0.0,
+    "ts": 1796126460000
+   }
+  },
+  {
+   "id": "NVDAUSDT-1796126649567",
+   "symbol": "NVDAUSDT",
+   "side": "short",
+   "entry": 158.61,
+   "dist": 1.08,
+   "rr": 1.5,
+   "tp": 156.99,
+   "sl": 159.69,
+   "qty": 0.85,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796126649567,
+   "expires_ts": 1796127369567,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 158.61,
+    "ema_fast": 159.084667,
+    "ema_slow": 159.592251,
+    "momentum": -0.73,
+    "vol_spike": 2.367,
+    "atr15": 1.35,
+    "rsi14": 17.95,
+    "bb_z": -1.763,
+    "don_hi": 160.92,
+    "don_lo": 151.79,
+    "adx15": null,
+    "atr_pct": 0.421,
+    "ts": 1796126460000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 91,
@@ -34,5 +103,5 @@
   "losses": 93,
   "pnl": -30.372759975570414
  },
- "updated": 1796126158215
+ "updated": 1796126649567
 }
