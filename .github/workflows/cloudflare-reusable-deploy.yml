@@ -126,7 +126,7 @@ jobs:
                        '{ "ADMIN": {type:"plain_text", value:$admin},
                           "PROXYIP": {type:"plain_text", value:$proxyip},
                           "KEY": {type:"plain_text", value:$key} }
-                       + (if $uuid != "" then { "UUID": {type:"plain_text", value:$uuid} } else {} end))')
+                       + (if $uuid != "" then { "UUID": {type:"plain_text", value:$uuid} } else {} end)')
           PAYLOAD=$(jq -n --argjson base "$EXISTING_ENV" --argjson envs "$ENVS" \
                          --arg kv "${{ steps.kv.outputs.kv_id }}" \
                          '{deployment_configs:{production:{
