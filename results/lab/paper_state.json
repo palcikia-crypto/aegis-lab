@@ -1,84 +1,15 @@
 {
- "equity": 969.9894840019334,
+ "equity": 969.62724002443,
  "day_key": 20788,
  "day_start_equity": 965.3839184720987,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796103274479,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SNDKUSDT-1796124730825",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 91.9,
-   "dist": 0.619429,
-   "rr": 1.5,
-   "tp": 92.829143,
-   "sl": 91.280571,
-   "qty": 1.482,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796124730825,
-   "expires_ts": 1796125450825,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 91.9,
-    "ema_fast": 91.675111,
-    "ema_slow": 91.630303,
-    "momentum": 0.28,
-    "vol_spike": 1.642,
-    "atr15": 0.774286,
-    "rsi14": 56.91,
-    "bb_z": 1.976,
-    "don_hi": 92.13,
-    "don_lo": 87.95,
-    "adx15": null,
-    "atr_pct": 0.0,
-    "ts": 1796124660000
-   }
-  },
-  {
-   "id": "NVDAUSDT-1796125076815",
-   "symbol": "NVDAUSDT",
-   "side": "long",
-   "entry": 160.63,
-   "dist": 0.974286,
-   "rr": 1.5,
-   "tp": 162.091429,
-   "sl": 159.655714,
-   "qty": 0.934,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796125076815,
-   "expires_ts": 1796125796815,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 160.63,
-    "ema_fast": 160.027333,
-    "ema_slow": 159.432597,
-    "momentum": 0.99,
-    "vol_spike": 1.353,
-    "atr15": 1.217857,
-    "rsi14": 82.62,
-    "bb_z": 2.093,
-    "don_hi": 159.91,
-    "don_lo": 151.59,
-    "adx15": null,
-    "atr_pct": 0.789,
-    "ts": 1796124960000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 89,
-   "ewma": 0.2557,
+   "n": 91,
+   "ewma": 0.1134,
    "blocked": 0
   },
   "baseline|volatile": {
@@ -98,10 +29,10 @@
   }
  },
  "stats": {
-  "trades": 155,
-  "wins": 63,
-  "losses": 92,
-  "pnl": -30.010515998067024
+  "trades": 157,
+  "wins": 64,
+  "losses": 93,
+  "pnl": -30.372759975570414
  },
- "updated": 1796125423998
+ "updated": 1796125790088
 }
