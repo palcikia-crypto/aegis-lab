@@ -73,6 +73,40 @@
     "atr_pct": 0.0,
     "ts": 1796124660000
    }
+  },
+  {
+   "id": "NVDAUSDT-1796125076815",
+   "symbol": "NVDAUSDT",
+   "side": "long",
+   "entry": 160.63,
+   "dist": 0.974286,
+   "rr": 1.5,
+   "tp": 162.091429,
+   "sl": 159.655714,
+   "qty": 0.934,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796125076815,
+   "expires_ts": 1796125796815,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 160.63,
+    "ema_fast": 160.027333,
+    "ema_slow": 159.432597,
+    "momentum": 0.99,
+    "vol_spike": 1.353,
+    "atr15": 1.217857,
+    "rsi14": 82.62,
+    "bb_z": 2.093,
+    "don_hi": 159.91,
+    "don_lo": 151.59,
+    "adx15": null,
+    "atr_pct": 0.789,
+    "ts": 1796124960000
+   }
   }
  ],
  "adapt": {
@@ -103,5 +137,5 @@
   "losses": 92,
   "pnl": -31.306877288187025
  },
- "updated": 1796124730825
+ "updated": 1796125076815
 }
