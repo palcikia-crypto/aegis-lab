@@ -190,6 +190,8 @@ jobs:
           fi
           if [ -z "$ZONE_ID" ]; then
             echo "::error::ZONES_DIAG $(echo "$ZQ" | head -c 300)"
+            ZL=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" "$CF_API/zones?per_page=50" | jq -r '[.result[]?.name] | join(",")')
+            echo "::error::ZONES_LIST $ZL"
             echo "::error::Zone $ZONE_NAME not found via API. Check: 1) zone added in Cloudflare dashboard, 2) NS delegation (ClouDNS -> Cloudflare) and zone status Active, 3) API token has Zone:Read + DNS:Edit permissions."
             exit 1
           fi
