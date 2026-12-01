@@ -1,4 +1,4 @@
-name: Deploy Edge VPN (EdgeTunnel -> Cloudflare Pages)
+name: Deploy Edge VPN (EdgeTunnel -> Cloudflare Workers)
 
 on:
   workflow_dispatch:
