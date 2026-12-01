@@ -5,7 +5,76 @@
  "consec_losses": 0,
  "paused_until": 1796103274479,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SOXLUSDT-1796117327301",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "entry": 41.18,
+   "dist": 0.487429,
+   "rr": 1.5,
+   "tp": 41.911143,
+   "sl": 40.692571,
+   "qty": 1.952,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796117327301,
+   "expires_ts": 1796118047301,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 41.18,
+    "ema_fast": 40.964889,
+    "ema_slow": 40.9129,
+    "momentum": 0.24,
+    "vol_spike": 1.762,
+    "atr15": 0.609286,
+    "rsi14": 66.18,
+    "bb_z": 2.467,
+    "don_hi": 41.74,
+    "don_lo": 39.06,
+    "adx15": null,
+    "atr_pct": 0.368,
+    "ts": 1796117220000
+   }
+  },
+  {
+   "id": "SNDKUSDT-1796117327301",
+   "symbol": "SNDKUSDT",
+   "side": "long",
+   "entry": 89.84,
+   "dist": 0.562857,
+   "rr": 1.5,
+   "tp": 90.684286,
+   "sl": 89.277143,
+   "qty": 1.621,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796117327301,
+   "expires_ts": 1796118047301,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 89.84,
+    "ema_fast": 89.407111,
+    "ema_slow": 89.307532,
+    "momentum": 0.57,
+    "vol_spike": 4.193,
+    "atr15": 0.703571,
+    "rsi14": 73.17,
+    "bb_z": 3.333,
+    "don_hi": 91.58,
+    "don_lo": 87.95,
+    "adx15": null,
+    "atr_pct": 0.789,
+    "ts": 1796117220000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 80,
@@ -34,5 +103,5 @@
   "losses": 88,
   "pnl": -31.423350750805586
  },
- "updated": 1796116959153
+ "updated": 1796117327301
 }
