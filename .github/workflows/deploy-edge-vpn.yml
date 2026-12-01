@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'edge-tunnel/**'
+      - 'edge-tunnel/EDGETUNNEL.ref'
       - '.github/workflows/deploy-edge-vpn.yml'
       - '.github/workflows/cloudflare-reusable-deploy.yml'
 
