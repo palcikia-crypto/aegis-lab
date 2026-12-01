@@ -114,6 +114,7 @@ jobs:
             echo 'name = "${{ inputs.project_name }}"'
             echo 'main = "${{ github.workspace }}/${{ inputs.source_dir }}/_worker.js"'
             echo 'compatibility_date = "2024-09-23"'
+            echo 'compatibility_flags = ["nodejs_compat"]'
             echo 'workers_dev = true'
             echo '[[kv_namespaces]]'
             echo 'binding = "KV"'
@@ -146,6 +147,7 @@ jobs:
 
       - name: Custom domain (DNS + Workers route)
         id: domain
+        continue-on-error: true
         if: ${{ inputs.custom_subdomain != '' }}
         env:
           SUB: ${{ inputs.custom_subdomain }}
@@ -188,6 +190,31 @@ jobs:
               "$CF_API/zones/$ZONE_ID/workers/routes" --data "$RBODY" | jq '{success, errors}'
           fi
 
+      - name: Diagnose (tail worker exceptions)
+        if: always()
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SUB: ${{ inputs.custom_subdomain }}
+        run: |
+          set -uo pipefail
+          SUBD=$(curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | jq -r '.result.subdomain // empty')
+          URL1="https://$PROJ.${SUBD:-workers.dev}/"
+          (npx --yes wrangler@3 tail "$PROJ" --format json > /tmp/tail.log 2>&1) &
+          TAIL_PID=$!
+          sleep 8
+          curl -s -o /dev/null -m 10 "$URL1" || true
+          if [ -n "$SUB" ]; then curl -s -o /dev/null -m 10 "https://$SUB/" || true; fi
+          sleep 8
+          kill $TAIL_PID 2>/dev/null || true
+          EXCEPTIONS=$(grep -i "exception\|Error 1101\|\"exceptions\"" /tmp/tail.log | head -c 600 || true)
+          if [ -n "$EXCEPTIONS" ]; then
+            echo "::error::TAIL_DIAG $(echo "$EXCEPTIONS" | tr "\n" " " | head -c 600)"
+          else
+            echo "No exceptions captured by tail"
+          fi
+          exit 0
       - name: Summary
         env:
           SUB: ${{ inputs.custom_subdomain }}
