@@ -190,38 +190,36 @@ jobs:
               "$CF_API/zones/$ZONE_ID/workers/routes" --data "$RBODY" | jq '{success, errors}'
           fi
 
-      - name: Diagnose (local wrangler dev)
+      - name: Diagnose (test workers + tail)
         if: always()
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -uo pipefail
           SRC="${{ inputs.source_dir }}"
-          WS="${{ github.workspace }}"
-          {
-            echo 'name = "edt-local"'
-            echo "main = \"$WS/$SRC/_worker.js\""
-            echo 'compatibility_date = "2024-09-23"'
-            echo 'compatibility_flags = ["nodejs_compat"]'
-            echo '[vars]'
-            echo 'UUID = "f30d23f3-92c3-4147-86de-b76f36f718ed"'
-            echo 'PROXYIP = "proxyip.cmliussss.net:443"'
-            echo 'ADMIN = "localtest"'
-            echo '[[kv_namespaces]]'
-            echo 'binding = "KV"'
-            echo 'id = "local_dev_kv"'
-          } > /tmp/mf-wrangler.toml
-          (npx --yes wrangler@3 dev -c /tmp/mf-wrangler.toml --port 8787 > /tmp/mf.log 2>&1) &
-          MF_PID=$!
-          for W in $(seq 1 30); do
-            grep -q "Ready on\|http://127.0.0.1:8787" /tmp/mf.log 2>/dev/null && break
+          echo 'export default { async fetch() { return new Response("ok-test"); } }' > /tmp/test.js
+          printf 'name = "edge-vpn-test"\nmain = "/tmp/test.js"\ncompatibility_date = "2024-09-23"\n' > /tmp/t1.toml
+          OUT1=$(npx --yes wrangler@3 deploy -c /tmp/t1.toml 2>&1) || true
+          echo "::error::TEST1_DEPLOY $(echo "$OUT1" | tail -c 250 | tr "\n" " ")"
+          sleep 4
+          R1=$(curl -s -m 8 -o /tmp/r1.txt -w "%{http_code}" https://edge-vpn-test.apigemenipp.workers.dev/ || true)
+          echo "::error::TEST1_RESP status=$R1 body=$(head -c 120 /tmp/r1.txt 2>/dev/null | tr "\n" " ")"
+          printf 'name = "edge-vpn-test"\nmain = "'"$SRC"/_worker.js'"\ncompatibility_date = "2024-09-23"\ncompatibility_flags = ["nodejs_compat"]\n' > /tmp/t2.toml
+          OUT2=$(npx --yes wrangler@3 deploy -c /tmp/t2.toml 2>&1) || true
+          echo "::error::TEST2_DEPLOY $(echo "$OUT2" | tail -c 250 | tr "\n" " ")"
+          (npx --yes wrangler@3 tail edge-fast-vpn --format pretty > /tmp/tail.log 2>&1) &
+          TAIL_PID=$!
+          for W in $(seq 1 40); do
+            grep -q "waiting for requests" /tmp/tail.log 2>/dev/null && break
             sleep 2
           done
-          curl -s -m 5 -o /tmp/resp.txt http://127.0.0.1:8787/ || true
           sleep 2
-          kill $MF_PID 2>/dev/null || true
-          sleep 1
-          echo "LOCAL RESP: $(head -c 250 /tmp/resp.txt 2>/dev/null | tr "\n" " ")"
-          echo "::error::MF_LOG $(grep -A3 -i "exception\|error\|ReferenceError\|TypeError" /tmp/mf.log | head -c 1000 | tr "\n" " ")"
-          echo "::error::MF_TAIL $(tail -c 700 /tmp/mf.log | tr "\n" " ")"
+          R2=$(curl -s -m 8 -o /tmp/r2.txt -w "%{http_code}" https://edge-fast-vpn.apigemenipp.workers.dev/ || true)
+          echo "::error::MAIN_RESP status=$R2"
+          sleep 6
+          kill $TAIL_PID 2>/dev/null || true
+          echo "::error::TAIL_OUT $(grep -v "^$" /tmp/tail.log | head -c 1200 | tr "\n" " ")"
           exit 0
       - name: Summary
         env:
