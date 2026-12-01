@@ -190,24 +190,33 @@ jobs:
               "$CF_API/zones/$ZONE_ID/workers/routes" --data "$RBODY" | jq '{success, errors}'
           fi
 
-      - name: Diagnose (tail worker exceptions)
+      - name: Diagnose (code introspection + tail)
         if: always()
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SUB: ${{ inputs.custom_subdomain }}
         run: |
-          set +e
+          set -uo pipefail
+          SRC="${{ inputs.source_dir }}"
+          echo "::error::CODE_HEAD $(head -c 350 "$SRC/_worker.js" | tr "\n" " ")"
+          echo "::error::CODE_EXPORT $(grep -n "^import \|^export default\|require(" "$SRC/_worker.js" | head -4 | tr "\n" " " | head -c 300)"
+          echo "::error::CODE_THROW $(grep -n "throw new" "$SRC/_worker.js" | head -6 | cut -c1-90 | tr "\n" " ")"
           SUBD=$(curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
             "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | jq -r '.result.subdomain // empty')
           URL1="https://$PROJ.${SUBD:-workers.dev}/"
-          npx --yes wrangler@3 tail "$PROJ" --format json > /tmp/tail.log 2>&1 &
+          (npx --yes wrangler@3 tail "$PROJ" --format json > /tmp/tail.log 2>&1) &
           TAIL_PID=$!
-          sleep 25
-          CODE=$(curl -s -o /tmp/resp.txt -m 10 -w "%{http_code}" "$URL1")
-          echo "HTTP $CODE; body: $(head -c 150 /tmp/resp.txt 2>/dev/null)"
-          sleep 8
-          kill $TAIL_PID 2>/dev/null
-          echo "::error::TAIL_RAW $(tail -c 1200 /tmp/tail.log | tr "\n" " " | tr "\r" " ")"
+          for W in $(seq 1 45); do
+            grep -q "waiting for requests\|Connected" /tmp/tail.log 2>/dev/null && break
+            sleep 2
+          done
+          curl -s -m 10 -o /dev/null "$URL1" || true
+          curl -s -m 10 -o /dev/null "$URL1/favicon.ico" || true
+          if [ -n "$SUB" ]; then curl -s -m 10 -o /dev/null "https://$SUB/" || true; fi
+          sleep 6
+          kill $TAIL_PID 2>/dev/null || true
+          echo "::error::TAIL_HEAD $(head -c 900 /tmp/tail.log | tr "\n" " ")"
           exit 0
       - name: Summary
         env:
