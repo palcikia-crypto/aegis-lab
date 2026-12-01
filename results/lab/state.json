@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 3084,
- "llm_used": 1,
+ "phase": "evaluate",
+ "steps": 3085,
+ "llm_used": 2,
  "llm_day": "20261201",
- "last_plan_ts": 1796083432119,
+ "last_plan_ts": 1796086336475,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,21 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "улучшение_качества_сигналов",
+   "params": {
+    "fee_edge_mult": 2.5,
+    "atr_k": 1.2
+   },
+   "module": {
+    "name": "filter_signal_quality",
+    "error": "не исполняется: __import__ not found"
+   },
+   "note": "Улучшение качества сигналов за счет увеличения fee_edge_mult и atr_k",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
