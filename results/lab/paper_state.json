@@ -5,7 +5,42 @@
  "consec_losses": 4,
  "paused_until": 1796103274479,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "NVDAUSDT-1796134720676",
+   "symbol": "NVDAUSDT",
+   "side": "short",
+   "entry": 158.35,
+   "dist": 0.967429,
+   "rr": 1.5,
+   "tp": 156.898857,
+   "sl": 159.317429,
+   "qty": 0.9410000000000001,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796134720676,
+   "expires_ts": 1796135440676,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 158.35,
+    "ema_fast": 158.464667,
+    "ema_slow": 158.578571,
+    "momentum": -0.63,
+    "vol_spike": 1.367,
+    "atr15": 1.209286,
+    "rsi14": 40.15,
+    "bb_z": -0.813,
+    "don_hi": 160.92,
+    "don_lo": 152.89,
+    "adx15": null,
+    "atr_pct": 0.053,
+    "ts": 1796134620000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 100,
@@ -34,5 +69,5 @@
   "losses": 99,
   "pnl": -32.39804736476436
  },
- "updated": 1796134360123
+ "updated": 1796134720676
 }
