@@ -42,11 +42,6 @@ on:
         type: string
         required: false
         default: 'proxyip.cmliussss.net:443'
-      commit_status:
-        description: 'Commit deploy-status.json back to the repo'
-        type: boolean
-        required: false
-        default: true
     secrets:
       CLOUDFLARE_API_TOKEN:
         required: true
@@ -61,7 +56,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      actions: read
     env:
       CF_API: https://api.cloudflare.com/client/v4
       CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -113,47 +107,40 @@ jobs:
           fi
 
       - name: Configure env vars and KV binding
-        id: cfg
-        uses: nick-fields/retry@v3
-        with:
-          max_attempts: 3
-          timeout_minutes: 5
-          retry_on: error
-          command: |
-            set -euo pipefail
-            CUR=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ")
-            EXISTING_ENV=$(echo "$CUR" | jq '.result.deployment_configs.production.env_vars // {}')
-            ADMIN_IN="${{ secrets.ADMIN_PASS }}"
-            CUR_ADMIN=$(echo "$EXISTING_ENV" | jq -r '.ADMIN.value // empty')
-            if [ -n "$ADMIN_IN" ]; then ADMIN="$ADMIN_IN"
-            elif [ -n "$CUR_ADMIN" ]; then ADMIN="$CUR_ADMIN"
-            else ADMIN=$(openssl rand -hex 16); echo "ADMIN generated (view it in Cloudflare dashboard: Workers & Pages -> $PROJ -> Settings -> Variables)"; fi
-            UUID_IN="${{ inputs.uuid }}"
-            CUR_UUID=$(echo "$EXISTING_ENV" | jq -r '.UUID.value // empty')
-            UUID="${UUID_IN:-$CUR_UUID}"
-            CUR_KEY=$(echo "$EXISTING_ENV" | jq -r '.KEY.value // empty')
-            KEY="${CUR_KEY:-$(openssl rand -hex 12)}"
-            ENVS=$(jq -n --arg admin "$ADMIN" --arg proxyip "${{ inputs.proxyip }}" \
-                         --arg uuid "$UUID" --arg key "$KEY" \
-                         '{ "ADMIN": {type:"plain_text", value:$admin},
-                            "PROXYIP": {type:"plain_text", value:$proxyip},
-                            "KEY": {type:"plain_text", value:$key} }
-                         + (if $uuid != "" then { "UUID": {type:"plain_text", value:$uuid} } else {} end)')
-            PAYLOAD=$(jq -n --argjson base "$EXISTING_ENV" --argjson envs "$ENVS" \
-                           --arg kv "${{ steps.kv.outputs.kv_id }}" \
-                           '{deployment_configs:{production:{
-                              env_vars: ($base + $envs),
-                              kv_namespaces: {"KV": {namespace_id: $kv}} }}}')
-            RES=$(curl -sS -X PATCH \
-              -H "Authorization: Bearer $CF_TOKEN" \
-              -H "Content-Type: application/json" \
-              "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ" \
-              --data "$PAYLOAD")
-            echo "$RES" | jq '{success, errors}'
-            echo "$RES" | jq -e '.success == true' > /dev/null
+        run: |
+          set -euo pipefail
+          CUR=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ")
+          EXISTING_ENV=$(echo "$CUR" | jq '.result.deployment_configs.production.env_vars // {}')
+          ADMIN_IN="${{ secrets.ADMIN_PASS }}"
+          CUR_ADMIN=$(echo "$EXISTING_ENV" | jq -r '.ADMIN.value // empty')
+          if [ -n "$ADMIN_IN" ]; then ADMIN="$ADMIN_IN"
+          elif [ -n "$CUR_ADMIN" ]; then ADMIN="$CUR_ADMIN"
+          else ADMIN=$(openssl rand -hex 16); echo "ADMIN password generated (view it in Cloudflare dashboard: Workers & Pages -> $PROJ -> Settings -> Variables)"; fi
+          UUID_IN="${{ inputs.uuid }}"
+          CUR_UUID=$(echo "$EXISTING_ENV" | jq -r '.UUID.value // empty')
+          UUID="${UUID_IN:-$CUR_UUID}"
+          CUR_KEY=$(echo "$EXISTING_ENV" | jq -r '.KEY.value // empty')
+          KEY="${CUR_KEY:-$(openssl rand -hex 12)}"
+          ENVS=$(jq -n --arg admin "$ADMIN" --arg proxyip "${{ inputs.proxyip }}" \
+                       --arg uuid "$UUID" --arg key "$KEY" \
+                       '{ "ADMIN": {type:"plain_text", value:$admin},
+                          "PROXYIP": {type:"plain_text", value:$proxyip},
+                          "KEY": {type:"plain_text", value:$key} }
+                       + (if $uuid != "" then { "UUID": {type:"plain_text", value:$uuid} } else {} end)')
+          PAYLOAD=$(jq -n --argjson base "$EXISTING_ENV" --argjson envs "$ENVS" \
+                         --arg kv "${{ steps.kv.outputs.kv_id }}" \
+                         '{deployment_configs:{production:{
+                            env_vars: ($base + $envs),
+                            kv_namespaces: {"KV": {namespace_id: $kv}} }}}')
+          RES=$(curl -sS -X PATCH \
+            -H "Authorization: Bearer $CF_TOKEN" \
+            -H "Content-Type: application/json" \
+            "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ" \
+            --data "$PAYLOAD")
+          echo "$RES" | jq '{success, errors}'
+          echo "$RES" | jq -e '.success == true' > /dev/null
 
       - name: Prepare source (_worker.js)
-        id: prep
         run: |
           set -euo pipefail
           SRC="${{ inputs.source_dir }}"
@@ -173,62 +160,50 @@ jobs:
           [ "$SIZE" -gt 20000 ] || { echo "::error::_worker.js looks too small"; exit 1; }
 
       - name: Deploy to Cloudflare Pages
-        id: deploy
-        uses: nick-fields/retry@v3
-        with:
-          max_attempts: 3
-          timeout_minutes: 10
-          retry_on: error
-          command: |
-            npx --yes wrangler@3 pages deploy "${{ inputs.source_dir }}" \
-              --project-name="$PROJ" --branch=main
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@3 pages deploy "${{ inputs.source_dir }}" \
+            --project-name="$PROJ" --branch=main
 
       - name: Attach custom domain and DNS CNAME
-        id: domain
         if: ${{ inputs.custom_subdomain != '' }}
-        uses: nick-fields/retry@v3
-        with:
-          max_attempts: 3
-          timeout_minutes: 5
-          retry_on: error
-          command: |
-            set -euo pipefail
-            SUB="${{ inputs.custom_subdomain }}"
-            curl -sS -X POST \
-              -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
-              "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ/domains" \
-              --data "$(jq -n --arg d "$SUB" '{name:$d}')" | jq '{success, errors}' || true
-            ZONE_NAME="${SUB#*.}"
-            NS_DELEG=$(dig +short NS "$ZONE_NAME" 2>/dev/null | tr "\n" " " || true)
-            echo "DNS NS for $ZONE_NAME: ${NS_DELEG:-<none>}"
-            ZQ=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
-              "$CF_API/zones?name=$ZONE_NAME")
-            echo "$ZQ" | jq '{success, errors, count: (.result | length), zones: [.result[]? | {name, status, id}]}'
-            ZONE_ID=$(echo "$ZQ" | jq -r '.result[0].id // empty')
-            if [ -z "$ZONE_ID" ]; then
-              ZONE_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" "$CF_API/zones?per_page=50" \
-                | jq -r --arg z "$ZONE_NAME" '[.result[]? | select(.name == $z) | .id][0] // empty')
-            fi
-            if [ -z "$ZONE_ID" ]; then
-              echo "::error::ZONES_DIAG $(echo "$ZQ" | head -c 300)"
-              echo "::error::Zone $ZONE_NAME not found via API. Check: 1) zone added in Cloudflare dashboard, 2) NS delegation (ClouDNS -> Cloudflare) and zone status Active, 3) API token has Zone:Read + DNS:Edit permissions."
-              exit 1
-            fi
-            TARGET="$PROJ.pages.dev"
-            REC_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
-              "$CF_API/zones/$ZONE_ID/dns_records?type=CNAME&name=$SUB" | jq -r '.result[0].id // empty')
-            BODY=$(jq -n --arg n "$SUB" --arg t "$TARGET" '{type:"CNAME", name:$n, content:$t, proxied:true}')
-            if [ -n "$REC_ID" ]; then
-              curl -sS -X PATCH -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
-                "$CF_API/zones/$ZONE_ID/dns_records/$REC_ID" --data "$BODY" | jq '{success, errors}'
-            else
-              curl -sS -X POST -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
-                "$CF_API/zones/$ZONE_ID/dns_records" --data "$BODY" | jq '{success, errors}'
-            fi
-            echo "zone_id=$ZONE_ID" >> "$GITHUB_OUTPUT"
+        env:
+          SUB: ${{ inputs.custom_subdomain }}
+        run: |
+          set -euo pipefail
+          curl -sS -X POST \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+            "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ/domains" \
+            --data "$(jq -n --arg d "$SUB" '{name:$d}')" | jq '{success, errors}' || true
+          ZONE_NAME="${SUB#*.}"
+          NS_DELEG=$(dig +short NS "$ZONE_NAME" 2>/dev/null | tr "\n" " " || true)
+          echo "DNS NS for $ZONE_NAME: ${NS_DELEG:-<none>}"
+          ZQ=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
+            "$CF_API/zones?name=$ZONE_NAME")
+          echo "$ZQ" | jq '{success, errors, count: (.result | length), zones: [.result[]? | {name, status, id}]}'
+          ZONE_ID=$(echo "$ZQ" | jq -r '.result[0].id // empty')
+          if [ -z "$ZONE_ID" ]; then
+            ZONE_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" "$CF_API/zones?per_page=50" \
+              | jq -r --arg z "$ZONE_NAME" '[.result[]? | select(.name == $z) | .id][0] // empty')
+          fi
+          if [ -z "$ZONE_ID" ]; then
+            echo "::error::ZONES_DIAG $(echo "$ZQ" | head -c 300)"
+            echo "::error::Zone $ZONE_NAME not found via API. Check: 1) zone added in Cloudflare dashboard, 2) NS delegation (ClouDNS -> Cloudflare) and zone status Active, 3) API token has Zone:Read + DNS:Edit permissions."
+            exit 1
+          fi
+          TARGET="$PROJ.pages.dev"
+          REC_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
+            "$CF_API/zones/$ZONE_ID/dns_records?type=CNAME&name=$SUB" | jq -r '.result[0].id // empty')
+          BODY=$(jq -n --arg n "$SUB" --arg t "$TARGET" '{type:"CNAME", name:$n, content:$t, proxied:true}')
+          if [ -n "$REC_ID" ]; then
+            curl -sS -X PATCH -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+              "$CF_API/zones/$ZONE_ID/dns_records/$REC_ID" --data "$BODY" | jq '{success, errors}'
+          else
+            curl -sS -X POST -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+              "$CF_API/zones/$ZONE_ID/dns_records" --data "$BODY" | jq '{success, errors}'
+          fi
 
       - name: Summary
         env:
@@ -247,29 +222,16 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Write deploy status file
-        if: always() && inputs.commit_status
+        if: always()
         env:
-          GH_TOKEN: ${{ github.token }}
           JOB_STATUS: ${{ job.status }}
           OUT_KV: ${{ steps.kv.outputs.kv_id }}
-          OUT_CFG: ${{ steps.cfg.outcome }}
-          OUT_PREP: ${{ steps.prep.outcome }}
-          OUT_DEPLOY: ${{ steps.deploy.outcome }}
-          OUT_DOMAIN: ${{ steps.domain.outcome }}
           SUB: ${{ inputs.custom_subdomain }}
         run: |
           set -euo pipefail
           git config user.name "edge-vpn-bot"
           git config user.email "actions@users.noreply.github.com"
-          jq -n \
-            --arg time "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
-            --arg project "$PROJ" --arg sub "$SUB" \
-            --arg job_status "$JOB_STATUS" --arg kv "$OUT_KV" \
-            --arg cfg "$OUT_CFG" --arg prep "$OUT_PREP" \
-            --arg deploy "$OUT_DEPLOY" --arg domain "$OUT_DOMAIN" \
-            '{time:$time, project:$project, custom_domain:$sub, job_status:$job_status,
-               kv_namespace_id:$kv, step_config:$cfg, step_prepare:$prep,
-               step_deploy:$deploy, step_domain:$domain}' > deploy-status.tmp.json
+          jq -n --arg time "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg project "$PROJ" --arg sub "$SUB" --arg job_status "$JOB_STATUS" --arg kv "$OUT_KV" '{time:$time, project:$project, custom_domain:$sub, job_status:$job_status, kv_namespace_id:$kv}' > deploy-status.tmp.json
           mkdir -p "${{ inputs.source_dir }}"
           cp deploy-status.tmp.json "${{ inputs.source_dir }}/deploy-status.json"
           git add "${{ inputs.source_dir }}/deploy-status.json"
