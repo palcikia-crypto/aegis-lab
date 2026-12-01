@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-01 22:25:16 UTC",
+ "ts": "2026-12-01 23:27:10 UTC",
  "ok": true,
- "latency_s": 5.0,
+ "latency_s": 6.4,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Система показывает небольшой убыток за день и последовательные потери. Чтобы сохранить эдж, я буду экспериментировать с параметрами, связанными с риском и прибылью.",
+ "thoughts": "Осмотрел состояние системы и результаты. Система находится в убытке, последовательные потери составляют 2 сделки. Верdict от AI-адвайзера - предупреждение. Буду проводить эксперименты с вариантами параметров, чтобы найти оптимальные настройки.",
  "params_applied": [
   {
-   "param": "risk_per_trade",
-   "value": 0.8,
-   "reason": "Снижение риска для минимизации потерь"
+   "param": "fee_edge_mult",
+   "value": 3.2,
+   "reason": "увеличить коэффициент fee_edge_mult для уменьшения количества сделок"
   },
   {
-   "param": "fee_edge_mult",
-   "value": 2.8,
-   "reason": "Оптимизация коэффициента Fee-Edge для увеличения прибыли"
+   "param": "ttl_min",
+   "value": 540,
+   "reason": "увеличить минимальное время жизни сделки для уменьшения количества сделок"
   }
  ],
  "experiments": [
@@ -21,39 +21,45 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 78,
-   "wr": 20.5,
-   "pnl": -29.48
+   "trades": 65,
+   "wr": 27.7,
+   "pnl": -16.53
   },
   {
-   "name": "risk_reduction",
+   "name": "exp1",
    "params": {
-    "risk_per_trade": 0.8
+    "fee_edge_mult": 3.2,
+    "ttl_min": 540,
+    "ttl_max": 780
    },
    "score": -1000000000.0,
-   "trades": 78,
-   "wr": 20.5,
-   "pnl": -23.42
+   "trades": 43,
+   "wr": 20.9,
+   "pnl": -9.97
   },
   {
-   "name": "fee_edge_optimization",
+   "name": "exp2",
    "params": {
-    "fee_edge_mult": 2.8
+    "max_concurrent": 2,
+    "risk_per_trade": 0.9,
+    "loss_streak_pause": 5
    },
    "score": -1000000000.0,
-   "trades": 77,
-   "wr": 18.2,
-   "pnl": -21.42
+   "trades": 63,
+   "wr": 28.6,
+   "pnl": -17.77
   },
   {
-   "name": "volatility_adjustment",
+   "name": "exp3",
    "params": {
-    "vol_spike_min": 1.2
+    "atr_k": 0.8,
+    "rr": 2.0,
+    "vol_spike_min": 1.4
    },
    "score": -1000000000.0,
-   "trades": 84,
-   "wr": 22.6,
-   "pnl": -26.02
+   "trades": 86,
+   "wr": 31.4,
+   "pnl": -17.05
   }
  ],
  "experiment_applied": [],
