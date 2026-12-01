@@ -1,14 +1,19 @@
 {
- "ts": "2026-12-01 01:37:39 UTC",
+ "ts": "2026-12-01 02:41:04 UTC",
  "ok": true,
- "latency_s": 4.7,
+ "latency_s": 6.9,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Осмотрел систему и понял, что торговля идёт с незначительным убытком. Буду ставить эксперименты с вариантами параметров, чтобы найти оптимальные значения.",
+ "thoughts": "Осмотрев систему, я понял, что торговля идёт с незначительным убытком. Чтобы улучшить результаты, я буду ставить эксперименты с вариантами параметров и создавать модуль-фильтр сигналов для снижения риска.",
  "params_applied": [
   {
    "param": "fee_edge_mult",
-   "value": 2.5,
-   "reason": "увеличить прибыльность сделок"
+   "value": 2.8,
+   "reason": "Увеличить fee_edge_mult для снижения риска"
+  },
+  {
+   "param": "ttl_min",
+   "value": 540,
+   "reason": "Увеличить ttl_min для снижения частоты сделок"
   }
  ],
  "experiments": [
@@ -16,34 +21,52 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 79,
-   "wr": 15.2,
-   "pnl": -31.85
+   "trades": 105,
+   "wr": 25.7,
+   "pnl": -29.99
   },
   {
    "name": "exp1",
    "params": {
-    "fee_edge_mult": 2.5,
-    "vol_spike_min": 1.2
+    "fee_edge_mult": 2.8,
+    "ttl_min": 540,
+    "ttl_max": 720
    },
    "score": -1000000000.0,
-   "trades": 107,
-   "wr": 20.6,
-   "pnl": -32.0
+   "trades": 92,
+   "wr": 26.1,
+   "pnl": -25.55
   },
   {
    "name": "exp2",
    "params": {
-    "atr_k": 0.7,
-    "rr": 1.8
+    "max_concurrent": 2,
+    "risk_per_trade": 0.8,
+    "vol_spike_min": 1.2
    },
    "score": -1000000000.0,
-   "trades": 93,
-   "wr": 18.3,
-   "pnl": -34.18
+   "trades": 100,
+   "wr": 24.0,
+   "pnl": -26.06
+  },
+  {
+   "name": "exp3",
+   "params": {
+    "atr_k": 0.9,
+    "rr": 1.8,
+    "spread_buffer": 0.00015
+   },
+   "score": -1000000000.0,
+   "trades": 121,
+   "wr": 23.1,
+   "pnl": -33.46
   }
  ],
  "experiment_applied": [],
- "module": null,
+ "module": {
+  "ok": false,
+  "error": "не исполняется: __import__ not found",
+  "purpose": "Фильтр сигналов для снижения риска"
+ },
  "modules_active": 0
 }

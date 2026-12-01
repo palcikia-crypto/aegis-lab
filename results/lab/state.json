@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 3103,
- "llm_used": 4,
+ "phase": "evaluate",
+ "steps": 3104,
+ "llm_used": 5,
  "llm_day": "20261201",
- "last_plan_ts": 1796090109154,
+ "last_plan_ts": 1796092992679,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,18 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "test1",
+   "params": {
+    "fee_edge_mult": 3.2,
+    "ttl_min": 360
+   },
+   "module": null,
+   "note": "Проверка влияния fee_edge_mult и ttl_min на результаты",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
@@ -42,7 +53,7 @@
  "ml_last_auc": 0.533,
  "patterns_seen_ts": "2026-11-30 15:35 UTC",
  "hunt_clean": 0,
- "last_escalation": "realism_mismatch",
+ "last_escalation": null,
  "deep_scan": {
   "ts": "2026-11-30 12:25 UTC",
   "days": 90,
