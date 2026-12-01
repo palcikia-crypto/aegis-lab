@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 3092,
- "llm_used": 2,
+ "phase": "evaluate",
+ "steps": 3093,
+ "llm_used": 3,
  "llm_day": "20261201",
- "last_plan_ts": 1796086336475,
+ "last_plan_ts": 1796089192678,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,20 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "попытка_улучшить_ML",
+   "params": {
+    "fee_edge_mult": 2.2
+   },
+   "module": {
+    "name": "ml_filter",
+    "error": "не исполняется: __import__ not found"
+   },
+   "note": "Попробовать улучшить модель ML",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
