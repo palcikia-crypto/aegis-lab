@@ -1,84 +1,15 @@
 {
- "equity": 966.9611297375034,
+ "equity": 967.9287992386586,
  "day_key": 20788,
  "day_start_equity": 965.3839184720987,
- "consec_losses": 2,
+ "consec_losses": 0,
  "paused_until": 1796103274479,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOXLUSDT-1796121357069",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 42.0,
-   "dist": 0.451429,
-   "rr": 1.5,
-   "tp": 42.677143,
-   "sl": 41.548571,
-   "qty": 2.098,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796121357069,
-   "expires_ts": 1796122077069,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 42.0,
-    "ema_fast": 41.752,
-    "ema_slow": 41.720346,
-    "momentum": 0.36,
-    "vol_spike": 1.422,
-    "atr15": 0.564286,
-    "rsi14": 68.37,
-    "bb_z": 2.636,
-    "don_hi": 42.1,
-    "don_lo": 39.06,
-    "adx15": null,
-    "atr_pct": 0.158,
-    "ts": 1796121240000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796121357069",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 91.04,
-   "dist": 0.602286,
-   "rr": 1.5,
-   "tp": 91.943429,
-   "sl": 90.437714,
-   "qty": 1.522,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796121357069,
-   "expires_ts": 1796122077069,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 91.04,
-    "ema_fast": 90.653333,
-    "ema_slow": 90.55039,
-    "momentum": 0.66,
-    "vol_spike": 3.474,
-    "atr15": 0.752857,
-    "rsi14": 73.76,
-    "bb_z": 3.077,
-    "don_hi": 90.96,
-    "don_lo": 87.95,
-    "adx15": null,
-    "atr_pct": 0.368,
-    "ts": 1796121240000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 84,
-   "ewma": -0.216,
+   "n": 86,
+   "ewma": -0.0237,
    "blocked": 0
   },
   "baseline|volatile": {
@@ -98,10 +29,10 @@
   }
  },
  "stats": {
-  "trades": 150,
-  "wins": 59,
+  "trades": 152,
+  "wins": 61,
   "losses": 91,
-  "pnl": -33.03887026249707
+  "pnl": -32.07120076134185
  },
- "updated": 1796121719974
+ "updated": 1796122081424
 }
