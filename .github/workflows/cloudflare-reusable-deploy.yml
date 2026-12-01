@@ -198,7 +198,7 @@ jobs:
           WS="${{ github.workspace }}"
           {
             echo 'name = "edt-local"'
-            echo 'main = "'"$WS"/'"$SRC"/_worker.js'"'
+            echo "main = \"$WS/$SRC/_worker.js\""
             echo 'compatibility_date = "2024-09-23"'
             echo 'compatibility_flags = ["nodejs_compat"]'
             echo '[vars]'
