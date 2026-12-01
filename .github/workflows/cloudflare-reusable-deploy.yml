@@ -205,7 +205,7 @@ jobs:
             echo 'UUID = "f30d23f3-92c3-4147-86de-b76f36f718ed"'
             echo 'PROXYIP = "proxyip.cmliussss.net:443"'
             echo 'ADMIN = "localtest"'
-            echo '[kv_namespaces]'
+            echo '[[kv_namespaces]]'
             echo 'binding = "KV"'
             echo 'id = "local_dev_kv"'
           } > /tmp/mf-wrangler.toml
