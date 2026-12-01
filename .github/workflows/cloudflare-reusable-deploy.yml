@@ -1,0 +1,213 @@
+name: Cloudflare Pages Reusable Deploy
+
+on:
+  workflow_call:
+    inputs:
+      project_name:
+        description: 'Cloudflare Pages project name (required)'
+        type: string
+        required: true
+      custom_subdomain:
+        description: 'Custom subdomain, e.g. go.artprovpp.cloud-ip.cc (optional)'
+        type: string
+        required: false
+        default: ''
+      kv_namespace_name:
+        description: 'KV namespace to create and bind as KV'
+        type: string
+        required: false
+        default: 'KV_EDGETUNNEL'
+      source_dir:
+        description: 'Directory with _worker.js'
+        type: string
+        required: false
+        default: 'edge-tunnel'
+      edgetunnel_repo:
+        description: 'Source repo for _worker.js if not present in source_dir'
+        type: string
+        required: false
+        default: 'cmliu/edgetunnel'
+      edgetunnel_ref:
+        description: 'Ref of source repo; empty = read source_dir/EDGETUNNEL.ref, else main'
+        type: string
+        required: false
+        default: ''
+      uuid:
+        description: 'Fixed UUIDv4 for EdgeTunnel (optional)'
+        type: string
+        required: false
+        default: ''
+      proxyip:
+        description: 'Global PROXYIP'
+        type: string
+        required: false
+        default: 'proxyip.cmliussss.net:443'
+    secrets:
+      CLOUDFLARE_API_TOKEN:
+        required: true
+      CLOUDFLARE_ACCOUNT_ID:
+        required: true
+      ADMIN_PASS:
+        required: false
+
+jobs:
+  deploy:
+    name: Deploy ${{ inputs.project_name }} to Cloudflare Pages
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      CF_API: https://api.cloudflare.com/client/v4
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CF_ACC: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      PROJ: ${{ inputs.project_name }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Ensure KV namespace
+        id: kv
+        run: |
+          set -euo pipefail
+          NS="${{ inputs.kv_namespace_name }}"
+          NS_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
+            "$CF_API/accounts/$CF_ACC/storage/kv/namespaces?per_page=100" \
+            | jq -r --arg n "$NS" '[.result[]? | select(.title == $n) | .id][0] // empty')
+          if [ -z "$NS_ID" ]; then
+            echo "KV namespace '$NS' not found, creating"
+            NS_ID=$(curl -sS -X POST \
+              -H "Authorization: Bearer $CF_TOKEN" \
+              -H "Content-Type: application/json" \
+              "$CF_API/accounts/$CF_ACC/storage/kv/namespaces" \
+              --data "$(jq -n --arg t "$NS" '{title:$t}')" | jq -r '.result.id // empty')
+          fi
+          if [ -z "$NS_ID" ]; then
+            echo "::error::Failed to find/create KV namespace '$NS' (check token permissions: KV Edit)"
+            exit 1
+          fi
+          echo "KV namespace '$NS' -> $NS_ID"
+          echo "kv_id=$NS_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Ensure Pages project
+        run: |
+          set -euo pipefail
+          CODE=$(curl -sS -o /tmp/proj.json -w '%{http_code}' \
+            -H "Authorization: Bearer $CF_TOKEN" \
+            "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ")
+          if [ "$CODE" = "404" ]; then
+            echo "Pages project '$PROJ' not found, creating"
+            curl -sS -X POST \
+              -H "Authorization: Bearer $CF_TOKEN" \
+              -H "Content-Type: application/json" \
+              "$CF_API/accounts/$CF_ACC/pages/projects" \
+              --data "$(jq -n --arg p "$PROJ" '{name:$p, production_branch:"main"}')" | jq '{success, errors}'
+          elif [ "$CODE" != "200" ]; then
+            cat /tmp/proj.json
+            exit 1
+          fi
+
+      - name: Configure env vars and KV binding
+        run: |
+          set -euo pipefail
+          CUR=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ")
+          EXISTING_ENV=$(echo "$CUR" | jq '.result.deployment_configs.production.env_vars // {}')
+          ADMIN_IN="${{ secrets.ADMIN_PASS }}"
+          CUR_ADMIN=$(echo "$EXISTING_ENV" | jq -r '.ADMIN.value // empty')
+          if [ -n "$ADMIN_IN" ]; then ADMIN="$ADMIN_IN"
+          elif [ -n "$CUR_ADMIN" ]; then ADMIN="$CUR_ADMIN"
+          else ADMIN=$(openssl rand -hex 16); echo "ADMIN password generated (view it in Cloudflare dashboard: Workers & Pages -> $PROJ -> Settings -> Variables)"; fi
+          UUID_IN="${{ inputs.uuid }}"
+          CUR_UUID=$(echo "$EXISTING_ENV" | jq -r '.UUID.value // empty')
+          UUID="${UUID_IN:-$CUR_UUID}"
+          CUR_KEY=$(echo "$EXISTING_ENV" | jq -r '.KEY.value // empty')
+          KEY="${CUR_KEY:-$(openssl rand -hex 12)}"
+          ENVS=$(jq -n --arg admin "$ADMIN" --arg proxyip "${{ inputs.proxyip }}" \
+                       --arg uuid "$UUID" --arg key "$KEY" \
+                       '{ "ADMIN": {type:"plain_text", value:$admin},
+                          "PROXYIP": {type:"plain_text", value:$proxyip},
+                          "KEY": {type:"plain_text", value:$key} }
+                       + (if $uuid != "" then { "UUID": {type:"plain_text", value:$uuid} } else {} end))')
+          PAYLOAD=$(jq -n --argjson base "$EXISTING_ENV" --argjson envs "$ENVS" \
+                         --arg kv "${{ steps.kv.outputs.kv_id }}" \
+                         '{deployment_configs:{production:{
+                            env_vars: ($base + $envs),
+                            kv_namespaces: {"KV": {namespace_id: $kv}} }}}')
+          RES=$(curl -sS -X PATCH \
+            -H "Authorization: Bearer $CF_TOKEN" \
+            -H "Content-Type: application/json" \
+            "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ" \
+            --data "$PAYLOAD")
+          echo "$RES" | jq '{success, errors}'
+          echo "$RES" | jq -e '.success == true' > /dev/null
+
+      - name: Prepare source (_worker.js)
+        run: |
+          set -euo pipefail
+          SRC="${{ inputs.source_dir }}"
+          mkdir -p "$SRC"
+          if [ ! -f "$SRC/_worker.js" ]; then
+            REF="${{ inputs.edgetunnel_ref }}"
+            REPO="${{ inputs.edgetunnel_repo }}"
+            if [ -z "$REF" ] && [ -f "$SRC/EDGETUNNEL.ref" ]; then
+              REF=$(tr -d '[:space:]' < "$SRC/EDGETUNNEL.ref")
+            fi
+            if [ -z "$REF" ]; then REF="main"; fi
+            echo "Downloading _worker.js from $REPO@$REF"
+            curl -fsSL "https://raw.githubusercontent.com/$REPO/$REF/_worker.js" -o "$SRC/_worker.js"
+          fi
+          SIZE=$(wc -c < "$SRC/_worker.js")
+          echo "_worker.js size: $SIZE bytes"
+          [ "$SIZE" -gt 20000 ] || { echo "::error::_worker.js looks too small"; exit 1; }
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@3 pages deploy "${{ inputs.source_dir }}" \
+            --project-name="$PROJ" --branch=main
+
+      - name: Attach custom domain and DNS CNAME
+        if: ${{ inputs.custom_subdomain != '' }}
+        env:
+          SUB: ${{ inputs.custom_subdomain }}
+        run: |
+          set -euo pipefail
+          curl -sS -X POST \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+            "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ/domains" \
+            --data "$(jq -n --arg d "$SUB" '{name:$d}')" | jq '{success, errors}' || true
+          ZONE_NAME="${SUB#*.}"
+          ZONE_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
+            "$CF_API/zones?name=$ZONE_NAME" | jq -r '.result[0].id // empty')
+          if [ -z "$ZONE_ID" ]; then
+            echo "::error::Zone $ZONE_NAME not found in this Cloudflare account. Check NS delegation (ClouDNS -> Cloudflare) and that the zone status is Active."
+            exit 1
+          fi
+          TARGET="$PROJ.pages.dev"
+          REC_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
+            "$CF_API/zones/$ZONE_ID/dns_records?type=CNAME&name=$SUB" | jq -r '.result[0].id // empty')
+          BODY=$(jq -n --arg n "$SUB" --arg t "$TARGET" '{type:"CNAME", name:$n, content:$t, proxied:true}')
+          if [ -n "$REC_ID" ]; then
+            curl -sS -X PATCH -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+              "$CF_API/zones/$ZONE_ID/dns_records/$REC_ID" --data "$BODY" | jq '{success, errors}'
+          else
+            curl -sS -X POST -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+              "$CF_API/zones/$ZONE_ID/dns_records" --data "$BODY" | jq '{success, errors}'
+          fi
+
+      - name: Summary
+        env:
+          SUB: ${{ inputs.custom_subdomain }}
+        run: |
+          {
+            echo "## EdgeTunnel deploy"
+            echo "- Pages project: **$PROJ**"
+            echo "- URL: https://$PROJ.pages.dev"
+            if [ -n "$SUB" ]; then
+              echo "- Custom domain: https://$SUB"
+              echo "- Admin panel: https://$SUB/admin"
+              echo "- Subscription: https://$SUB/<UUID>"
+            fi
+            echo "- ADMIN password: see Cloudflare dashboard -> Workers & Pages -> $PROJ -> Settings -> Variables, or set ADMIN_PASS secret and re-run"
+          } >> "$GITHUB_STEP_SUMMARY"

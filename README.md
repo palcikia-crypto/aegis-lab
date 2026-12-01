@@ -201,3 +201,30 @@ vless://f30d23f3-92c3-4147-86de-b76f36f718ed@vpn-phone.apigemenipp.workers.dev:8
 Движок (src/engine.py) считает paper-PnL честно: полная комиссия + adverse slippage
 на вход и на стоп/таймаут, TP без проскальзывания (лимит). Итог первой проверки
 5 сделок (2026-11-17): записано +2.18 → реально +3.43 / пессимистично +3.23.
+
+## Edge VPN (EdgeTunnel на Cloudflare Pages)
+
+Проект `edge-fast-vpn` (cmliu/edgetunnel) деплоится на Cloudflare Pages с KV и кастомным доменом `go.artprovpp.cloud-ip.cc`.
+
+- Панель управления: `https://go.artprovpp.cloud-ip.cc/admin` (пароль — переменная `ADMIN`, смотреть в Cloudflare → Workers & Pages → edge-fast-vpn → Settings → Variables, либо задать секрет `ADMIN_PASS` и перезапустить деплой).
+- Подписка для клиентов (v2rayNG / Hiddify): `https://go.artprovpp.cloud-ip.cc/<UUID>` (UUID фиксирован переменной `UUID`).
+- Выход через чистый PROXYIP: `proxyip.cmliussss.net:443` (Gemini / Google AI Studio / YouTube).
+- Версия исходника зафиксирована в `edge-tunnel/EDGETUNNEL.ref` (обнови файл — деплой перезапустится автоматически).
+
+### Переиспользуемый воркфлоу для других репозиториев
+
+```yaml
+jobs:
+  deploy-edge-vpn:
+    uses: palcikia-crypto/aegis-lab/.github/workflows/cloudflare-reusable-deploy.yml@main
+    with:
+      project_name: my-vpn            # имя проекта Cloudflare Pages
+      custom_subdomain: go.artprovpp.cloud-ip.cc
+      kv_namespace_name: KV_EDGETUNNEL
+      source_dir: edge-tunnel
+    secrets: inherit                  # берёт секреты ВЫЗЫВАЮЩЕГО репозитория
+```
+
+Важно: `secrets: inherit` передаёт секреты вызывающего репозитория, поэтому в каждом новом репозитории нужно один раз добавить `CLOUDFLARE_API_TOKEN` и `CLOUDFLARE_ACCOUNT_ID` (опционально `ADMIN_PASS`). Для доступа к reusable-воркфлоу из других репозиториев включи в Settings → Actions → General → Access режим «Accessible from repositories owned by the user».
+
+Скрипт сам: создаёт/находит KV namespace, создаёт Pages-проект, прописывает env (ADMIN/PROXYIP/UUID/KEY) и KV-биндинг, деплоит `_worker.js`, привязывает домен и создаёт проксируемую CNAME-запись.

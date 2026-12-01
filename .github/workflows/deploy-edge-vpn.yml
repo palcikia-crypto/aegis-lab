@@ -1,0 +1,22 @@
+name: Deploy Edge VPN (EdgeTunnel -> Cloudflare Pages)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'edge-tunnel/**'
+      - '.github/workflows/deploy-edge-vpn.yml'
+      - '.github/workflows/cloudflare-reusable-deploy.yml'
+
+jobs:
+  deploy-edge-vpn:
+    uses: ./.github/workflows/cloudflare-reusable-deploy.yml
+    with:
+      project_name: edge-fast-vpn
+      custom_subdomain: go.artprovpp.cloud-ip.cc
+      kv_namespace_name: KV_EDGETUNNEL
+      source_dir: edge-tunnel
+      uuid: f30d23f3-92c3-4147-86de-b76f36f718ed
+      proxyip: proxyip.cmliussss.net:443
+    secrets: inherit
