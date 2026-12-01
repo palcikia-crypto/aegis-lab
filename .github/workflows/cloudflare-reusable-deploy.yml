@@ -178,10 +178,19 @@ jobs:
             "$CF_API/accounts/$CF_ACC/pages/projects/$PROJ/domains" \
             --data "$(jq -n --arg d "$SUB" '{name:$d}')" | jq '{success, errors}' || true
           ZONE_NAME="${SUB#*.}"
-          ZONE_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
-            "$CF_API/zones?name=$ZONE_NAME" | jq -r '.result[0].id // empty')
+          NS_DELEG=$(dig +short NS "$ZONE_NAME" 2>/dev/null | tr "\n" " " || true)
+          echo "DNS NS for $ZONE_NAME: ${NS_DELEG:-<none>}"
+          ZQ=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" \
+            "$CF_API/zones?name=$ZONE_NAME")
+          echo "$ZQ" | jq '{success, errors, count: (.result | length), zones: [.result[]? | {name, status, id}]}'
+          ZONE_ID=$(echo "$ZQ" | jq -r '.result[0].id // empty')
           if [ -z "$ZONE_ID" ]; then
-            echo "::error::Zone $ZONE_NAME not found in this Cloudflare account. Check NS delegation (ClouDNS -> Cloudflare) and that the zone status is Active."
+            ZONE_ID=$(curl -sS -H "Authorization: Bearer $CF_TOKEN" "$CF_API/zones?per_page=50" \
+              | jq -r --arg z "$ZONE_NAME" '[.result[]? | select(.name == $z) | .id][0] // empty')
+          fi
+          if [ -z "$ZONE_ID" ]; then
+            echo "::error::ZONES_DIAG $(echo "$ZQ" | head -c 300)"
+            echo "::error::Zone $ZONE_NAME not found via API. Check: 1) zone added in Cloudflare dashboard, 2) NS delegation (ClouDNS -> Cloudflare) and zone status Active, 3) API token has Zone:Read + DNS:Edit permissions."
             exit 1
           fi
           TARGET="$PROJ.pages.dev"
