@@ -1,118 +1,15 @@
 {
- "equity": 967.6019526352361,
+ "equity": 965.1599391236527,
  "day_key": 20788,
  "day_start_equity": 965.3839184720987,
- "consec_losses": 4,
- "paused_until": 1796103274479,
+ "consec_losses": 0,
+ "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "NVDAUSDT-1796134720676",
-   "symbol": "NVDAUSDT",
-   "side": "short",
-   "entry": 158.35,
-   "dist": 0.967429,
-   "rr": 1.5,
-   "tp": 156.898857,
-   "sl": 159.317429,
-   "qty": 0.9410000000000001,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796134720676,
-   "expires_ts": 1796135440676,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 158.35,
-    "ema_fast": 158.464667,
-    "ema_slow": 158.578571,
-    "momentum": -0.63,
-    "vol_spike": 1.367,
-    "atr15": 1.209286,
-    "rsi14": 40.15,
-    "bb_z": -0.813,
-    "don_hi": 160.92,
-    "don_lo": 152.89,
-    "adx15": null,
-    "atr_pct": 0.053,
-    "ts": 1796134620000
-   }
-  },
-  {
-   "id": "SOXLUSDT-1796135419170",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 42.36,
-   "dist": 0.494857,
-   "rr": 1.5,
-   "tp": 43.102286,
-   "sl": 41.865143,
-   "qty": 1.922,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796135419170,
-   "expires_ts": 1796136139170,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 42.36,
-    "ema_fast": 42.235556,
-    "ema_slow": 42.202857,
-    "momentum": 0.17,
-    "vol_spike": 1.686,
-    "atr15": 0.618571,
-    "rsi14": 56.86,
-    "bb_z": 1.565,
-    "don_hi": 43.9,
-    "don_lo": 40.63,
-    "adx15": null,
-    "atr_pct": 0.778,
-    "ts": 1796135340000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796135419170",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 89.72,
-   "dist": 0.637143,
-   "rr": 1.5,
-   "tp": 90.675714,
-   "sl": 89.082857,
-   "qty": 1.447,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796135419170,
-   "expires_ts": 1796136139170,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 89.72,
-    "ema_fast": 89.574222,
-    "ema_slow": 89.53645,
-    "momentum": 0.07,
-    "vol_spike": 1.572,
-    "atr15": 0.796429,
-    "rsi14": 52.42,
-    "bb_z": 0.977,
-    "don_hi": 92.6,
-    "don_lo": 89.06,
-    "adx15": null,
-    "atr_pct": 0.722,
-    "ts": 1796135340000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 100,
-   "ewma": -0.1637,
+   "n": 103,
+   "ewma": -0.4314,
    "blocked": 0
   },
   "baseline|volatile": {
@@ -132,10 +29,10 @@
   }
  },
  "stats": {
-  "trades": 166,
+  "trades": 169,
   "wins": 67,
-  "losses": 99,
-  "pnl": -32.39804736476436
+  "losses": 102,
+  "pnl": -34.840060876347714
  },
- "updated": 1796135419170
+ "updated": 1796135768138
 }
