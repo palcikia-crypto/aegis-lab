@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3077,
+ "steps": 3078,
  "llm_used": 1,
  "llm_day": "20261201",
  "last_plan_ts": 1796083432119,
@@ -25,17 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_per_trade_1_2",
-   "params": {
-    "risk_per_trade": 1.2
-   },
-   "module": null,
-   "note": "Повышение риска на 20% может увеличить потенциальную прибыль",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
