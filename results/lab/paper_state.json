@@ -5,7 +5,110 @@
  "consec_losses": 3,
  "paused_until": 1796083284086,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "BTCUSDT-1796090727258",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "entry": 59543.6,
+   "dist": 216.84,
+   "rr": 1.5,
+   "tp": 59868.86,
+   "sl": 59326.76,
+   "qty": 0.003,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796090727258,
+   "expires_ts": 1796091447258,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 59543.6,
+    "ema_fast": 59410.986667,
+    "ema_slow": 59379.807792,
+    "momentum": 166.6,
+    "vol_spike": 4.81,
+    "atr15": 271.05,
+    "rsi14": 74.15,
+    "bb_z": 3.168,
+    "don_hi": 59787.0,
+    "don_lo": 58611.4,
+    "adx15": null,
+    "atr_pct": 0.579,
+    "ts": 1796090640000
+   }
+  },
+  {
+   "id": "ETHUSDT-1796090727258",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "entry": 1663.65,
+   "dist": 6.435429,
+   "rr": 1.5,
+   "tp": 1673.303143,
+   "sl": 1657.214571,
+   "qty": 0.13,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796090727258,
+   "expires_ts": 1796091447258,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 1663.65,
+    "ema_fast": 1659.386,
+    "ema_slow": 1658.659091,
+    "momentum": 5.42,
+    "vol_spike": 10.704,
+    "atr15": 8.044286,
+    "rsi14": 73.57,
+    "bb_z": 3.259,
+    "don_hi": 1673.62,
+    "don_lo": 1636.0,
+    "adx15": null,
+    "atr_pct": 0.579,
+    "ts": 1796090640000
+   }
+  },
+  {
+   "id": "SNDKUSDT-1796090727258",
+   "symbol": "SNDKUSDT",
+   "side": "long",
+   "entry": 90.16,
+   "dist": 0.709143,
+   "rr": 1.5,
+   "tp": 91.223714,
+   "sl": 89.450857,
+   "qty": 1.31,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796090727258,
+   "expires_ts": 1796091447258,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 90.16,
+    "ema_fast": 89.616889,
+    "ema_slow": 89.562165,
+    "momentum": 0.64,
+    "vol_spike": 3.473,
+    "atr15": 0.886429,
+    "rsi14": 67.37,
+    "bb_z": 2.953,
+    "don_hi": 90.65,
+    "don_lo": 88.53,
+    "adx15": null,
+    "atr_pct": 0.737,
+    "ts": 1796090640000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 60,
@@ -15,7 +118,7 @@
   "baseline|volatile": {
    "n": 31,
    "ewma": -0.5857,
-   "blocked": 9
+   "blocked": 10
   },
   "breakout|volatile": {
    "n": 10,
@@ -34,5 +137,5 @@
   "losses": 79,
   "pnl": -33.61819538093699
  },
- "updated": 1796090385901
+ "updated": 1796090727258
 }
