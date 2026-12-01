@@ -190,36 +190,24 @@ jobs:
               "$CF_API/zones/$ZONE_ID/workers/routes" --data "$RBODY" | jq '{success, errors}'
           fi
 
-      - name: Diagnose (bindings + tail worker exceptions)
+      - name: Diagnose (tail worker exceptions)
         if: always()
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          SUB: ${{ inputs.custom_subdomain }}
         run: |
-          set -uo pipefail
-          BINDS=$(curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
-            "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/$PROJ/settings" | jq -c '.result.bindings // .errors' 2>/dev/null)
-          echo "::error::BINDINGS ${BINDS:0:800}"
+          set +e
           SUBD=$(curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
             "$CF_API/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | jq -r '.result.subdomain // empty')
           URL1="https://$PROJ.${SUBD:-workers.dev}/"
-          (npx --yes wrangler@3 tail "$PROJ" --format json > /tmp/tail.log 2>&1) &
+          npx --yes wrangler@3 tail "$PROJ" --format json > /tmp/tail.log 2>&1 &
           TAIL_PID=$!
-          for W in $(seq 1 30); do
-            grep -q "Connected to\|listening" /tmp/tail.log 2>/dev/null && break
-            sleep 2
-          done
-          curl -s -o /tmp/resp.txt -m 10 -w "HTTP:%{http_code}" "$URL1" || true
-          echo "Worker response: $(cat /tmp/resp.txt 2>/dev/null | head -c 200)"
-          if [ -n "$SUB" ]; then curl -s -o /dev/null -m 10 "https://$SUB/" || true; fi
-          sleep 6
-          kill $TAIL_PID 2>/dev/null || true
-          EXC=$(grep -o "\"exceptions\\":\\[[^]]*]" /tmp/tail.log | head -3 || true)
-          LOGS=$(grep -o "\"message\\":\"[^"]*\"" /tmp/tail.log | head -10 || true)
-          [ -n "$EXC" ] && echo "::error::TAIL_EXC $(echo "$EXC" | tr "\n" " " | head -c 700)"
-          [ -n "$LOGS" ] && echo "::error::TAIL_LOGS $(echo "$LOGS" | tr "\n" " " | head -c 700)"
-          [ -z "$EXC" ] && [ -z "$LOGS" ] && echo "TAIL_LOG: $(tail -c 500 /tmp/tail.log | tr "\n" " ")"
+          sleep 25
+          CODE=$(curl -s -o /tmp/resp.txt -m 10 -w "%{http_code}" "$URL1")
+          echo "HTTP $CODE; body: $(head -c 150 /tmp/resp.txt 2>/dev/null)"
+          sleep 8
+          kill $TAIL_PID 2>/dev/null
+          echo "::error::TAIL_RAW $(tail -c 1200 /tmp/tail.log | tr "\n" " " | tr "\r" " ")"
           exit 0
       - name: Summary
         env:
