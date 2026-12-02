@@ -102,7 +102,7 @@ def vol_scaled_ttl(cfg, feat, dist):
 
 def risk_qty(cfg, symbol, entry, dist):
     """Qty so that a stop-out loses ~risk_per_trade including fees."""
-    per_unit = dist + entry * cfg["fee_rate"]
+    per_unit = dist + 2 * entry * cfg["fee_rate"]  # round-trip fee (both sides)
     if per_unit <= 0:
         return 0.0
     step = cfg.get("qty_step", {}).get(symbol, cfg.get("qty_step_default", 0.001))
@@ -139,8 +139,17 @@ def resolve_positions(st, trades, symbol_bars, cfg, now_ms):
                 closed = ("timeout", b["c"], expiry)
                 break
         if closed is None:
-            if now_ms >= expiry and rel:
-                closed = ("timeout", rel[-1]["c"], expiry)
+            if now_ms >= expiry:
+                all_bars = symbol_bars.get(pos["symbol"]) or []
+                if rel:
+                    closed = ("timeout", rel[-1]["c"], expiry)
+                elif all_bars:
+                    # bars stopped updating (dead/stale symbol): close at the
+                    # last known price instead of keeping a ghost position
+                    closed = ("timeout", all_bars[-1]["c"], expiry)
+                else:
+                    still_open.append(pos)
+                    continue
             else:
                 still_open.append(pos)
                 continue

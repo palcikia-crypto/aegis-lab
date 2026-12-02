@@ -16,7 +16,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     concurrency:
       group: aegis-worker-run
       cancel-in-progress: false
@@ -51,6 +51,14 @@ jobs:
             done
           fi
 
+
+      - name: Deploy panel to Cloudflare Pages (direct upload)
+        if: success()
+        continue-on-error: true
+        run: npx --yes wrangler@3 pages deploy docs --project-name=aegis-lab --branch=main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       - name: Re-arm next cycle
         if: success()
         continue-on-error: true

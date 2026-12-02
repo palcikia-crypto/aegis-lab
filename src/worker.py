@@ -96,9 +96,13 @@ def run_cycle():
     symbol_bars = {}
     sources = {}
     for sym in symbols:
-        bars, src = market.fetch_klines(sym, limit=800)
-        symbol_bars[sym] = bars
-        sources[sym] = src
+        try:
+            bars, src = market.fetch_klines(sym, limit=800)
+            symbol_bars[sym] = bars
+            sources[sym] = src
+        except Exception as e:
+            # one dead symbol must not kill the whole cycle
+            sources[sym] = "error: " + str(e)[:100]
         time.sleep(0.2)
 
     # 1) resolve open positions against fresh bars (updates adapt brain)
