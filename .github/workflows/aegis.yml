@@ -52,10 +52,17 @@ jobs:
           fi
 
 
-      - name: Deploy panel to Cloudflare Pages (direct upload)
+      - name: Deploy panel to Cloudflare Pages (direct upload, throttled)
         if: success()
         continue-on-error: true
-        run: npx --yes wrangler@3 pages deploy docs --project-name=aegis-lab --branch=main --commit-dirty=true
+        run: |
+          H=$(date -u +%H); M=$(date -u +%M)
+          # CF Pages quota: ~500 deploys/month -> max ~12/day
+          if [ $((10#$H % 2)) -eq 0 ] && [ "$M" -lt 6 ]; then
+            npx --yes wrangler@3 pages deploy docs --project-name=aegis-lab --branch=main --commit-dirty=true
+          else
+            echo "skip (throttle: every 2h; real-time panel lives on GitHub Pages)"
+          fi
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
