@@ -5,12 +5,81 @@
  "consec_losses": 2,
  "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "ETHUSDT-1796227999745",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "entry": 1671.37,
+   "dist": 6.573,
+   "rr": 1.8,
+   "tp": 1659.5386,
+   "sl": 1677.943,
+   "qty": 0.1,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796227999745,
+   "expires_ts": 1796228719745,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 1671.37,
+    "ema_fast": 1667.748667,
+    "ema_slow": 1665.860043,
+    "momentum": 4.97,
+    "vol_spike": 0.929,
+    "atr15": 9.39,
+    "rsi14": 80.68,
+    "bb_z": 2.434,
+    "don_hi": 1686.72,
+    "don_lo": 1655.12,
+    "adx15": 15.04,
+    "atr_pct": 0.638,
+    "ts": 1796227800000
+   }
+  },
+  {
+   "id": "NVDAUSDT-1796227999745",
+   "symbol": "NVDAUSDT",
+   "side": "long",
+   "entry": 152.42,
+   "dist": 0.973,
+   "rr": 1.8,
+   "tp": 154.1714,
+   "sl": 151.447,
+   "qty": 0.778,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796227999745,
+   "expires_ts": 1796228719745,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "trend_follow",
+   "regime": "trend_up",
+   "features": {
+    "close": 152.42,
+    "ema_fast": 151.681333,
+    "ema_slow": 151.548571,
+    "momentum": 0.82,
+    "vol_spike": 4.434,
+    "atr15": 1.39,
+    "rsi14": 71.89,
+    "bb_z": 3.313,
+    "don_hi": 155.68,
+    "don_lo": 149.53,
+    "adx15": 28.77,
+    "atr_pct": 0.851,
+    "ts": 1796227800000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 104,
    "ewma": -0.5211,
-   "blocked": 18
+   "blocked": 20
   },
   "baseline|volatile": {
    "n": 31,
@@ -43,5 +112,5 @@
   "losses": 117,
   "pnl": -36.955339847894194
  },
- "updated": 1796227458504
+ "updated": 1796227999745
 }
