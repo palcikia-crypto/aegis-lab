@@ -1,43 +1,43 @@
 {
- "equity": 966.028767684785,
+ "equity": 965.1119461149046,
  "day_key": 20789,
  "day_start_equity": 965.1599391236527,
- "consec_losses": 2,
+ "consec_losses": 3,
  "paused_until": 1796139368138,
  "halted_until": 0,
  "positions": [
   {
-   "id": "SOXLUSDT-1796189231814",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 41.78,
-   "dist": 0.4045,
+   "id": "SNDKUSDT-1796189617437",
+   "symbol": "SNDKUSDT",
+   "side": "long",
+   "entry": 89.9,
+   "dist": 0.4825,
    "rr": 1.8,
-   "tp": 41.0519,
-   "sl": 42.1845,
-   "qty": 1.979,
+   "tp": 90.7685,
+   "sl": 89.4175,
+   "qty": 1.524,
    "risk": 0.9,
    "ttl": 720,
-   "opened_ts": 1796189231814,
-   "expires_ts": 1796189951814,
+   "opened_ts": 1796189617437,
+   "expires_ts": 1796190337437,
    "status": "open",
    "source": "lab-paper",
-   "strategy": "trend_follow",
-   "regime": "trend_down",
+   "strategy": "baseline",
+   "regime": "range",
    "features": {
-    "close": 41.78,
-    "ema_fast": 41.785333,
-    "ema_slow": 41.887359,
-    "momentum": -0.18,
-    "vol_spike": 2.037,
-    "atr15": 0.577857,
-    "rsi14": 27.85,
-    "bb_z": -0.914,
-    "don_hi": 44.89,
-    "don_lo": 41.36,
-    "adx15": 31.12,
-    "atr_pct": 0.191,
-    "ts": 1796189160000
+    "close": 89.9,
+    "ema_fast": 89.643111,
+    "ema_slow": 89.606494,
+    "momentum": 0.48,
+    "vol_spike": 1.512,
+    "atr15": 0.689286,
+    "rsi14": 65.74,
+    "bb_z": 1.765,
+    "don_hi": 92.49,
+    "don_lo": 88.76,
+    "adx15": 18.95,
+    "atr_pct": 0.0,
+    "ts": 1796189520000
    }
   }
  ],
@@ -45,7 +45,7 @@
   "baseline|range": {
    "n": 103,
    "ewma": -0.4314,
-   "blocked": 39
+   "blocked": 0
   },
   "baseline|volatile": {
    "n": 31,
@@ -67,15 +67,15 @@
    "ewma": 0.0552
   },
   "trend_follow|trend_down": {
-   "n": 1,
-   "ewma": -0.0946
+   "n": 2,
+   "ewma": -0.2332
   }
  },
  "stats": {
-  "trades": 173,
+  "trades": 174,
   "wins": 69,
-  "losses": 104,
-  "pnl": -33.971232315215545
+  "losses": 105,
+  "pnl": -34.88805388509586
  },
- "updated": 1796189231814
+ "updated": 1796189617437
 }
