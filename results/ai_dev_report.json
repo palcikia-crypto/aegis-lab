@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-02 12:02:59 UTC",
+ "ts": "2026-12-02 13:03:36 UTC",
  "ok": true,
- "latency_s": 8.6,
+ "latency_s": 6.1,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Торговля идёт с небольшим убытком, последние сделки показывают нестабильность. Необходимо проанализировать параметры и результаты, чтобы найти причину нестабильности и принять меры для улучшения торговли.",
+ "thoughts": "Осмотрел состояние системы и результаты. Торговля идёт с небольшим убытком, последние сделки показывают нестабильность. Буду ставить эксперименты с вариантами параметров, чтобы найти оптимальные настройки.",
  "params_applied": [
   {
    "param": "fee_edge_mult",
-   "value": 2.8,
-   "reason": "Увеличить fee_edge_mult для снижения количества сделок с низкой прибылью"
+   "value": 3.2,
+   "reason": "Повышение fee_edge_mult для увеличения прибыльности сделок"
   },
   {
    "param": "ttl_min",
-   "value": 540,
-   "reason": "Увеличить ttl_min для снижения количества сделок с коротким тайм-аутом"
+   "value": 480,
+   "reason": "Уменьшение ttl_min для увеличения частоты сделок"
   }
  ],
  "experiments": [
@@ -21,50 +21,48 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 85,
-   "wr": 31.8,
-   "pnl": -17.45
+   "trades": 55,
+   "wr": 29.1,
+   "pnl": -11.13
   },
   {
    "name": "exp1",
    "params": {
-    "fee_edge_mult": 2.8,
-    "ttl_min": 540,
-    "ttl_max": 780
+    "fee_edge_mult": 3.2,
+    "ttl_min": 480,
+    "ttl_max": 720
    },
    "score": -1000000000.0,
-   "trades": 55,
-   "wr": 27.3,
-   "pnl": -11.49
+   "trades": 32,
+   "wr": 37.5,
+   "pnl": -5.37
   },
   {
    "name": "exp2",
    "params": {
-    "risk_per_trade": 1.1,
-    "loss_streak_pause": 7
+    "atr_k": 0.8,
+    "vol_spike_min": 1.4,
+    "rr": 1.9
    },
    "score": -1000000000.0,
-   "trades": 83,
-   "wr": 32.5,
-   "pnl": -19.89
+   "trades": 104,
+   "wr": 28.8,
+   "pnl": -19.96
   },
   {
    "name": "exp3",
    "params": {
-    "atr_k": 0.9,
-    "rr": 2.0
+    "max_concurrent": 2,
+    "risk_per_trade": 1.1,
+    "loss_streak_pause": 7
    },
    "score": -1000000000.0,
-   "trades": 121,
-   "wr": 25.6,
-   "pnl": -22.75
+   "trades": 54,
+   "wr": 29.6,
+   "pnl": -12.36
   }
  ],
  "experiment_applied": [],
- "module": {
-  "ok": false,
-  "error": "не исполняется: __import__ not found",
-  "purpose": "Фильтр сигналов на основе ATR и RSI"
- },
+ "module": null,
  "modules_active": 0
 }
