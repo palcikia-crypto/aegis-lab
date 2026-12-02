@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3356,
+ "steps": 3357,
  "llm_used": 6,
  "llm_day": "20261202",
  "last_plan_ts": 1796186233187,
@@ -25,17 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "увеличение_fee_edge_mult",
-   "params": {
-    "fee_edge_mult": 3.8
-   },
-   "module": null,
-   "note": "Попробовать увеличить fee_edge_mult, чтобы улучшить реализм системы",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
