@@ -12,7 +12,7 @@
   "losses": 124,
   "pnl": -24.09345131171889
  },
- "updated": 1796210284347,
+ "updated": 1796210657153,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -22,7 +22,7 @@
   "baseline|range": {
    "n": 99,
    "ewma": -0.4079,
-   "blocked": 6
+   "blocked": 7
   },
   "trend_follow|trend_down": {
    "n": 15,
