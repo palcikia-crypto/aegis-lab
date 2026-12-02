@@ -1,0 +1,99 @@
+name: CF Hub (Cloudflare ops for any repo)
+
+# Central Cloudflare hub: this repo holds CLOUDFLARE_API_TOKEN and
+# CLOUDFLARE_ACCOUNT_ID, and this workflow can deploy ANY public repo
+# (pages or workers) or verify the credentials - without adding secrets
+# to other repositories.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to do"
+        required: true
+        type: choice
+        options:
+          - doctor
+          - pages
+          - workers
+      repo:
+        description: "Target repo owner/name (empty = this repo, pages mode)"
+        required: false
+        default: ""
+      ref:
+        description: "Branch/tag of target repo"
+        required: false
+        default: "main"
+      source_dir:
+        description: "Folder to publish (pages) / worker source dir (workers)"
+        required: false
+        default: "docs"
+      project_name:
+        description: "Pages project name / Worker name"
+        required: false
+        default: "aegis-lab"
+      custom_subdomain:
+        description: "Custom domain (workers mode, optional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cf-hub-${{ github.event.inputs.repo }}-${{ github.event.inputs.mode }}
+  cancel-in-progress: false
+
+jobs:
+  doctor:
+    if: ${{ github.event.inputs.mode == 'doctor' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify Cloudflare credentials
+        run: |
+          set -uo pipefail
+          TOKEN=${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACC=${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          echo "## CF Hub doctor" >> "$GITHUB_STEP_SUMMARY"
+          code=$(curl -s -o /tmp/v.json -w '%{http_code}' -H "Authorization: Bearer $TOKEN" https://api.cloudflare.com/client/v4/user/tokens/verify)
+          ok=$(jq -r '.success // false' /tmp/v.json 2>/dev/null || echo false)
+          st=$(jq -r '.result.status // "?"' /tmp/v.json 2>/dev/null || echo "?")
+          echo "- token verify: HTTP $code, success=$ok, status=$st" >> "$GITHUB_STEP_SUMMARY"
+          acc=$(curl -s -H "Authorization: Bearer $TOKEN" "https://api.cloudflare.com/client/v4/accounts/$ACC")
+          echo $(echo "$acc" | jq -c '{success, name: .result.name, errors}') >> "$GITHUB_STEP_SUMMARY"
+          wrk=$(curl -s -H "Authorization: Bearer $TOKEN" "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/scripts")
+          echo "- workers: $(echo "$wrk" | jq -c '[.result[]?.id]')" >> "$GITHUB_STEP_SUMMARY"
+
+  pages:
+    if: ${{ github.event.inputs.mode == 'pages' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.inputs.repo != '' && github.event.inputs.repo || github.repository }}
+          ref: ${{ github.event.inputs.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Deploy to Cloudflare Pages (direct upload)
+        run: |
+          npx wrangler@3 pages project create "$PRJ" --production-branch=main || true
+          npx wrangler@3 pages deploy "$DIR" --project-name="$PRJ" --branch=main --commit-dirty=true
+        env:
+          DIR: ${{ github.event.inputs.source_dir || 'docs' }}
+          PRJ: ${{ github.event.inputs.project_name || 'aegis-lab' }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+  workers:
+    if: ${{ github.event.inputs.mode == 'workers' }}
+    uses: ./.github/workflows/cloudflare-reusable-deploy.yml
+    with:
+      project_name: ${{ github.event.inputs.project_name }}
+      custom_subdomain: ${{ github.event.inputs.custom_subdomain }}
+      source_dir: ${{ github.event.inputs.source_dir }}
+      edgetunnel_repo: cmliu/edgetunnel
+      kv_namespace_name: KV_EDGETUNNEL
+    secrets: inherit
