@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3312,
+ "steps": 3313,
  "llm_used": 1,
  "llm_day": "20261202",
  "last_plan_ts": 1796169621123,
@@ -25,31 +25,8 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "exp1",
-   "params": {
-    "risk_per_trade": 0.7,
-    "atr_k": 0.8
-   },
-   "module": null,
-   "note": "Уменьшение риска и увеличение чувствительности к волатильности",
-   "rejected": []
-  },
-  {
-   "name": "exp2",
-   "params": {
-    "fee_edge_mult": 3.5
-   },
-   "module": {
-    "name": "filter_signal",
-    "error": "нет NAME (str, snake_case)"
-   },
-   "note": "Добавление модуля-фильтра для сигналов с высокой волатильностью",
-   "rejected": []
-  }
- ],
- "q_idx": 1,
+ "queue": [],
+ "q_idx": 0,
  "best": null,
  "promoted": [],
  "ckpts": 0,
