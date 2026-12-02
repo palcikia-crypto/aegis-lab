@@ -1,87 +1,18 @@
 {
- "equity": 975.9065486882818,
+ "equity": 976.4997319962164,
  "day_key": 20789,
  "day_start_equity": 978.2398717313134,
- "consec_losses": 3,
+ "consec_losses": 0,
  "paused_until": 1795184576243,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOXLUSDT-1796217878094",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 42.73,
-   "dist": 0.345,
-   "rr": 1.8,
-   "tp": 43.351,
-   "sl": 42.385,
-   "qty": 2.27,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796217878094,
-   "expires_ts": 1796218598094,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 42.73,
-    "ema_fast": 42.384222,
-    "ema_slow": 42.117446,
-    "momentum": 0.73,
-    "vol_spike": 1.566,
-    "atr15": 0.492857,
-    "rsi14": 77.46,
-    "bb_z": 2.267,
-    "don_hi": 42.64,
-    "don_lo": 40.73,
-    "adx15": 26.53,
-    "atr_pct": 0.957,
-    "ts": 1796217780000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796217878094",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 89.14,
-   "dist": 0.405,
-   "rr": 1.8,
-   "tp": 89.869,
-   "sl": 88.735,
-   "qty": 1.7570000000000001,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796217878094,
-   "expires_ts": 1796218598094,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 89.14,
-    "ema_fast": 88.870667,
-    "ema_slow": 88.64,
-    "momentum": 0.65,
-    "vol_spike": 1.844,
-    "atr15": 0.578571,
-    "rsi14": 68.39,
-    "bb_z": 2.054,
-    "don_hi": 90.03,
-    "don_lo": 87.34,
-    "adx15": 25.09,
-    "atr_pct": 0.766,
-    "ts": 1796217780000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 239,
-  "wins": 115,
+  "trades": 241,
+  "wins": 117,
   "losses": 124,
-  "pnl": -24.09345131171889
+  "pnl": -23.500268003784292
  },
- "updated": 1796218283524,
+ "updated": 1796218660013,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -99,8 +30,8 @@
    "blocked": 1
   },
   "baseline|trend_up": {
-   "n": 11,
-   "ewma": -0.2536
+   "n": 13,
+   "ewma": -0.0946
   },
   "trend_follow|trend_up": {
    "n": 16,
