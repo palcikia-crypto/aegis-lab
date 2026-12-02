@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 3331,
- "llm_used": 3,
+ "phase": "evaluate",
+ "steps": 3332,
+ "llm_used": 4,
  "llm_day": "20261202",
- "last_plan_ts": 1796174226847,
+ "last_plan_ts": 1796177131753,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,19 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "test1",
+   "params": {
+    "fee_edge_mult": 3.5,
+    "ttl_min": 480,
+    "risk_per_trade": 0.9
+   },
+   "module": null,
+   "note": "Попробовать увеличить fee_edge_mult и уменьшить ttl_min",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
