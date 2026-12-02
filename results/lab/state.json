@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3311,
+ "steps": 3312,
  "llm_used": 1,
  "llm_day": "20261202",
  "last_plan_ts": 1796169621123,
@@ -49,7 +49,7 @@
    "rejected": []
   }
  ],
- "q_idx": 0,
+ "q_idx": 1,
  "best": null,
  "promoted": [],
  "ckpts": 0,
