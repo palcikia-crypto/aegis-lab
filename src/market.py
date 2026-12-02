@@ -61,19 +61,44 @@ def fetch_klines_binance(symbol, interval="1m", limit=500):
 
 
 def fetch_klines_okx(symbol, limit=200):
+    """OKX candles with pagination.
+
+    /market/candles serves at most 300 bars, but 15m-resampled
+    indicators (ADX, Donchian, ATR percentile) need ~450+ 1m bars.
+    Older pages are pulled from /market/history-candles so the live
+    feature window matches what the sandbox optimized on. (fix 2026-12-02:
+    live ADX was always None because of the 300-bar cap -> trend regimes
+    were never detected in live cycles.)
+    """
     inst = symbol.replace("USDT", "-USDT-SWAP")
+    by_ts = {}
     url = (f"https://www.okx.com/api/v5/market/candles"
            f"?instId={inst}&bar=1m&limit={min(limit, 300)}")
     data = _get_json(url)
     rows = data.get("data") or []
     if not rows:
         raise RuntimeError(f"okx klines empty for {symbol}: {data}")
-    bars = [{"ts": int(b[0]), "o": float(b[1]), "h": float(b[2]),
+    for b in rows:
+        by_ts[int(b[0])] = b
+    oldest = min(by_ts)
+    while len(by_ts) < limit:
+        url2 = (f"https://www.okx.com/api/v5/market/history-candles"
+                f"?instId={inst}&bar=1m&limit=100&after={oldest}")
+        rows2 = _get_json(url2).get("data") or []
+        if not rows2:
+            break
+        for b in rows2:
+            by_ts[int(b[0])] = b
+        new_oldest = min(by_ts)
+        if new_oldest >= oldest:
+            break
+        oldest = new_oldest
+        time.sleep(0.15)
+    bars = [{"ts": ts, "o": float(b[1]), "h": float(b[2]),
              "l": float(b[3]), "c": float(b[4]), "v": float(b[5])}
-            for b in rows]
+            for ts, b in by_ts.items()]
     bars.sort(key=lambda x: x["ts"])
     return bars, "okx"
-
 
 def fetch_klines(symbol, limit=200):
     """Try configured sources in order; return (bars, source_name)."""
