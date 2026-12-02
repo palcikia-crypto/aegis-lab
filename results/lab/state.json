@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 3355,
- "llm_used": 5,
+ "phase": "evaluate",
+ "steps": 3356,
+ "llm_used": 6,
  "llm_day": "20261202",
- "last_plan_ts": 1796178636601,
+ "last_plan_ts": 1796186233187,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,17 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "увеличение_fee_edge_mult",
+   "params": {
+    "fee_edge_mult": 3.8
+   },
+   "module": null,
+   "note": "Попробовать увеличить fee_edge_mult, чтобы улучшить реализм системы",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
@@ -36,7 +46,7 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796053200059,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796178636550
+  "realism_mismatch": 1796186233134
  },
  "ml_seen_ts": 1796156628142,
  "ml_last_auc": 0.541,
