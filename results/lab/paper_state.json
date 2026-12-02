@@ -5,7 +5,76 @@
  "consec_losses": 0,
  "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "ZECUSDT-1796207138593",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "entry": 796.3,
+   "dist": 4.1125,
+   "rr": 1.8,
+   "tp": 788.8975,
+   "sl": 800.4125,
+   "qty": 0.177,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796207138593,
+   "expires_ts": 1796207858593,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "trend_follow",
+   "regime": "trend_down",
+   "features": {
+    "close": 796.3,
+    "ema_fast": 796.136444,
+    "ema_slow": 796.676623,
+    "momentum": -0.68,
+    "vol_spike": 1.309,
+    "atr15": 5.875,
+    "rsi14": 51.55,
+    "bb_z": -0.225,
+    "don_hi": 816.24,
+    "don_lo": 793.14,
+    "adx15": 25.78,
+    "atr_pct": 0.0,
+    "ts": 1796207040000
+   }
+  },
+  {
+   "id": "SOXLUSDT-1796207138593",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "entry": 40.83,
+   "dist": 0.337,
+   "rr": 1.8,
+   "tp": 40.2234,
+   "sl": 41.167,
+   "qty": 2.331,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796207138593,
+   "expires_ts": 1796207858593,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "trend_follow",
+   "regime": "trend_down",
+   "features": {
+    "close": 40.83,
+    "ema_fast": 40.800667,
+    "ema_slow": 40.889307,
+    "momentum": -0.12,
+    "vol_spike": 1.227,
+    "atr15": 0.481429,
+    "rsi14": 45.16,
+    "bb_z": -0.464,
+    "don_hi": 42.35,
+    "don_lo": 40.84,
+    "adx15": 25.72,
+    "atr_pct": 0.021,
+    "ts": 1796207040000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 104,
@@ -42,5 +111,5 @@
   "losses": 111,
   "pnl": -35.9478169979003
  },
- "updated": 1796206753264
+ "updated": 1796207138593
 }
