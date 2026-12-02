@@ -56,12 +56,20 @@ jobs:
         if: success()
         continue-on-error: true
         run: |
-          H=$(date -u +%H); M=$(date -u +%M)
-          # CF Pages quota: ~500 deploys/month -> max ~12/day
-          if [ $((10#$H % 2)) -eq 0 ] && [ "$M" -lt 6 ]; then
+          # Deploy only when something real happened (trade/position/equity)
+          # or every 12h as a heartbeat. Keeps CF Pages quota (~500/mo) safe.
+          CUR=$(jq -r '[.equity*100|floor, (.positions|length), .stats.trades]|@tsv' results/state.json 2>/dev/null || echo "?")
+          TS_NOW=$(date -u +%s)
+          PREV=""; PREV_TS=0
+          if [ -f docs/panel_fp.txt ]; then read -r PREV PREV_TS < docs/panel_fp.txt; fi
+          NEED=0
+          [ "$CUR" != "$PREV" ] && NEED=1
+          [ $((TS_NOW - PREV_TS)) -gt 43200 ] && NEED=1
+          if [ "$NEED" = "1" ]; then
             npx --yes wrangler@3 pages deploy docs --project-name=aegis-lab --branch=main --commit-dirty=true
+            echo "$CUR $TS_NOW" > docs/panel_fp.txt
           else
-            echo "skip (throttle: every 2h; real-time panel lives on GitHub Pages)"
+            echo "skip: panel state unchanged since last deploy"
           fi
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
