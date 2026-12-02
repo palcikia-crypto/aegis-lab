@@ -5,14 +5,49 @@
  "consec_losses": 1,
  "paused_until": 1795184576243,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SOXLUSDT-1796200753295",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "entry": 41.45,
+   "dist": 0.3345,
+   "rr": 1.8,
+   "tp": 40.8479,
+   "sl": 41.7845,
+   "qty": 2.34,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796200753295,
+   "expires_ts": 1796201473295,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 41.45,
+    "ema_fast": 41.744222,
+    "ema_slow": 41.784199,
+    "momentum": -0.56,
+    "vol_spike": 1.589,
+    "atr15": 0.477857,
+    "rsi14": 36.89,
+    "bb_z": -2.27,
+    "don_hi": 42.62,
+    "don_lo": 41.08,
+    "adx15": 33.56,
+    "atr_pct": 0.809,
+    "ts": 1796200680000
+   }
+  }
+ ],
  "stats": {
   "trades": 231,
   "wins": 111,
   "losses": 120,
   "pnl": -22.336178992309645
  },
- "updated": 1796200358972,
+ "updated": 1796200776289,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
