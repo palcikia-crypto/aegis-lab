@@ -1,45 +1,11 @@
 {
- "equity": 973.8426702886017,
+ "equity": 973.7350794767297,
  "day_key": 20790,
  "day_start_equity": 976.3035033312983,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796278904556,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SNDKUSDT-1796281868687",
-   "symbol": "SNDKUSDT",
-   "side": "short",
-   "entry": 91.59,
-   "dist": 0.544,
-   "rr": 1.8,
-   "tp": 90.6108,
-   "sl": 92.134,
-   "qty": 1.3760000000000001,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796281868687,
-   "expires_ts": 1796282588687,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 91.59,
-    "ema_fast": 91.948222,
-    "ema_slow": 91.999957,
-    "momentum": -0.58,
-    "vol_spike": 4.641,
-    "atr15": 0.777143,
-    "rsi14": 38.27,
-    "bb_z": -2.328,
-    "don_hi": 93.05,
-    "don_lo": 90.39,
-    "adx15": 29.6,
-    "atr_pct": 0.745,
-    "ts": 1796281800000
-   }
-  },
   {
    "id": "ZECUSDT-1796282493153",
    "symbol": "ZECUSDT",
@@ -107,15 +73,49 @@
     "atr_pct": 0.851,
     "ts": 1796282400000
    }
+  },
+  {
+   "id": "BTCUSDT-1796282801027",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "entry": 56098.9,
+   "dist": 410.83,
+   "rr": 1.8,
+   "tp": 55359.406,
+   "sl": 56509.73,
+   "qty": 0.001,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796282801027,
+   "expires_ts": 1796283521027,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 56098.9,
+    "ema_fast": 56312.891111,
+    "ema_slow": 56481.107792,
+    "momentum": -495.5,
+    "vol_spike": 1.656,
+    "atr15": 586.9,
+    "rsi14": 12.72,
+    "bb_z": -2.123,
+    "don_hi": 59487.5,
+    "don_lo": 56015.7,
+    "adx15": 45.45,
+    "atr_pct": 0.894,
+    "ts": 1796282700000
+   }
   }
  ],
  "stats": {
-  "trades": 262,
+  "trades": 263,
   "wins": 124,
-  "losses": 138,
-  "pnl": -26.15732971139895
+  "losses": 139,
+  "pnl": -26.264920523270945
  },
- "updated": 1796282517240,
+ "updated": 1796282827137,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -142,8 +142,8 @@
    "blocked": 4
   },
   "baseline|trend_down": {
-   "n": 30,
-   "ewma": -0.0999
+   "n": 31,
+   "ewma": -0.1028
   },
   "baseline|volatile": {
    "n": 54,
