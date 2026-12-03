@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3492,
+ "steps": 3493,
  "llm_used": 4,
  "llm_day": "20261203",
  "last_plan_ts": 1796267644507,
@@ -25,18 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_atr_test",
-   "params": {
-    "risk_per_trade": 1.2,
-    "atr_k": 1.2
-   },
-   "module": null,
-   "note": "Повышение риска и чувствительности к ATR для увеличения потенциальной прибыли",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
