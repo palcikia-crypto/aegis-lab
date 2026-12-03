@@ -1,45 +1,11 @@
 {
- "equity": 964.0254769350051,
+ "equity": 964.1426594672691,
  "day_key": 20790,
  "day_start_equity": 962.0419699555462,
  "consec_losses": 0,
  "paused_until": 1796139368138,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SOXLUSDT-1796293939601",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 42.6,
-   "dist": 0.565,
-   "rr": 1.8,
-   "tp": 43.617,
-   "sl": 42.035,
-   "qty": 1.46,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796293939601,
-   "expires_ts": 1796294659601,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "trend_follow",
-   "regime": "trend_up",
-   "features": {
-    "close": 42.6,
-    "ema_fast": 42.736,
-    "ema_slow": 42.52381,
-    "momentum": 0.11,
-    "vol_spike": 1.285,
-    "atr15": 0.807143,
-    "rsi14": 58.27,
-    "bb_z": 0.138,
-    "don_hi": 44.7,
-    "don_lo": 41.1,
-    "adx15": 26.6,
-    "atr_pct": 0.149,
-    "ts": 1796293860000
-   }
-  },
   {
    "id": "ZECUSDT-1796294307780",
    "symbol": "ZECUSDT",
@@ -97,20 +63,20 @@
    "blocked": 0
   },
   "trend_follow|trend_up": {
-   "n": 19,
-   "ewma": -0.0516
+   "n": 20,
+   "ewma": -0.0243
   },
   "trend_follow|trend_down": {
    "n": 13,
    "ewma": -0.3579,
-   "blocked": 1
+   "blocked": 2
   }
  },
  "stats": {
-  "trades": 211,
-  "wins": 88,
+  "trades": 212,
+  "wins": 89,
   "losses": 123,
-  "pnl": -35.97452306499525
+  "pnl": -35.85734053273126
  },
- "updated": 1796294307780
+ "updated": 1796294680272
 }
