@@ -39,6 +39,40 @@
     "atr_pct": 0.277,
     "ts": 1796307600000
    }
+  },
+  {
+   "id": "ZECUSDT-1796308156916",
+   "symbol": "ZECUSDT",
+   "side": "long",
+   "entry": 829.34,
+   "dist": 15.576,
+   "rr": 1.8,
+   "tp": 857.3768,
+   "sl": 813.764,
+   "qty": 0.054,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796308156916,
+   "expires_ts": 1796308876916,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "trend_follow",
+   "regime": "trend_up",
+   "features": {
+    "close": 829.34,
+    "ema_fast": 816.023556,
+    "ema_slow": 812.820519,
+    "momentum": 18.74,
+    "vol_spike": 1.152,
+    "atr15": 22.251429,
+    "rsi14": 77.0,
+    "bb_z": 2.006,
+    "don_hi": 839.82,
+    "don_lo": 682.56,
+    "adx15": 41.75,
+    "atr_pct": 0.979,
+    "ts": 1796308080000
+   }
   }
  ],
  "adapt": {
@@ -50,7 +84,7 @@
   "baseline|volatile": {
    "n": 31,
    "ewma": -0.5857,
-   "blocked": 25
+   "blocked": 26
   },
   "breakout|volatile": {
    "n": 10,
@@ -78,5 +112,5 @@
   "losses": 133,
   "pnl": -33.25007149406832
  },
- "updated": 1796307768343
+ "updated": 1796308156916
 }
