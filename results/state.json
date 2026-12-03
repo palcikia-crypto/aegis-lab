@@ -1,45 +1,11 @@
 {
- "equity": 973.9127681337166,
+ "equity": 972.9947540382061,
  "day_key": 20790,
  "day_start_equity": 976.3035033312983,
- "consec_losses": 4,
+ "consec_losses": 5,
  "paused_until": 1795184576243,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SOXLUSDT-1796274305424",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 44.42,
-   "dist": 0.392,
-   "rr": 1.8,
-   "tp": 43.7144,
-   "sl": 44.812,
-   "qty": 2.02,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796274305424,
-   "expires_ts": 1796275025424,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 44.42,
-    "ema_fast": 44.722222,
-    "ema_slow": 44.774545,
-    "momentum": -0.51,
-    "vol_spike": 2.908,
-    "atr15": 0.56,
-    "rsi14": 30.0,
-    "bb_z": -3.109,
-    "don_hi": 45.04,
-    "don_lo": 40.32,
-    "adx15": 37.98,
-    "atr_pct": 0.447,
-    "ts": 1796274240000
-   }
-  },
   {
    "id": "SNDKUSDT-1796274305424",
    "symbol": "SNDKUSDT",
@@ -76,12 +42,12 @@
   }
  ],
  "stats": {
-  "trades": 257,
+  "trades": 258,
   "wins": 121,
-  "losses": 136,
-  "pnl": -26.087231866284167
+  "losses": 137,
+  "pnl": -27.005245961794554
  },
- "updated": 1796274702769,
+ "updated": 1796275014694,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -108,8 +74,8 @@
    "blocked": 4
   },
   "baseline|trend_down": {
-   "n": 26,
-   "ewma": -0.189
+   "n": 27,
+   "ewma": -0.3136
   },
   "baseline|volatile": {
    "n": 54,
