@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3469,
+ "steps": 3470,
  "llm_used": 1,
  "llm_day": "20261203",
  "last_plan_ts": 1796258820867,
@@ -25,18 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_adjust",
-   "params": {
-    "risk_per_trade": 0.8,
-    "loss_streak_pause": 5
-   },
-   "module": null,
-   "note": "Попробовать уменьшить риск на сделку и увеличить паузу после серии проигрышных сделок",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
