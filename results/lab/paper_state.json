@@ -34,7 +34,7 @@
   "trend_follow|trend_down": {
    "n": 13,
    "ewma": -0.3579,
-   "blocked": 4
+   "blocked": 6
   }
  },
  "stats": {
@@ -43,5 +43,5 @@
   "losses": 121,
   "pnl": -36.81582637514764
  },
- "updated": 1796274018822
+ "updated": 1796274337887
 }
