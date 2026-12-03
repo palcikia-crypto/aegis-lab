@@ -1,79 +1,11 @@
 {
- "equity": 964.8988343419416,
+ "equity": 966.5506002633424,
  "day_key": 20790,
  "day_start_equity": 962.0419699555462,
  "consec_losses": 0,
  "paused_until": 1796139368138,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "ETHUSDT-1796305622142",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "entry": 1541.11,
-   "dist": 12.9975,
-   "rr": 1.8,
-   "tp": 1564.5055,
-   "sl": 1528.1125,
-   "qty": 0.06,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796305622142,
-   "expires_ts": 1796306342142,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "trend_follow",
-   "regime": "trend_up",
-   "features": {
-    "close": 1541.11,
-    "ema_fast": 1535.798889,
-    "ema_slow": 1532.372771,
-    "momentum": 11.99,
-    "vol_spike": 1.29,
-    "atr15": 18.567857,
-    "rsi14": 67.68,
-    "bb_z": 1.555,
-    "don_hi": 1576.99,
-    "don_lo": 1478.0,
-    "adx15": 61.87,
-    "atr_pct": 0.532,
-    "ts": 1796305560000
-   }
-  },
-  {
-   "id": "ZECUSDT-1796305622142",
-   "symbol": "ZECUSDT",
-   "side": "long",
-   "entry": 750.16,
-   "dist": 10.696,
-   "rr": 1.8,
-   "tp": 769.4128,
-   "sl": 739.464,
-   "qty": 0.077,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796305622142,
-   "expires_ts": 1796306342142,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "trend_follow",
-   "regime": "trend_up",
-   "features": {
-    "close": 750.16,
-    "ema_fast": 746.108444,
-    "ema_slow": 739.450476,
-    "momentum": 11.19,
-    "vol_spike": 1.455,
-    "atr15": 15.28,
-    "rsi14": 68.55,
-    "bb_z": 1.326,
-    "don_hi": 756.07,
-    "don_lo": 682.56,
-    "adx15": 39.16,
-    "atr_pct": 0.596,
-    "ts": 1796305560000
-   }
-  },
   {
    "id": "SOXLUSDT-1796306022307",
    "symbol": "SOXLUSDT",
@@ -107,6 +39,40 @@
     "atr_pct": 0.085,
     "ts": 1796305920000
    }
+  },
+  {
+   "id": "ZECUSDT-1796306438505",
+   "symbol": "ZECUSDT",
+   "side": "long",
+   "entry": 764.48,
+   "dist": 11.061,
+   "rr": 1.8,
+   "tp": 784.3898,
+   "sl": 753.419,
+   "qty": 0.075,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796306438505,
+   "expires_ts": 1796307158505,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "trend_follow",
+   "regime": "trend_up",
+   "features": {
+    "close": 764.48,
+    "ema_fast": 760.473778,
+    "ema_slow": 754.834978,
+    "momentum": 5.61,
+    "vol_spike": 1.376,
+    "atr15": 15.801429,
+    "rsi14": 56.19,
+    "bb_z": 1.235,
+    "don_hi": 756.07,
+    "don_lo": 682.56,
+    "adx15": 38.55,
+    "atr_pct": 0.766,
+    "ts": 1796306340000
+   }
   }
  ],
  "adapt": {
@@ -131,8 +97,8 @@
    "blocked": 0
   },
   "trend_follow|trend_up": {
-   "n": 26,
-   "ewma": 0.4141
+   "n": 28,
+   "ewma": 0.5684
   },
   "trend_follow|trend_down": {
    "n": 18,
@@ -141,10 +107,10 @@
   }
  },
  "stats": {
-  "trades": 224,
-  "wins": 94,
+  "trades": 226,
+  "wins": 96,
   "losses": 130,
-  "pnl": -35.10116565805905
+  "pnl": -33.44939973665825
  },
- "updated": 1796306022307
+ "updated": 1796306438505
 }
