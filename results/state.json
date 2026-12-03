@@ -1,79 +1,11 @@
 {
- "equity": 972.3932268720757,
+ "equity": 971.5889482396277,
  "day_key": 20790,
  "day_start_equity": 976.3035033312983,
- "consec_losses": 5,
- "paused_until": 1796278904556,
+ "consec_losses": 0,
+ "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "ETHUSDT-1796285814498",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "entry": 1579.69,
-   "dist": 12.2295,
-   "rr": 1.8,
-   "tp": 1601.7031,
-   "sl": 1567.4605,
-   "qty": 0.06,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796285814498,
-   "expires_ts": 1796286534498,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 1579.69,
-    "ema_fast": 1579.452667,
-    "ema_slow": 1578.002987,
-    "momentum": 0.24,
-    "vol_spike": 2.331,
-    "atr15": 17.470714,
-    "rsi14": 60.36,
-    "bb_z": 0.861,
-    "don_hi": 1665.8,
-    "don_lo": 1566.19,
-    "adx15": 45.52,
-    "atr_pct": 0.085,
-    "ts": 1796285700000
-   }
-  },
-  {
-   "id": "SOLUSDT-1796285814498",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "entry": 66.73,
-   "dist": 0.5455,
-   "rr": 1.8,
-   "tp": 65.7481,
-   "sl": 67.2755,
-   "qty": 1.4000000000000001,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796285814498,
-   "expires_ts": 1796286534498,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 66.73,
-    "ema_fast": 66.835778,
-    "ema_slow": 66.90316,
-    "momentum": -0.22,
-    "vol_spike": 1.247,
-    "atr15": 0.779286,
-    "rsi14": 38.57,
-    "bb_z": -2.279,
-    "don_hi": 71.38,
-    "don_lo": 66.14,
-    "adx15": 53.23,
-    "atr_pct": 0.255,
-    "ts": 1796285760000
-   }
-  },
   {
    "id": "ZECUSDT-1796286136132",
    "symbol": "ZECUSDT",
@@ -110,12 +42,12 @@
   }
  ],
  "stats": {
-  "trades": 267,
+  "trades": 269,
   "wins": 124,
-  "losses": 143,
-  "pnl": -27.60677312792491
+  "losses": 145,
+  "pnl": -28.411051760372928
  },
- "updated": 1796286461802,
+ "updated": 1796286773951,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -133,8 +65,8 @@
    "blocked": 4
   },
   "baseline|trend_up": {
-   "n": 26,
-   "ewma": -0.1502
+   "n": 27,
+   "ewma": -0.1956
   },
   "trend_follow|trend_up": {
    "n": 17,
@@ -142,8 +74,8 @@
    "blocked": 4
   },
   "baseline|trend_down": {
-   "n": 32,
-   "ewma": -0.1434
+   "n": 33,
+   "ewma": -0.1881
   },
   "baseline|volatile": {
    "n": 54,
