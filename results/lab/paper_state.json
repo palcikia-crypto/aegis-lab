@@ -1,45 +1,11 @@
 {
- "equity": 963.6629730492259,
+ "equity": 964.0254769350051,
  "day_key": 20790,
  "day_start_equity": 962.0419699555462,
- "consec_losses": 2,
+ "consec_losses": 0,
  "paused_until": 1796139368138,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SNDKUSDT-1796293573326",
-   "symbol": "SNDKUSDT",
-   "side": "short",
-   "entry": 92.68,
-   "dist": 0.7585,
-   "rr": 1.8,
-   "tp": 91.3147,
-   "sl": 93.4385,
-   "qty": 1.034,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796293573326,
-   "expires_ts": 1796294293326,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 92.68,
-    "ema_fast": 92.224889,
-    "ema_slow": 91.948831,
-    "momentum": 0.81,
-    "vol_spike": 0.562,
-    "atr15": 1.083571,
-    "rsi14": 73.98,
-    "bb_z": 2.246,
-    "don_hi": 93.47,
-    "don_lo": 89.93,
-    "adx15": 20.64,
-    "atr_pct": 0.809,
-    "ts": 1796293500000
-   }
-  },
   {
    "id": "SOXLUSDT-1796293939601",
    "symbol": "SOXLUSDT",
@@ -73,6 +39,40 @@
     "atr_pct": 0.149,
     "ts": 1796293860000
    }
+  },
+  {
+   "id": "ZECUSDT-1796294307780",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "entry": 717.9,
+   "dist": 8.781,
+   "rr": 1.8,
+   "tp": 702.0942,
+   "sl": 726.681,
+   "qty": 0.093,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796294307780,
+   "expires_ts": 1796295027780,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "trend_follow",
+   "regime": "trend_down",
+   "features": {
+    "close": 717.9,
+    "ema_fast": 718.153333,
+    "ema_slow": 720.422511,
+    "momentum": -5.81,
+    "vol_spike": 1.756,
+    "atr15": 12.544286,
+    "rsi14": 42.67,
+    "bb_z": -0.848,
+    "don_hi": 751.83,
+    "don_lo": 703.59,
+    "adx15": 50.41,
+    "atr_pct": 0.66,
+    "ts": 1796294220000
+   }
   }
  ],
  "adapt": {
@@ -92,8 +92,8 @@
    "blocked": 20
   },
   "mean_reversion|range": {
-   "n": 33,
-   "ewma": 0.073,
+   "n": 34,
+   "ewma": 0.1225,
    "blocked": 0
   },
   "trend_follow|trend_up": {
@@ -103,14 +103,14 @@
   "trend_follow|trend_down": {
    "n": 13,
    "ewma": -0.3579,
-   "blocked": 37
+   "blocked": 1
   }
  },
  "stats": {
-  "trades": 210,
-  "wins": 87,
+  "trades": 211,
+  "wins": 88,
   "losses": 123,
-  "pnl": -36.33702695077445
+  "pnl": -35.97452306499525
  },
- "updated": 1796293939601
+ "updated": 1796294307780
 }
