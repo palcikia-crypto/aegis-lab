@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-03 03:51 UTC",
+ "ts": "2026-12-03 04:04 UTC",
  "books": {
-  "SOXLUSDT": {
-   "symbol": "SOXLUSDT",
-   "bid": 44.61,
-   "ask": 44.62,
-   "spread_bps": 2.24,
-   "imbalance": -0.08,
-   "depth_bid_usd": 829613,
-   "depth_ask_usd": 976044,
-   "ts": 1796269910736
+  "SNDKUSDT": {
+   "symbol": "SNDKUSDT",
+   "bid": 92.67,
+   "ask": 92.68,
+   "spread_bps": 1.08,
+   "imbalance": -0.037,
+   "depth_bid_usd": 322999,
+   "depth_ask_usd": 348103,
+   "ts": 1796270670947
   }
  }
 }
