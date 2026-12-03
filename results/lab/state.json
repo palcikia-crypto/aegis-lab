@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3484,
+ "steps": 3485,
  "llm_used": 3,
  "llm_day": "20261203",
  "last_plan_ts": 1796264669785,
@@ -25,21 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "test1",
-   "params": {
-    "fee_edge_mult": 3.0,
-    "ttl_min": 300
-   },
-   "module": {
-    "name": "filter_volatility",
-    "error": "нет NAME (str, snake_case)"
-   },
-   "note": "Повышаем fee_edge_mult и ttl_min для увеличения прибыли",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": null,
  "promoted": [],
