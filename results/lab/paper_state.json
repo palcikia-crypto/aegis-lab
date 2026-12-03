@@ -5,7 +5,42 @@
  "consec_losses": 1,
  "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SNDKUSDT-1796272284209",
+   "symbol": "SNDKUSDT",
+   "side": "long",
+   "entry": 92.65,
+   "dist": 0.514,
+   "rr": 1.8,
+   "tp": 93.5752,
+   "sl": 92.136,
+   "qty": 1.439,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796272284209,
+   "expires_ts": 1796273004209,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "trend_follow",
+   "regime": "trend_up",
+   "features": {
+    "close": 92.65,
+    "ema_fast": 92.468667,
+    "ema_slow": 92.315368,
+    "momentum": 0.33,
+    "vol_spike": 1.186,
+    "atr15": 0.734286,
+    "rsi14": 67.63,
+    "bb_z": 1.554,
+    "don_hi": 92.89,
+    "don_lo": 87.63,
+    "adx15": 32.93,
+    "atr_pct": 0.0,
+    "ts": 1796272200000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 104,
@@ -43,5 +78,5 @@
   "losses": 121,
   "pnl": -36.83049267523525
  },
- "updated": 1796271967977
+ "updated": 1796272284209
 }
