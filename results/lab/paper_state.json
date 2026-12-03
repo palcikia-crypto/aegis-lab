@@ -1,43 +1,43 @@
 {
- "equity": 961.8783776882751,
+ "equity": 961.8267563795531,
  "day_key": 20790,
  "day_start_equity": 962.0419699555462,
- "consec_losses": 1,
+ "consec_losses": 2,
  "paused_until": 1796139368138,
  "halted_until": 0,
  "positions": [
   {
-   "id": "BTCUSDT-1796303579263",
-   "symbol": "BTCUSDT",
+   "id": "ZECUSDT-1796304485141",
+   "symbol": "ZECUSDT",
    "side": "long",
-   "entry": 52076.0,
-   "dist": 641.28,
+   "entry": 732.21,
+   "dist": 10.1575,
    "rr": 1.8,
-   "tp": 53230.304,
-   "sl": 51434.72,
-   "qty": 0.001,
+   "tp": 750.4935,
+   "sl": 722.0525,
+   "qty": 0.081,
    "risk": 0.9,
    "ttl": 720,
-   "opened_ts": 1796303579263,
-   "expires_ts": 1796304299263,
+   "opened_ts": 1796304485141,
+   "expires_ts": 1796305205141,
    "status": "open",
    "source": "lab-paper",
    "strategy": "trend_follow",
    "regime": "trend_up",
    "features": {
-    "close": 52076.0,
-    "ema_fast": 51853.342222,
-    "ema_slow": 51553.255411,
-    "momentum": 570.5,
-    "vol_spike": 1.232,
-    "atr15": 916.114286,
-    "rsi14": 70.99,
-    "bb_z": 1.604,
-    "don_hi": 56440.0,
-    "don_lo": 50810.2,
-    "adx15": 75.57,
-    "atr_pct": 0.851,
-    "ts": 1796303460000
+    "close": 732.21,
+    "ema_fast": 724.498889,
+    "ema_slow": 721.055022,
+    "momentum": 12.5,
+    "vol_spike": 1.999,
+    "atr15": 14.510714,
+    "rsi14": 69.11,
+    "bb_z": 2.778,
+    "don_hi": 736.66,
+    "don_lo": 682.56,
+    "adx15": 39.83,
+    "atr_pct": 0.745,
+    "ts": 1796304420000
    }
   }
  ],
@@ -63,8 +63,8 @@
    "blocked": 0
   },
   "trend_follow|trend_up": {
-   "n": 22,
-   "ewma": -0.0766
+   "n": 23,
+   "ewma": -0.0737
   },
   "trend_follow|trend_down": {
    "n": 18,
@@ -73,10 +73,10 @@
   }
  },
  "stats": {
-  "trades": 220,
+  "trades": 221,
   "wins": 91,
-  "losses": 129,
-  "pnl": -38.12162231172545
+  "losses": 130,
+  "pnl": -38.17324362044745
  },
- "updated": 1796304107435
+ "updated": 1796304485141
 }
