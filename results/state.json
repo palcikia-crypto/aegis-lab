@@ -1,45 +1,11 @@
 {
- "equity": 974.6435740961683,
+ "equity": 975.7412368884084,
  "day_key": 20790,
  "day_start_equity": 976.3035033312983,
- "consec_losses": 5,
+ "consec_losses": 0,
  "paused_until": 1795184576243,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SOXLUSDT-1796268951896",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 43.81,
-   "dist": 0.469,
-   "rr": 1.8,
-   "tp": 44.6542,
-   "sl": 43.341,
-   "qty": 1.72,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796268951896,
-   "expires_ts": 1796269671896,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 43.81,
-    "ema_fast": 43.782444,
-    "ema_slow": 43.678398,
-    "momentum": 0.04,
-    "vol_spike": 1.484,
-    "atr15": 0.67,
-    "rsi14": 56.52,
-    "bb_z": 0.879,
-    "don_hi": 43.97,
-    "don_lo": 40.23,
-    "adx15": 27.38,
-    "atr_pct": 0.043,
-    "ts": 1796268900000
-   }
-  },
   {
    "id": "SNDKUSDT-1796269576479",
    "symbol": "SNDKUSDT",
@@ -73,15 +39,49 @@
     "atr_pct": 0.043,
     "ts": 1796269500000
    }
+  },
+  {
+   "id": "SOXLUSDT-1796269888113",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "entry": 44.57,
+   "dist": 0.455,
+   "rr": 1.8,
+   "tp": 45.389,
+   "sl": 44.115,
+   "qty": 1.76,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796269888113,
+   "expires_ts": 1796270608113,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 44.57,
+    "ema_fast": 44.330889,
+    "ema_slow": 44.075195,
+    "momentum": 0.7,
+    "vol_spike": 2.691,
+    "atr15": 0.65,
+    "rsi14": 83.76,
+    "bb_z": 1.778,
+    "don_hi": 44.21,
+    "don_lo": 40.23,
+    "adx15": 28.78,
+    "atr_pct": 0.404,
+    "ts": 1796269800000
+   }
   }
  ],
  "stats": {
-  "trades": 250,
-  "wins": 119,
+  "trades": 251,
+  "wins": 120,
   "losses": 131,
-  "pnl": -25.35642590383231
+  "pnl": -24.258763111592316
  },
- "updated": 1796269598464,
+ "updated": 1796269910738,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -99,8 +99,8 @@
    "blocked": 3
   },
   "baseline|trend_up": {
-   "n": 18,
-   "ewma": -0.1122
+   "n": 19,
+   "ewma": 0.0876
   },
   "trend_follow|trend_up": {
    "n": 17,
