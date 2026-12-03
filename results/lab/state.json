@@ -1,9 +1,9 @@
 {
- "phase": "cooldown",
- "steps": 3510,
- "llm_used": 5,
+ "phase": "evaluate",
+ "steps": 3511,
+ "llm_used": 6,
  "llm_day": "20261203",
- "last_plan_ts": 1796270366071,
+ "last_plan_ts": 1796274028574,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,18 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "test1",
+   "params": {
+    "fee_edge_mult": 2.8,
+    "ttl_min": 300
+   },
+   "module": null,
+   "note": "Проверка влияния fee_edge_mult и ttl_min на результаты",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": null,
  "promoted": [],
@@ -36,13 +47,13 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796053200059,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796266531140
+  "realism_mismatch": 1796274028511
  },
  "ml_seen_ts": 1796156628142,
  "ml_last_auc": 0.541,
  "patterns_seen_ts": "2026-12-03 02:41 UTC",
  "hunt_clean": 1,
- "last_escalation": null,
+ "last_escalation": "realism_mismatch",
  "deep_scan": {
   "ts": "2026-12-03 02:35 UTC",
   "days": 90,
