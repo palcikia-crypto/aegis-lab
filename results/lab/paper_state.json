@@ -1,80 +1,11 @@
 {
- "equity": 968.7389416777727,
+ "equity": 969.5168762851887,
  "day_key": 20791,
  "day_start_equity": 968.6350479491526,
  "consec_losses": 0,
  "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "BTCUSDT-1796358619542",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "entry": 52148.2,
-   "dist": 337.32,
-   "rr": 1.8,
-   "tp": 51541.024,
-   "sl": 52485.52,
-   "qty": 0.002,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796358619542,
-   "expires_ts": 1796359339542,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 52148.2,
-    "ema_fast": 51904.724444,
-    "ema_slow": 51884.650216,
-    "momentum": 361.5,
-    "vol_spike": 1.425,
-    "atr15": 481.885714,
-    "rsi14": 75.9,
-    "bb_z": 2.604,
-    "don_hi": 53803.3,
-    "don_lo": 51733.5,
-    "adx15": 13.62,
-    "atr_pct": 0.532,
-    "ts": 1796358420000
-   }
-  },
-  {
-   "id": "ETHUSDT-1796358619542",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "entry": 1590.77,
-   "dist": 7.8575,
-   "rr": 1.8,
-   "tp": 1576.6265,
-   "sl": 1598.6275,
-   "qty": 0.09,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796358619542,
-   "expires_ts": 1796359339542,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 1590.77,
-    "ema_fast": 1584.958444,
-    "ema_slow": 1585.024978,
-    "momentum": 7.47,
-    "vol_spike": 0.55,
-    "atr15": 11.225,
-    "rsi14": 72.35,
-    "bb_z": 2.414,
-    "don_hi": 1632.95,
-    "don_lo": 1580.4,
-    "adx15": 19.5,
-    "atr_pct": 0.532,
-    "ts": 1796358420000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 105,
@@ -92,8 +23,8 @@
    "blocked": 20
   },
   "mean_reversion|range": {
-   "n": 36,
-   "ewma": 0.1079,
+   "n": 38,
+   "ewma": 0.2004,
    "blocked": 0
   },
   "trend_follow|trend_up": {
@@ -103,14 +34,14 @@
   "trend_follow|trend_down": {
    "n": 18,
    "ewma": -0.4507,
-   "blocked": 20
+   "blocked": 21
   }
  },
  "stats": {
-  "trades": 239,
-  "wins": 102,
+  "trades": 241,
+  "wins": 104,
   "losses": 137,
-  "pnl": -31.261058322228067
+  "pnl": -30.483123714812074
  },
- "updated": 1796358960400
+ "updated": 1796359492080
 }

@@ -1,6 +1,6 @@
 {
- "phase": "evaluate",
- "steps": 3618,
+ "phase": "cooldown",
+ "steps": 3619,
  "llm_used": 2,
  "llm_day": "20261204",
  "last_plan_ts": 1796358638138,
@@ -60,7 +60,7 @@
  },
  "promoted": [],
  "ckpts": 1,
- "pending": 1,
+ "pending": null,
  "triggers": {
   "ml_shift": 1796292266068,
   "lab_paper_drift": 1795317820514,
