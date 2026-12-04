@@ -1,68 +1,68 @@
 {
- "equity": 844.9414679624979,
- "day_key": 20790,
- "day_start_equity": 847.9156840558419,
- "consec_losses": 0,
- "paused_until": 1796293860000,
+ "equity": 826.5262902861604,
+ "day_key": 20791,
+ "day_start_equity": 837.5613346862692,
+ "consec_losses": 4,
+ "paused_until": 1796388960000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
   "baseline|trend_down": {
-   "n": 51,
-   "ewma": -0.4001,
-   "blocked": 8
-  },
-  "baseline|trend_up": {
-   "n": 85,
-   "ewma": -0.46,
-   "blocked": 31
-  },
-  "trend_follow|trend_up": {
-   "n": 150,
-   "ewma": -0.364,
-   "blocked": 0
+   "n": 247,
+   "ewma": -0.5364,
+   "blocked": 16
   },
   "trend_follow|trend_down": {
-   "n": 55,
-   "ewma": -0.413,
-   "blocked": 13
+   "n": 142,
+   "ewma": -0.4613,
+   "blocked": 23
+  },
+  "baseline|trend_up": {
+   "n": 171,
+   "ewma": -0.3601,
+   "blocked": 34
+  },
+  "trend_follow|trend_up": {
+   "n": 53,
+   "ewma": -0.4398,
+   "blocked": 10
   },
   "baseline|range": {
-   "n": 234,
-   "ewma": -0.3879,
-   "blocked": 4
-  },
-  "baseline|volatile": {
-   "n": 32,
-   "ewma": -0.4588,
-   "blocked": 31
+   "n": 278,
+   "ewma": -0.4912,
+   "blocked": 7
   },
   "mean_reversion|range": {
-   "n": 40,
-   "ewma": -0.4971,
+   "n": 48,
+   "ewma": -0.4059,
+   "blocked": 20
+  },
+  "baseline|volatile": {
+   "n": 39,
+   "ewma": -0.5965,
    "blocked": 14
   },
   "breakout|volatile": {
-   "n": 52,
-   "ewma": 0.072,
-   "blocked": 1
+   "n": 22,
+   "ewma": -0.4524,
+   "blocked": 15
   },
   "breakout|trend_down": {
-   "n": 15,
-   "ewma": -0.4207,
-   "blocked": 32
+   "n": 23,
+   "ewma": -0.441,
+   "blocked": 17
   },
   "breakout|trend_up": {
-   "n": 78,
-   "ewma": -0.3535,
-   "blocked": 18
+   "n": 36,
+   "ewma": -0.4157,
+   "blocked": 3
   }
  },
  "stats": {
-  "trades": 792,
-  "wins": 271,
-  "losses": 521,
-  "pnl": -155.05853203750277
+  "trades": 1059,
+  "wins": 396,
+  "losses": 663,
+  "pnl": -173.47370971383847
  },
- "updated": 1796292055533
+ "updated": 1796427585558
 }
