@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-04 19:59:23 UTC",
+ "ts": "2026-12-04 21:05:47 UTC",
  "ok": true,
- "latency_s": 5.6,
+ "latency_s": 5.8,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
  "thoughts": "Осмотрел состояние системы и результаты. Торговля идёт с незначительной прибылью, но последние сделки в основном убыточные. Система не находится в паузе. Буду ставить эксперименты с вариантами параметров, чтобы улучшить результаты.",
  "params_applied": [
   {
    "param": "fee_edge_mult",
-   "value": 2.8,
-   "reason": "Увеличить fee_edge_mult, чтобы уменьшить количество сделок с низкой прибылью"
+   "value": 3.2,
+   "reason": "Увеличить fee_edge_mult для улучшения прибыли"
   },
   {
    "param": "ttl_min",
-   "value": 480,
-   "reason": "Уменьшить ttl_min, чтобы увеличить количество сделок"
+   "value": 540,
+   "reason": "Увеличить ttl_min для уменьшения количества сделок"
   }
  ],
  "experiments": [
@@ -21,43 +21,44 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 113,
-   "wr": 25.7,
-   "pnl": -26.92
+   "trades": 119,
+   "wr": 39.5,
+   "pnl": -15.43
   },
   {
    "name": "exp1",
    "params": {
-    "fee_edge_mult": 2.8,
-    "ttl_min": 480,
-    "ttl_max": 720
+    "fee_edge_mult": 3.2,
+    "ttl_min": 540,
+    "ttl_max": 780
    },
    "score": -1000000000.0,
-   "trades": 112,
-   "wr": 25.9,
-   "pnl": -20.68
+   "trades": 105,
+   "wr": 45.7,
+   "pnl": -10.97
   },
   {
    "name": "exp2",
    "params": {
+    "max_concurrent": 2,
     "risk_per_trade": 0.9,
-    "loss_streak_pause": 5
+    "atr_k": 0.8
    },
    "score": -1000000000.0,
-   "trades": 112,
-   "wr": 26.8,
-   "pnl": -27.19
+   "trades": 111,
+   "wr": 28.8,
+   "pnl": -23.33
   },
   {
    "name": "exp3",
    "params": {
-    "atr_k": 0.8,
-    "rr": 1.9
+    "vol_spike_min": 1.2,
+    "spread_buffer": 0.00015
    },
    "score": -1000000000.0,
-   "trades": 142,
-   "wr": 30.3,
-   "pnl": -25.98
+   "trades": 110,
+   "wr": 36.4,
+   "pnl": -14.64
   }
  ],
  "experiment_applied": [],
