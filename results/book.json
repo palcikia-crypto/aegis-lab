@@ -1,25 +1,35 @@
 {
- "ts": "2026-12-04 19:59 UTC",
+ "ts": "2026-12-04 20:07 UTC",
  "books": {
-  "BTCUSDT": {
-   "symbol": "BTCUSDT",
-   "bid": 48677.8,
-   "ask": 48677.9,
-   "spread_bps": 0.02,
-   "imbalance": 0.514,
-   "depth_bid_usd": 34642695,
-   "depth_ask_usd": 11111704,
-   "ts": 1796414348190
+  "ETHUSDT": {
+   "symbol": "ETHUSDT",
+   "bid": 1533.63,
+   "ask": 1533.64,
+   "spread_bps": 0.07,
+   "imbalance": 0.508,
+   "depth_bid_usd": 1690244,
+   "depth_ask_usd": 552156,
+   "ts": 1796414836748
   },
   "SOXLUSDT": {
    "symbol": "SOXLUSDT",
-   "bid": 39.56,
-   "ask": 39.57,
-   "spread_bps": 2.53,
-   "imbalance": -0.088,
-   "depth_bid_usd": 496115,
-   "depth_ask_usd": 593100,
-   "ts": 1796414348456
+   "bid": 38.85,
+   "ask": 38.86,
+   "spread_bps": 2.57,
+   "imbalance": -0.146,
+   "depth_bid_usd": 377784,
+   "depth_ask_usd": 507731,
+   "ts": 1796414837000
+  },
+  "SNDKUSDT": {
+   "symbol": "SNDKUSDT",
+   "bid": 103.31,
+   "ask": 103.32,
+   "spread_bps": 0.97,
+   "imbalance": 0.056,
+   "depth_bid_usd": 131409,
+   "depth_ask_usd": 117590,
+   "ts": 1796414837256
   }
  }
 }
