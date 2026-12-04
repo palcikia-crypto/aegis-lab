@@ -5,12 +5,81 @@
  "consec_losses": 1,
  "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "BTCUSDT-1796370660068",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "entry": 50576.7,
+   "dist": 380.8,
+   "rr": 1.8,
+   "tp": 51262.14,
+   "sl": 50195.9,
+   "qty": 0.001,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796370660068,
+   "expires_ts": 1796371380068,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 50576.7,
+    "ema_fast": 50990.451111,
+    "ema_slow": 51198.87316,
+    "momentum": -723.1,
+    "vol_spike": 14.663,
+    "atr15": 544.0,
+    "rsi14": 19.37,
+    "bb_z": -2.77,
+    "don_hi": 52657.8,
+    "don_lo": 50970.5,
+    "adx15": 19.3,
+    "atr_pct": 0.745,
+    "ts": 1796370600000
+   }
+  },
+  {
+   "id": "SOLUSDT-1796370660068",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "entry": 66.77,
+   "dist": 0.4285,
+   "rr": 1.8,
+   "tp": 67.5413,
+   "sl": 66.3415,
+   "qty": 1.3,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796370660068,
+   "expires_ts": 1796371380068,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 66.77,
+    "ema_fast": 67.163778,
+    "ema_slow": 67.460909,
+    "momentum": -0.76,
+    "vol_spike": 6.998,
+    "atr15": 0.612143,
+    "rsi14": 17.32,
+    "bb_z": -2.276,
+    "don_hi": 69.02,
+    "don_lo": 66.57,
+    "adx15": 18.11,
+    "atr_pct": 0.681,
+    "ts": 1796370600000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 105,
    "ewma": -0.4046,
-   "blocked": 14
+   "blocked": 15
   },
   "baseline|volatile": {
    "n": 31,
@@ -34,7 +103,7 @@
   "trend_follow|trend_down": {
    "n": 18,
    "ewma": -0.4507,
-   "blocked": 31
+   "blocked": 34
   }
  },
  "stats": {
@@ -43,5 +112,5 @@
   "losses": 138,
   "pnl": -30.67334876533526
  },
- "updated": 1796370288901
+ "updated": 1796370660068
 }
