@@ -1,85 +1,16 @@
 {
- "equity": 968.1568459135965,
+ "equity": 966.8287546601005,
  "day_key": 20791,
  "day_start_equity": 968.6350479491526,
- "consec_losses": 1,
+ "consec_losses": 3,
  "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOXLUSDT-1796375007153",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 40.65,
-   "dist": 0.558,
-   "rr": 1.8,
-   "tp": 41.6544,
-   "sl": 40.092,
-   "qty": 1.153,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796375007153,
-   "expires_ts": 1796375727153,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "trend_follow",
-   "regime": "trend_up",
-   "features": {
-    "close": 40.65,
-    "ema_fast": 40.483778,
-    "ema_slow": 40.435281,
-    "momentum": 0.47,
-    "vol_spike": 2.65,
-    "atr15": 0.797143,
-    "rsi14": 66.15,
-    "bb_z": 1.356,
-    "don_hi": 43.02,
-    "don_lo": 39.64,
-    "adx15": 45.1,
-    "atr_pct": 0.681,
-    "ts": 1796374920000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796375007153",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 95.31,
-   "dist": 0.747,
-   "rr": 1.8,
-   "tp": 96.6546,
-   "sl": 94.563,
-   "qty": 0.812,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796375007153,
-   "expires_ts": 1796375727153,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "trend_follow",
-   "regime": "trend_up",
-   "features": {
-    "close": 95.31,
-    "ema_fast": 95.214889,
-    "ema_slow": 95.196147,
-    "momentum": 0.4,
-    "vol_spike": 3.231,
-    "atr15": 1.067143,
-    "rsi14": 56.25,
-    "bb_z": 0.689,
-    "don_hi": 98.52,
-    "don_lo": 94.16,
-    "adx15": 37.14,
-    "atr_pct": 0.447,
-    "ts": 1796374920000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 105,
    "ewma": -0.4046,
-   "blocked": 16
+   "blocked": 18
   },
   "baseline|volatile": {
    "n": 31,
@@ -97,8 +28,8 @@
    "blocked": 0
   },
   "trend_follow|trend_up": {
-   "n": 42,
-   "ewma": -0.152
+   "n": 44,
+   "ewma": -0.3716
   },
   "trend_follow|trend_down": {
    "n": 18,
@@ -107,10 +38,10 @@
   }
  },
  "stats": {
-  "trades": 247,
+  "trades": 249,
   "wins": 106,
-  "losses": 141,
-  "pnl": -31.84315408640423
+  "losses": 143,
+  "pnl": -33.17124533990026
  },
- "updated": 1796375415316
+ "updated": 1796375805792
 }
