@@ -1,45 +1,11 @@
 {
- "equity": 969.3266512346655,
+ "equity": 968.8753103918175,
  "day_key": 20791,
  "day_start_equity": 968.6350479491526,
- "consec_losses": 1,
+ "consec_losses": 2,
  "paused_until": 1796139368138,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "BTCUSDT-1796370660068",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "entry": 50576.7,
-   "dist": 380.8,
-   "rr": 1.8,
-   "tp": 51262.14,
-   "sl": 50195.9,
-   "qty": 0.001,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796370660068,
-   "expires_ts": 1796371380068,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 50576.7,
-    "ema_fast": 50990.451111,
-    "ema_slow": 51198.87316,
-    "momentum": -723.1,
-    "vol_spike": 14.663,
-    "atr15": 544.0,
-    "rsi14": 19.37,
-    "bb_z": -2.77,
-    "don_hi": 52657.8,
-    "don_lo": 50970.5,
-    "adx15": 19.3,
-    "atr_pct": 0.745,
-    "ts": 1796370600000
-   }
-  },
   {
    "id": "SOLUSDT-1796370660068",
    "symbol": "SOLUSDT",
@@ -92,8 +58,8 @@
    "blocked": 20
   },
   "mean_reversion|range": {
-   "n": 39,
-   "ewma": 0.2685,
+   "n": 40,
+   "ewma": 0.1315,
    "blocked": 0
   },
   "trend_follow|trend_up": {
@@ -103,14 +69,14 @@
   "trend_follow|trend_down": {
    "n": 18,
    "ewma": -0.4507,
-   "blocked": 34
+   "blocked": 35
   }
  },
  "stats": {
-  "trades": 243,
+  "trades": 244,
   "wins": 105,
-  "losses": 138,
-  "pnl": -30.67334876533526
+  "losses": 139,
+  "pnl": -31.124689608183253
  },
- "updated": 1796370660068
+ "updated": 1796371024690
 }
