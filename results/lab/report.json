@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-04 05:24 UTC",
+ "ts": "2026-12-04 05:33 UTC",
  "phase": "evaluate",
- "steps": 3625,
- "llm_used_today": 3,
+ "steps": 3626,
+ "llm_used_today": 4,
  "llm_day_limit": 6,
- "queue_left": 0,
+ "queue_left": 1,
  "checkpoints": 1,
  "baseline": {
   "score": -1000000000.0,
@@ -22,7 +22,7 @@
  },
  "promoted": [],
  "last": {
-  "evaluated": 1
+  "planned": true
  },
  "patterns": {
   "count": 0,
@@ -48,10 +48,14 @@
   "active_pack": "risk_reduction"
  },
  "paper_realcheck": {
-  "updated": "2026-12-04 05:23 UTC",
+  "updated": "2026-12-04 05:32 UTC",
   "trades": 16,
   "real_total": -8.509,
   "recorded_total": -8.813,
   "avg_bias": 0.019
+ },
+ "escalation": {
+  "kind": "realism_mismatch",
+  "llm_used": 4
  }
 }
