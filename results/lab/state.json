@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3608,
+ "steps": 3609,
  "llm_used": 1,
  "llm_day": "20261204",
  "last_plan_ts": 1796354683615,
@@ -25,32 +25,8 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "test1",
-   "params": {
-    "fee_edge_mult": 3.5,
-    "ttl_min": 540
-   },
-   "module": null,
-   "note": "Попробовать увеличить fee_edge_mult и уменьшить ttl_min, чтобы улучшить скорость реакции на изменения рынка.",
-   "rejected": []
-  },
-  {
-   "name": "test2",
-   "params": {
-    "max_concurrent": 2,
-    "risk_per_trade": 1.0
-   },
-   "module": {
-    "name": "new_filter",
-    "error": "нет NAME (str, snake_case)"
-   },
-   "note": "Попробовать уменьшить max_concurrent и увеличить risk_per_trade, чтобы улучшить управление рисками. Также добавить новый модуль-фильтр, который фильтрует сигналы с высокой волатильностью.",
-   "rejected": []
-  }
- ],
- "q_idx": 1,
+ "queue": [],
+ "q_idx": 0,
  "best": null,
  "promoted": [],
  "ckpts": 0,
