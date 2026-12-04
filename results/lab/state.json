@@ -1,6 +1,6 @@
 {
  "phase": "deep_scan",
- "steps": 3699,
+ "steps": 3700,
  "llm_used": 6,
  "llm_day": "20261204",
  "last_plan_ts": 1796369971039,
@@ -66,7 +66,7 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796303201110,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796384743331
+  "realism_mismatch": 1796392060167
  },
  "ml_seen_ts": 1796292055896,
  "ml_last_auc": 0.592,
