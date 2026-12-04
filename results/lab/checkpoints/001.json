@@ -1,0 +1,32 @@
+{
+ "ts": "2026-12-04 04:37 UTC",
+ "name": "risk_reduction",
+ "score": 5.212,
+ "trades": 31,
+ "wins": 17,
+ "losses": 14,
+ "pnl": 1.84,
+ "params": {
+  "fee_edge_mult": 3.5,
+  "ttl_min": 540,
+  "ttl_max": 720,
+  "max_concurrent": 3,
+  "risk_per_trade": 0.7,
+  "loss_streak_pause": 8,
+  "atr_k": 0.7,
+  "rr": 1.8,
+  "vol_spike_min": 1.2,
+  "spread_buffer": 0.0002,
+  "s_pump_fade": null,
+  "s_scalp": null,
+  "s_squeeze_break": null,
+  "pump_spike_min": null,
+  "pump_move_atr": null,
+  "scalp_vol_max": null,
+  "scalp_tilt_min": null,
+  "squeeze_width_max": null,
+  "squeeze_vol_min": null
+ },
+ "note": "Снижение риска и увеличение паузы после серии проигрышей",
+ "module": null
+}
