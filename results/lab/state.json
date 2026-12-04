@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 3645,
+ "steps": 3646,
  "llm_used": 6,
  "llm_day": "20261204",
  "last_plan_ts": 1796369971039,
@@ -25,18 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_reduction_2",
-   "params": {
-    "fee_edge_mult": 3.2,
-    "loss_streak_pause": 7
-   },
-   "module": null,
-   "note": "Увеличение паузы после серии проигрышей и снижение комиссионных расходов",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
