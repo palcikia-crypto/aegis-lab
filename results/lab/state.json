@@ -1,6 +1,6 @@
 {
- "phase": "deep_scan",
- "steps": 3692,
+ "phase": "evaluate",
+ "steps": 3693,
  "llm_used": 6,
  "llm_day": "20261204",
  "last_plan_ts": 1796369971039,
@@ -25,7 +25,31 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "pack_scalp",
+   "params": {
+    "s_scalp": 1,
+    "ttl_min": 180,
+    "ttl_max": 300
+   },
+   "note": "охота: pack скальпинга на спокойном рынке"
+  },
+  {
+   "name": "pack_pump_fade",
+   "params": {
+    "s_pump_fade": 1
+   },
+   "note": "охота: фейд пампов/дампов на аномальном объёме"
+  },
+  {
+   "name": "pack_squeeze_break",
+   "params": {
+    "s_squeeze_break": 1
+   },
+   "note": "охота: пробой сжатого Donchian-канала"
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
@@ -86,5 +110,5 @@
   "verdict": "pass"
  },
  "deep_ts": 1796265300270,
- "hunt_ts": 1796357008947
+ "hunt_ts": 1796389232734
 }
