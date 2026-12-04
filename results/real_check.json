@@ -1,14 +1,14 @@
 {
  "summary": {
-  "updated": "2026-12-04 17:22 UTC",
-  "trades": 102,
-  "recorded_total": -21.027,
-  "real_total": -19.296,
-  "realism_bias": 1.731,
-  "avg_bias": 0.017,
+  "updated": "2026-12-04 17:28 UTC",
+  "trades": 114,
+  "recorded_total": -22.38,
+  "real_total": -20.546,
+  "realism_bias": 1.834,
+  "avg_bias": 0.016,
   "ambiguous": 0,
   "kind_mismatch": 4,
-  "errors": 171
+  "errors": 0
  },
  "trades": [
   {
@@ -1232,6 +1232,150 @@
    "kind_real": "timeout",
    "pnl_recorded": -0.05,
    "pnl_real": -0.3103,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1796290649415",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "opened": "12-03 09:37",
+   "status_recorded": "win",
+   "kind_real": "win",
+   "pnl_recorded": 1.1924,
+   "pnl_real": 0.5688,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ZECUSDT-1796290649415",
+   "symbol": "ZECUSDT",
+   "side": "long",
+   "opened": "12-03 09:37",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.8294,
+   "pnl_real": -0.4809,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1796290649415",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "12-03 09:37",
+   "status_recorded": "win",
+   "kind_real": "win",
+   "pnl_recorded": 0.6227,
+   "pnl_real": 0.3504,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ZECUSDT-1796286136132",
+   "symbol": "ZECUSDT",
+   "side": "long",
+   "opened": "12-03 08:22",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.5913,
+   "pnl_real": -0.4296,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1796285814498",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "opened": "12-03 08:16",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.397,
+   "pnl_real": -0.397,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1796285814498",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "opened": "12-03 08:16",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.4073,
+   "pnl_real": -0.3671,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1796284056509",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "opened": "12-03 07:47",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.2152,
+   "pnl_real": -0.3974,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1796282801027",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "12-03 07:26",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.336,
+   "pnl_real": -0.3265,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1796282493153",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "opened": "12-03 07:21",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.3548,
+   "pnl_real": -0.2988,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ZECUSDT-1796282493153",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "opened": "12-03 07:21",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.4358,
+   "pnl_real": -0.3584,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SNDKUSDT-1796281868687",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "opened": "12-03 07:11",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.1076,
+   "pnl_real": 0.2361,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1796281434579",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "opened": "12-03 07:03",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.5055,
+   "pnl_real": 0.6496,
    "ambiguous": false,
    "match": true
   }

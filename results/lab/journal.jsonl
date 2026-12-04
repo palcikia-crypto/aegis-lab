@@ -346803,3 +346803,5 @@
 {"ts": "2026-12-04 17:22 UTC", "event": "paper_realcheck_error", "symbol": "SOXLUSDT", "detail": "no real bars for SOXLUSDT: HTTP Error 403: Forbidden"}
 {"ts": "2026-12-04 17:22 UTC", "event": "paper_realcheck_error", "symbol": "SOXLUSDT", "detail": "no real bars for SOXLUSDT: HTTP Error 403: Forbidden"}
 {"ts": "2026-12-04 17:22 UTC", "event": "paper_realcheck_error", "symbol": "SNDKUSDT", "detail": "no real bars for SNDKUSDT: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-04 17:28 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -8.014"}
+{"ts": "2026-12-04 17:28 UTC", "event": "deep_scan", "verdict": "fail", "days": 90, "tf": "15m", "score_base": -1000000000.0, "trades_base": 153, "score_best": -1000000000.0, "trades_best": 135}
