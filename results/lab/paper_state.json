@@ -1,85 +1,16 @@
 {
- "equity": 966.5040669927542,
+ "equity": 966.4934768256727,
  "day_key": 20791,
  "day_start_equity": 968.6350479491526,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOXLUSDT-1796406041936",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 38.92,
-   "dist": 0.8495,
-   "rr": 1.8,
-   "tp": 40.4491,
-   "sl": 38.0705,
-   "qty": 0.781,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796406041936,
-   "expires_ts": 1796406761936,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 38.92,
-    "ema_fast": 39.377778,
-    "ema_slow": 39.585801,
-    "momentum": -0.84,
-    "vol_spike": 1.398,
-    "atr15": 1.213571,
-    "rsi14": 25.88,
-    "bb_z": -2.651,
-    "don_hi": 42.34,
-    "don_lo": 37.08,
-    "adx15": 19.48,
-    "atr_pct": 0.574,
-    "ts": 1796405940000
-   }
-  },
-  {
-   "id": "SOLUSDT-1796406041936",
-   "symbol": "SOLUSDT",
-   "side": "long",
-   "entry": 64.05,
-   "dist": 0.4275,
-   "rr": 1.8,
-   "tp": 64.8195,
-   "sl": 63.6225,
-   "qty": 1.3,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796406041936,
-   "expires_ts": 1796406761936,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 64.05,
-    "ema_fast": 64.295333,
-    "ema_slow": 64.430952,
-    "momentum": -0.32,
-    "vol_spike": 2.269,
-    "atr15": 0.610714,
-    "rsi14": 29.46,
-    "bb_z": -2.325,
-    "don_hi": 66.86,
-    "don_lo": 63.96,
-    "adx15": 24.04,
-    "atr_pct": 0.319,
-    "ts": 1796405940000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 106,
    "ewma": -0.4965,
-   "blocked": 11
+   "blocked": 12
   },
   "baseline|volatile": {
    "n": 32,
@@ -92,8 +23,8 @@
    "blocked": 20
   },
   "mean_reversion|range": {
-   "n": 43,
-   "ewma": 0.1281,
+   "n": 45,
+   "ewma": 0.0806,
    "blocked": 0
   },
   "trend_follow|trend_up": {
@@ -108,10 +39,10 @@
   }
  },
  "stats": {
-  "trades": 254,
-  "wins": 109,
-  "losses": 145,
-  "pnl": -33.495933007246414
+  "trades": 256,
+  "wins": 110,
+  "losses": 146,
+  "pnl": -33.50652317432801
  },
- "updated": 1796406435180
+ "updated": 1796406987298
 }
