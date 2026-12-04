@@ -1,25 +1,25 @@
 {
- "ts": "2026-12-04 19:43 UTC",
+ "ts": "2026-12-04 19:48 UTC",
  "books": {
-  "BTCUSDT": {
-   "symbol": "BTCUSDT",
-   "bid": 49121.3,
-   "ask": 49121.4,
-   "spread_bps": 0.02,
-   "imbalance": -0.978,
-   "depth_bid_usd": 596332,
-   "depth_ask_usd": 53719761,
-   "ts": 1796413384840
-  },
   "ETHUSDT": {
    "symbol": "ETHUSDT",
-   "bid": 1548.23,
-   "ask": 1548.24,
+   "bid": 1548.46,
+   "ask": 1548.47,
    "spread_bps": 0.06,
-   "imbalance": -0.515,
-   "depth_bid_usd": 1528691,
-   "depth_ask_usd": 4774775,
-   "ts": 1796413385040
+   "imbalance": 0.124,
+   "depth_bid_usd": 3199734,
+   "depth_ask_usd": 2492224,
+   "ts": 1796413702895
+  },
+  "SOLUSDT": {
+   "symbol": "SOLUSDT",
+   "bid": 62.46,
+   "ask": 62.47,
+   "spread_bps": 1.6,
+   "imbalance": 0.015,
+   "depth_bid_usd": 424559,
+   "depth_ask_usd": 412482,
+   "ts": 1796413703135
   }
  }
 }
