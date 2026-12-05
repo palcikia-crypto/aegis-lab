@@ -39,6 +39,40 @@
     "atr_pct": 0.149,
     "ts": 1796453700000
    }
+  },
+  {
+   "id": "SOLUSDT-1796454185229",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "entry": 57.5,
+   "dist": 0.44,
+   "rr": 1.8,
+   "tp": 56.708,
+   "sl": 57.94,
+   "qty": 1.3,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796454185229,
+   "expires_ts": 1796454905229,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "trend_follow",
+   "regime": "trend_down",
+   "features": {
+    "close": 57.5,
+    "ema_fast": 57.599556,
+    "ema_slow": 57.609524,
+    "momentum": -0.28,
+    "vol_spike": 1.654,
+    "atr15": 0.628571,
+    "rsi14": 41.33,
+    "bb_z": -1.194,
+    "don_hi": 58.04,
+    "don_lo": 54.8,
+    "adx15": 36.12,
+    "atr_pct": 0.0,
+    "ts": 1796454120000
+   }
   }
  ],
  "adapt": {
@@ -70,7 +104,7 @@
   "trend_follow|trend_down": {
    "n": 19,
    "ewma": -0.4345,
-   "blocked": 39
+   "blocked": 0
   }
  },
  "stats": {
@@ -79,5 +113,5 @@
   "losses": 147,
   "pnl": -33.499363759839596
  },
- "updated": 1796453801800
+ "updated": 1796454185229
 }
