@@ -1,53 +1,53 @@
 {
- "equity": 967.9024067060376,
+ "equity": 968.1857363262576,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
- "consec_losses": 4,
+ "consec_losses": 0,
  "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
   {
-   "id": "ZECUSDT-1796486773890",
-   "symbol": "ZECUSDT",
+   "id": "SNDKUSDT-1796487572746",
+   "symbol": "SNDKUSDT",
    "side": "short",
-   "entry": 770.09,
-   "dist": 14.382,
+   "entry": 102.37,
+   "dist": 0.674,
    "rr": 1.8,
-   "tp": 744.2024,
-   "sl": 784.472,
-   "qty": 0.05,
+   "tp": 101.1568,
+   "sl": 103.044,
+   "qty": 1.129,
    "risk": 0.9,
    "ttl": 720,
-   "opened_ts": 1796486773890,
-   "expires_ts": 1796487493890,
+   "opened_ts": 1796487572746,
+   "expires_ts": 1796488292746,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "range",
    "features": {
-    "close": 770.09,
-    "ema_fast": 772.833111,
-    "ema_slow": 773.655801,
-    "momentum": -1.22,
-    "vol_spike": 1.865,
-    "atr15": 20.545714,
-    "rsi14": 36.84,
-    "bb_z": -2.025,
-    "don_hi": 831.88,
-    "don_lo": 741.64,
-    "adx15": 16.81,
-    "atr_pct": 0.34,
-    "ts": 1796486700000
+    "close": 102.37,
+    "ema_fast": 102.521111,
+    "ema_slow": 102.68342,
+    "momentum": -0.32,
+    "vol_spike": 4.693,
+    "atr15": 0.962857,
+    "rsi14": 37.1,
+    "bb_z": -1.541,
+    "don_hi": 105.09,
+    "don_lo": 100.46,
+    "adx15": 15.31,
+    "atr_pct": 0.574,
+    "ts": 1796487480000
    }
   }
  ],
  "stats": {
-  "trades": 312,
-  "wins": 144,
+  "trades": 313,
+  "wins": 145,
   "losses": 168,
-  "pnl": -32.097593293962795
+  "pnl": -31.814263673742794
  },
- "updated": 1796487181455,
+ "updated": 1796487598083,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -55,8 +55,8 @@
    "blocked": 14
   },
   "baseline|range": {
-   "n": 122,
-   "ewma": -0.1735,
+   "n": 123,
+   "ewma": -0.1003,
    "blocked": 0
   },
   "trend_follow|trend_down": {
@@ -77,7 +77,7 @@
   "baseline|trend_down": {
    "n": 42,
    "ewma": -0.4326,
-   "blocked": 20
+   "blocked": 21
   },
   "baseline|volatile": {
    "n": 54,
