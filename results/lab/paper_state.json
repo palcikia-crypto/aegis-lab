@@ -1,80 +1,11 @@
 {
- "equity": 964.9933145987211,
+ "equity": 964.6898628021568,
  "day_key": 20792,
  "day_start_equity": 966.500636240161,
- "consec_losses": 5,
+ "consec_losses": 7,
  "paused_until": 1796139368138,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOLUSDT-1796456684108",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "entry": 57.65,
-   "dist": 0.398,
-   "rr": 1.8,
-   "tp": 56.9336,
-   "sl": 58.048,
-   "qty": 1.4000000000000001,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796456684108,
-   "expires_ts": 1796457404108,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 57.65,
-    "ema_fast": 57.697111,
-    "ema_slow": 57.777706,
-    "momentum": -0.29,
-    "vol_spike": 1.26,
-    "atr15": 0.568571,
-    "rsi14": 28.12,
-    "bb_z": -1.041,
-    "don_hi": 58.04,
-    "don_lo": 54.96,
-    "adx15": 30.85,
-    "atr_pct": 0.106,
-    "ts": 1796456580000
-   }
-  },
-  {
-   "id": "SOXLUSDT-1796456684108",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 38.18,
-   "dist": 0.2075,
-   "rr": 1.8,
-   "tp": 37.8065,
-   "sl": 38.3875,
-   "qty": 2.763,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796456684108,
-   "expires_ts": 1796457404108,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 38.18,
-    "ema_fast": 38.218222,
-    "ema_slow": 38.263983,
-    "momentum": -0.18,
-    "vol_spike": 5.432,
-    "atr15": 0.296429,
-    "rsi14": 29.73,
-    "bb_z": -1.266,
-    "don_hi": 38.89,
-    "don_lo": 37.29,
-    "adx15": 28.23,
-    "atr_pct": 0.106,
-    "ts": 1796456580000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 106,
@@ -107,8 +38,8 @@
    "blocked": 0
   },
   "baseline|trend_down": {
-   "n": 1,
-   "ewma": -0.0737
+   "n": 3,
+   "ewma": -0.1115
   },
   "baseline|trend_up": {
    "n": 1,
@@ -116,10 +47,10 @@
   }
  },
  "stats": {
-  "trades": 263,
+  "trades": 265,
   "wins": 112,
-  "losses": 151,
-  "pnl": -35.006685401279576
+  "losses": 153,
+  "pnl": -35.31013719784397
  },
- "updated": 1796457093003
+ "updated": 1796457477112
 }
