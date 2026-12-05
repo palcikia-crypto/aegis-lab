@@ -1,87 +1,18 @@
 {
- "equity": 970.1799437588259,
+ "equity": 969.2639500363944,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796290350236,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ZECUSDT-1796473491393",
-   "symbol": "ZECUSDT",
-   "side": "short",
-   "entry": 784.57,
-   "dist": 14.706,
-   "rr": 1.8,
-   "tp": 758.0992,
-   "sl": 799.276,
-   "qty": 0.05,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796473491393,
-   "expires_ts": 1796474211393,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 784.57,
-    "ema_fast": 789.588667,
-    "ema_slow": 794.634502,
-    "momentum": -6.9,
-    "vol_spike": 2.003,
-    "atr15": 21.008571,
-    "rsi14": 30.39,
-    "bb_z": -1.685,
-    "don_hi": 858.43,
-    "don_lo": 776.02,
-    "adx15": 18.43,
-    "atr_pct": 0.553,
-    "ts": 1796473380000
-   }
-  },
-  {
-   "id": "SOXLUSDT-1796473864712",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 37.68,
-   "dist": 0.209,
-   "rr": 1.8,
-   "tp": 37.3038,
-   "sl": 37.889,
-   "qty": 3.54,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796473864712,
-   "expires_ts": 1796474584712,
-   "status": "open",
-   "source": "okx",
-   "strategy": "trend_follow",
-   "regime": "trend_down",
-   "features": {
-    "close": 37.68,
-    "ema_fast": 37.773333,
-    "ema_slow": 37.800346,
-    "momentum": -0.15,
-    "vol_spike": 1.405,
-    "atr15": 0.298571,
-    "rsi14": 32.76,
-    "bb_z": -1.867,
-    "don_hi": 38.43,
-    "don_lo": 37.23,
-    "adx15": 29.81,
-    "atr_pct": 0.0,
-    "ts": 1796473800000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 299,
-  "wins": 139,
-  "losses": 160,
-  "pnl": -29.820056241174264
+  "trades": 301,
+  "wins": 140,
+  "losses": 161,
+  "pnl": -30.736049963605858
  },
- "updated": 1796473887190,
+ "updated": 1796474258568,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -89,13 +20,13 @@
    "blocked": 14
   },
   "baseline|range": {
-   "n": 117,
-   "ewma": -0.0037,
+   "n": 118,
+   "ewma": -0.0013,
    "blocked": 0
   },
   "trend_follow|trend_down": {
-   "n": 16,
-   "ewma": -0.2065,
+   "n": 17,
+   "ewma": -0.33,
    "blocked": 0
   },
   "baseline|trend_up": {
