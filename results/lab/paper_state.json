@@ -1,84 +1,15 @@
 {
- "equity": 969.0917191831098,
+ "equity": 968.9634162868366,
  "day_key": 20792,
  "day_start_equity": 966.500636240161,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ZECUSDT-1796481115865",
-   "symbol": "ZECUSDT",
-   "side": "short",
-   "entry": 807.03,
-   "dist": 15.6525,
-   "rr": 1.8,
-   "tp": 778.8555,
-   "sl": 822.6825,
-   "qty": 0.042,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796481115865,
-   "expires_ts": 1796481835865,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 807.03,
-    "ema_fast": 813.330444,
-    "ema_slow": 814.107056,
-    "momentum": -11.15,
-    "vol_spike": 2.732,
-    "atr15": 22.360714,
-    "rsi14": 35.33,
-    "bb_z": -2.204,
-    "don_hi": 839.97,
-    "don_lo": 741.64,
-    "adx15": 19.28,
-    "atr_pct": 0.064,
-    "ts": 1796481000000
-   }
-  },
-  {
-   "id": "SOXLUSDT-1796481115865",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 38.12,
-   "dist": 0.294,
-   "rr": 1.8,
-   "tp": 38.6492,
-   "sl": 37.826,
-   "qty": 2.06,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796481115865,
-   "expires_ts": 1796481835865,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 38.12,
-    "ema_fast": 38.101333,
-    "ema_slow": 38.011342,
-    "momentum": 0.16,
-    "vol_spike": 1.835,
-    "atr15": 0.42,
-    "rsi14": 61.43,
-    "bb_z": 0.878,
-    "don_hi": 38.28,
-    "don_lo": 36.53,
-    "adx15": 27.52,
-    "atr_pct": 0.021,
-    "ts": 1796481000000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 106,
-   "ewma": -0.4965,
+   "n": 107,
+   "ewma": -0.3818,
    "blocked": 0
   },
   "baseline|volatile": {
@@ -111,15 +42,15 @@
    "ewma": 0.252
   },
   "baseline|trend_up": {
-   "n": 8,
-   "ewma": 0.4026
+   "n": 9,
+   "ewma": 0.2745
   }
  },
  "stats": {
-  "trades": 289,
-  "wins": 127,
-  "losses": 162,
-  "pnl": -30.908280816890766
+  "trades": 291,
+  "wins": 128,
+  "losses": 163,
+  "pnl": -31.03658371316395
  },
- "updated": 1796481513167
+ "updated": 1796481922327
 }
