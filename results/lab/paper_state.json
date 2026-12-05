@@ -5,7 +5,42 @@
  "consec_losses": 1,
  "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SOLUSDT-1796484366768",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "entry": 55.19,
+   "dist": 0.693,
+   "rr": 1.8,
+   "tp": 56.4374,
+   "sl": 54.497,
+   "qty": 0.9,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796484366768,
+   "expires_ts": 1796485086768,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 55.19,
+    "ema_fast": 55.200667,
+    "ema_slow": 55.057965,
+    "momentum": 0.26,
+    "vol_spike": 1.787,
+    "atr15": 0.99,
+    "rsi14": 60.14,
+    "bb_z": 0.633,
+    "don_hi": 57.68,
+    "don_lo": 52.97,
+    "adx15": 29.08,
+    "atr_pct": 0.532,
+    "ts": 1796484300000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 107,
@@ -52,5 +87,5 @@
   "losses": 163,
   "pnl": -31.03658371316395
  },
- "updated": 1796483980232
+ "updated": 1796484366768
 }
