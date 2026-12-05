@@ -1,87 +1,18 @@
 {
- "equity": 965.5920038265879,
+ "equity": 965.0137077406841,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
- "consec_losses": 5,
+ "consec_losses": 1,
  "paused_until": 1796290350236,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "BTCUSDT-1796510255718",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "entry": 43429.7,
-   "dist": 296.995,
-   "rr": 1.8,
-   "tp": 42895.109,
-   "sl": 43726.695,
-   "qty": 0.002,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796510255718,
-   "expires_ts": 1796510975718,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 43429.7,
-    "ema_fast": 43571.451111,
-    "ema_slow": 43588.150216,
-    "momentum": -221.0,
-    "vol_spike": 1.696,
-    "atr15": 424.278571,
-    "rsi14": 40.51,
-    "bb_z": -1.541,
-    "don_hi": 44977.9,
-    "don_lo": 42689.0,
-    "adx15": 15.95,
-    "atr_pct": 0.298,
-    "ts": 1796510160000
-   }
-  },
-  {
-   "id": "ZECUSDT-1796510255718",
-   "symbol": "ZECUSDT",
-   "side": "long",
-   "entry": 857.66,
-   "dist": 10.3485,
-   "rr": 1.8,
-   "tp": 876.2873,
-   "sl": 847.3115,
-   "qty": 0.07,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796510255718,
-   "expires_ts": 1796510975718,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 857.66,
-    "ema_fast": 852.397778,
-    "ema_slow": 851.08987,
-    "momentum": 9.69,
-    "vol_spike": 2.508,
-    "atr15": 14.783571,
-    "rsi14": 75.22,
-    "bb_z": 3.517,
-    "don_hi": 867.91,
-    "don_lo": 804.77,
-    "adx15": 22.01,
-    "atr_pct": 0.0,
-    "ts": 1796510160000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 346,
-  "wins": 158,
-  "losses": 188,
-  "pnl": -34.407996173412386
+  "trades": 348,
+  "wins": 159,
+  "losses": 189,
+  "pnl": -34.98629225931608
  },
- "updated": 1796510653432,
+ "updated": 1796511042911,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -89,8 +20,8 @@
    "blocked": 15
   },
   "baseline|range": {
-   "n": 148,
-   "ewma": -0.1735,
+   "n": 150,
+   "ewma": -0.2275,
    "blocked": 0
   },
   "trend_follow|trend_down": {
