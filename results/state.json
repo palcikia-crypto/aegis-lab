@@ -1,53 +1,53 @@
 {
- "equity": 969.1536604889809,
+ "equity": 968.2397678840344,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
   {
-   "id": "SOXLUSDT-1796484329382",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 37.59,
-   "dist": 0.3365,
+   "id": "BTCUSDT-1796485092732",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "entry": 42410.4,
+   "dist": 640.34,
    "rr": 1.8,
-   "tp": 38.1957,
-   "sl": 37.2535,
-   "qty": 2.35,
+   "tp": 41257.788,
+   "sl": 43050.74,
+   "qty": 0.001,
    "risk": 0.9,
    "ttl": 720,
-   "opened_ts": 1796484329382,
-   "expires_ts": 1796485049382,
+   "opened_ts": 1796485092732,
+   "expires_ts": 1796485812732,
    "status": "open",
    "source": "okx",
    "strategy": "trend_follow",
-   "regime": "trend_up",
+   "regime": "trend_down",
    "features": {
-    "close": 37.59,
-    "ema_fast": 37.614,
-    "ema_slow": 37.50645,
-    "momentum": 0.29,
-    "vol_spike": 1.351,
-    "atr15": 0.480714,
-    "rsi14": 64.47,
-    "bb_z": 0.669,
-    "don_hi": 38.39,
-    "don_lo": 36.53,
-    "adx15": 26.83,
-    "atr_pct": 0.766,
-    "ts": 1796484240000
+    "close": 42410.4,
+    "ema_fast": 42684.293333,
+    "ema_slow": 42755.31342,
+    "momentum": -507.5,
+    "vol_spike": 1.115,
+    "atr15": 914.771429,
+    "rsi14": 31.44,
+    "bb_z": -2.202,
+    "don_hi": 44905.0,
+    "don_lo": 40762.0,
+    "adx15": 34.45,
+    "atr_pct": 0.596,
+    "ts": 1796485020000
    }
   }
  ],
  "stats": {
-  "trades": 308,
+  "trades": 309,
   "wins": 144,
-  "losses": 164,
-  "pnl": -30.846339511019494
+  "losses": 165,
+  "pnl": -31.76023211596599
  },
- "updated": 1796484744666,
+ "updated": 1796485115180,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -70,8 +70,8 @@
    "blocked": 35
   },
   "trend_follow|trend_up": {
-   "n": 20,
-   "ewma": -0.1644,
+   "n": 21,
+   "ewma": -0.2921,
    "blocked": 0
   },
   "baseline|trend_down": {
