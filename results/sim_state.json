@@ -1,68 +1,171 @@
 {
- "equity": 826.5262902861604,
- "day_key": 20791,
- "day_start_equity": 837.5613346862692,
- "consec_losses": 4,
- "paused_until": 1796388960000,
+ "equity": 850.6188272181372,
+ "day_key": 20792,
+ "day_start_equity": 852.5928607977168,
+ "consec_losses": 0,
+ "paused_until": 1796406420000,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "ETHUSDT-1796444820000",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "entry": 1406.72,
+   "dist": 17.160571,
+   "rr": 1.5,
+   "tp": 1432.460857,
+   "sl": 1389.559429,
+   "qty": 0.05,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796444820000,
+   "expires_ts": 1796445720000,
+   "status": "open",
+   "source": "sim",
+   "strategy": "trend_follow",
+   "regime": "trend_up",
+   "features": {
+    "close": 1406.72,
+    "ema_fast": 1400.441778,
+    "ema_slow": 1399.822597,
+    "momentum": 4.03,
+    "vol_spike": 1.672,
+    "atr15": 21.450714,
+    "rsi14": 57.11,
+    "bb_z": 2.132,
+    "don_hi": 1434.47,
+    "don_lo": 1356.65,
+    "adx15": 52.61,
+    "atr_pct": 0.277,
+    "ts": 1796444820000
+   }
+  },
+  {
+   "id": "ZECUSDT-1796444820000",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "entry": 848.7,
+   "dist": 24.670286,
+   "rr": 1.5,
+   "tp": 811.694571,
+   "sl": 873.370286,
+   "qty": 0.03,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796444820000,
+   "expires_ts": 1796445720000,
+   "status": "open",
+   "source": "sim",
+   "strategy": "trend_follow",
+   "regime": "trend_down",
+   "features": {
+    "close": 848.7,
+    "ema_fast": 849.828,
+    "ema_slow": 853.304762,
+    "momentum": -6.77,
+    "vol_spike": 1.216,
+    "atr15": 30.837857,
+    "rsi14": 31.74,
+    "bb_z": -1.144,
+    "don_hi": 952.99,
+    "don_lo": 774.5,
+    "adx15": 32.3,
+    "atr_pct": 0.255,
+    "ts": 1796444820000
+   }
+  },
+  {
+   "id": "SOXLUSDT-1796444820000",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "entry": 38.15,
+   "dist": 0.493714,
+   "rr": 1.5,
+   "tp": 37.409429,
+   "sl": 38.643714,
+   "qty": 1.85,
+   "risk": 1.0,
+   "ttl": 900,
+   "opened_ts": 1796444820000,
+   "expires_ts": 1796445720000,
+   "status": "open",
+   "source": "sim",
+   "strategy": "trend_follow",
+   "regime": "trend_down",
+   "features": {
+    "close": 38.15,
+    "ema_fast": 38.116222,
+    "ema_slow": 38.219264,
+    "momentum": -0.18,
+    "vol_spike": 1.22,
+    "atr15": 0.617143,
+    "rsi14": 34.15,
+    "bb_z": -0.54,
+    "don_hi": 38.89,
+    "don_lo": 35.46,
+    "adx15": 29.2,
+    "atr_pct": 0.213,
+    "ts": 1796444820000
+   }
+  }
+ ],
  "adapt": {
+  "trend_follow|trend_up": {
+   "n": 99,
+   "ewma": -0.5334,
+   "blocked": 0
+  },
   "baseline|trend_down": {
-   "n": 247,
-   "ewma": -0.5364,
-   "blocked": 16
+   "n": 182,
+   "ewma": -0.4866,
+   "blocked": 1
   },
   "trend_follow|trend_down": {
-   "n": 142,
-   "ewma": -0.4613,
-   "blocked": 23
+   "n": 194,
+   "ewma": -0.1385,
+   "blocked": 3
   },
   "baseline|trend_up": {
-   "n": 171,
-   "ewma": -0.3601,
-   "blocked": 34
-  },
-  "trend_follow|trend_up": {
-   "n": 53,
-   "ewma": -0.4398,
-   "blocked": 10
+   "n": 83,
+   "ewma": -0.3914,
+   "blocked": 39
   },
   "baseline|range": {
-   "n": 278,
-   "ewma": -0.4912,
-   "blocked": 7
+   "n": 121,
+   "ewma": -0.4233,
+   "blocked": 34
   },
   "mean_reversion|range": {
-   "n": 48,
-   "ewma": -0.4059,
-   "blocked": 20
+   "n": 67,
+   "ewma": -0.2059,
+   "blocked": 2
   },
   "baseline|volatile": {
-   "n": 39,
-   "ewma": -0.5965,
-   "blocked": 14
+   "n": 58,
+   "ewma": -0.395,
+   "blocked": 18
   },
   "breakout|volatile": {
-   "n": 22,
-   "ewma": -0.4524,
-   "blocked": 15
-  },
-  "breakout|trend_down": {
-   "n": 23,
-   "ewma": -0.441,
-   "blocked": 17
+   "n": 10,
+   "ewma": -0.6522,
+   "blocked": 22
   },
   "breakout|trend_up": {
-   "n": 36,
-   "ewma": -0.4157,
-   "blocked": 3
+   "n": 13,
+   "ewma": -0.4364,
+   "blocked": 8
+  },
+  "breakout|trend_down": {
+   "n": 13,
+   "ewma": -0.425,
+   "blocked": 13
   }
  },
  "stats": {
-  "trades": 1059,
-  "wins": 396,
-  "losses": 663,
-  "pnl": -173.47370971383847
+  "trades": 840,
+  "wins": 301,
+  "losses": 539,
+  "pnl": -149.38117278186104
  },
- "updated": 1796427585558
+ "updated": 1796445946320
 }
