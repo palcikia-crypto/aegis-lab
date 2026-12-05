@@ -5,12 +5,47 @@
  "consec_losses": 0,
  "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "BTCUSDT-1796462296714",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "entry": 44784.4,
+   "dist": 263.235,
+   "rr": 1.8,
+   "tp": 45258.223,
+   "sl": 44521.165,
+   "qty": 0.002,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796462296714,
+   "expires_ts": 1796463016714,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 44784.4,
+    "ema_fast": 44967.724444,
+    "ema_slow": 45041.196537,
+    "momentum": -290.4,
+    "vol_spike": 1.621,
+    "atr15": 376.05,
+    "rsi14": 21.75,
+    "bb_z": -2.657,
+    "don_hi": 45415.4,
+    "don_lo": 44152.6,
+    "adx15": 19.19,
+    "atr_pct": 0.128,
+    "ts": 1796462220000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 106,
    "ewma": -0.4965,
-   "blocked": 29
+   "blocked": 30
   },
   "baseline|volatile": {
    "n": 32,
@@ -52,5 +87,5 @@
   "losses": 155,
   "pnl": -36.34315073430197
  },
- "updated": 1796461923798
+ "updated": 1796462296714
 }
