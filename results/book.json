@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-05 13:24 UTC",
+ "ts": "2026-12-05 13:50 UTC",
  "books": {
-  "SNDKUSDT": {
-   "symbol": "SNDKUSDT",
-   "bid": 101.08,
-   "ask": 101.09,
-   "spread_bps": 0.99,
-   "imbalance": 0.005,
-   "depth_bid_usd": 68468,
-   "depth_ask_usd": 67859,
-   "ts": 1796477054163
+  "SOLUSDT": {
+   "symbol": "SOLUSDT",
+   "bid": 54.64,
+   "ask": 54.65,
+   "spread_bps": 1.83,
+   "imbalance": 0.044,
+   "depth_bid_usd": 312584,
+   "depth_ask_usd": 286419,
+   "ts": 1796478605990
   }
  }
 }

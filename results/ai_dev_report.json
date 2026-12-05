@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-05 12:44:14 UTC",
+ "ts": "2026-12-05 13:50:21 UTC",
  "ok": true,
- "latency_s": 6.3,
+ "latency_s": 8.7,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Торговая система показывает незначительные убытки, дневная прибыль отрицательная. Количество последовательных убытков небольшое. Необходимо проанализировать параметры и экспериментировать с разными вариантами, чтобы найти оптимальные настройки.",
+ "thoughts": "Система работает с небольшими убытками, последовательность из 2 убыточных сделок, необходимо контролировать риски и оптимизировать параметры",
  "params_applied": [
   {
    "param": "fee_edge_mult",
-   "value": 2.8,
-   "reason": "Увеличение fee_edge_mult для уменьшения количества сделок с низкой прибылью"
+   "value": 2.2,
+   "reason": "уменьшить комиссию"
   },
   {
    "param": "ttl_min",
-   "value": 480,
-   "reason": "Уменьшение ttl_min для увеличения скорости исполнения сделок"
+   "value": 420,
+   "reason": "уменьшить минимальное время жизни сделки"
   }
  ],
  "experiments": [
@@ -21,47 +21,52 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 123,
-   "wr": 27.6,
-   "pnl": -26.93
+   "trades": 127,
+   "wr": 44.9,
+   "pnl": -7.85
   },
   {
    "name": "exp1",
    "params": {
-    "fee_edge_mult": 2.8,
-    "ttl_min": 480,
-    "ttl_max": 720
+    "fee_edge_mult": 2.2,
+    "ttl_min": 420,
+    "ttl_max": 660
    },
    "score": -1000000000.0,
-   "trades": 116,
-   "wr": 27.6,
-   "pnl": -22.75
+   "trades": 107,
+   "wr": 31.8,
+   "pnl": -26.43
   },
   {
    "name": "exp2",
    "params": {
-    "risk_per_trade": 1.1,
-    "loss_streak_pause": 5,
-    "atr_k": 0.8
+    "max_concurrent": 2,
+    "risk_per_trade": 0.8,
+    "loss_streak_pause": 5
    },
    "score": -1000000000.0,
-   "trades": 127,
-   "wr": 26.0,
-   "pnl": -34.2
+   "trades": 130,
+   "wr": 43.8,
+   "pnl": -9.6
   },
   {
    "name": "exp3",
    "params": {
-    "vol_spike_min": 1.6,
-    "spread_buffer": 0.00015
+    "atr_k": 0.65,
+    "rr": 1.9,
+    "vol_spike_min": 1.4
    },
    "score": -1000000000.0,
-   "trades": 88,
-   "wr": 22.7,
-   "pnl": -26.35
+   "trades": 104,
+   "wr": 42.3,
+   "pnl": -13.13
   }
  ],
  "experiment_applied": [],
- "module": null,
+ "module": {
+  "ok": false,
+  "error": "не исполняется: __import__ not found",
+  "purpose": "фильтр рискованных сделок"
+ },
  "modules_active": 0
 }
