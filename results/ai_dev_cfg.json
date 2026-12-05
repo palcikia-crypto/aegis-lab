@@ -1,10 +1,10 @@
 {
- "fee_edge_mult": 2.8,
+ "fee_edge_mult": 3.2,
  "vol_spike_min": 1.5,
  "ttl_min": 540,
  "atr_k": 0.7,
  "ttl_max": 720,
  "loss_streak_pause": 6,
- "risk_per_trade": 0.9,
+ "risk_per_trade": 1.1,
  "rr": 1.8
 }
