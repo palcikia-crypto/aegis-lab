@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-05 16:20 UTC",
-  "trades": 18,
-  "recorded_total": -8.456,
-  "real_total": -8.014,
-  "realism_bias": 0.442,
-  "avg_bias": 0.025,
+  "updated": "2026-12-05 16:26 UTC",
+  "trades": 20,
+  "recorded_total": -9.25,
+  "real_total": -8.817,
+  "realism_bias": 0.433,
+  "avg_bias": 0.022,
   "ambiguous": 0,
   "kind_mismatch": 0,
   "errors": 0
@@ -224,6 +224,30 @@
    "kind_real": "timeout",
    "pnl_recorded": 0.0099,
    "pnl_real": 0.292,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1796486806580",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "opened": "12-05 16:06",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.2931,
+   "pnl_real": -0.0682,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1796484366768",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "opened": "12-05 15:26",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.5012,
+   "pnl_real": -0.7353,
    "ambiguous": false,
    "match": true
   }

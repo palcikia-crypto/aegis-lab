@@ -39,6 +39,40 @@
     "atr_pct": 0.574,
     "ts": 1796487480000
    }
+  },
+  {
+   "id": "ZECUSDT-1796487981331",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "entry": 756.3,
+   "dist": 13.8395,
+   "rr": 1.8,
+   "tp": 731.3889,
+   "sl": 770.1395,
+   "qty": 0.06,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796487981331,
+   "expires_ts": 1796488701331,
+   "status": "open",
+   "source": "binance",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 756.3,
+    "ema_fast": 759.970222,
+    "ema_slow": 764.016017,
+    "momentum": -11.64,
+    "vol_spike": 1.744,
+    "atr15": 19.770714,
+    "rsi14": 37.21,
+    "bb_z": -1.4,
+    "don_hi": 828.04,
+    "don_lo": 741.4,
+    "adx15": 18.4,
+    "atr_pct": 0.511,
+    "ts": 1796487900000
+   }
   }
  ],
  "stats": {
@@ -47,7 +81,7 @@
   "losses": 168,
   "pnl": -31.814263673742794
  },
- "updated": 1796487598083,
+ "updated": 1796487984888,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -77,7 +111,7 @@
   "baseline|trend_down": {
    "n": 42,
    "ewma": -0.4326,
-   "blocked": 21
+   "blocked": 22
   },
   "baseline|volatile": {
    "n": 54,
