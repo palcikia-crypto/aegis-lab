@@ -39,6 +39,40 @@
     "atr_pct": 0.0,
     "ts": 1796454900000
    }
+  },
+  {
+   "id": "SOXLUSDT-1796455350828",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "entry": 38.3,
+   "dist": 0.218,
+   "rr": 1.8,
+   "tp": 38.6924,
+   "sl": 38.082,
+   "qty": 2.6510000000000002,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796455350828,
+   "expires_ts": 1796456070828,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 38.3,
+    "ema_fast": 38.258222,
+    "ema_slow": 38.22684,
+    "momentum": 0.06,
+    "vol_spike": 1.639,
+    "atr15": 0.311429,
+    "rsi14": 69.7,
+    "bb_z": 1.849,
+    "don_hi": 38.89,
+    "don_lo": 36.93,
+    "adx15": 26.94,
+    "atr_pct": 0.0,
+    "ts": 1796455260000
+   }
   }
  ],
  "adapt": {
@@ -79,5 +113,5 @@
   "losses": 149,
   "pnl": -34.52080032774358
  },
- "updated": 1796454970723
+ "updated": 1796455350828
 }
