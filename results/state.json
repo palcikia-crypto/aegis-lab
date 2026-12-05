@@ -1,45 +1,11 @@
 {
- "equity": 966.2709593105099,
+ "equity": 966.5375593375098,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
  "consec_losses": 0,
  "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SNDKUSDT-1796495448128",
-   "symbol": "SNDKUSDT",
-   "side": "short",
-   "entry": 104.98,
-   "dist": 0.594,
-   "rr": 1.8,
-   "tp": 103.9108,
-   "sl": 105.574,
-   "qty": 1.25,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796495448128,
-   "expires_ts": 1796496168128,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 104.98,
-    "ema_fast": 105.237778,
-    "ema_slow": 105.343636,
-    "momentum": -0.38,
-    "vol_spike": 2.054,
-    "atr15": 0.848571,
-    "rsi14": 31.15,
-    "bb_z": -2.348,
-    "don_hi": 105.8,
-    "don_lo": 101.44,
-    "adx15": 20.23,
-    "atr_pct": 0.043,
-    "ts": 1796495400000
-   }
-  },
   {
    "id": "BTCUSDT-1796495757933",
    "symbol": "BTCUSDT",
@@ -76,12 +42,12 @@
   }
  ],
  "stats": {
-  "trades": 326,
-  "wins": 149,
+  "trades": 327,
+  "wins": 150,
   "losses": 177,
-  "pnl": -33.72904068949062
+  "pnl": -33.46244066249062
  },
- "updated": 1796496137956,
+ "updated": 1796496461508,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -89,8 +55,8 @@
    "blocked": 14
   },
   "baseline|range": {
-   "n": 130,
-   "ewma": -0.3041,
+   "n": 131,
+   "ewma": -0.2141,
    "blocked": 0
   },
   "trend_follow|trend_down": {
