@@ -1,114 +1,11 @@
 {
- "equity": 968.1691077474167,
+ "equity": 967.3499954596108,
  "day_key": 20792,
  "day_start_equity": 966.500636240161,
- "consec_losses": 3,
+ "consec_losses": 6,
  "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "BTCUSDT-1796487621636",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "entry": 42448.9,
-   "dist": 554.55,
-   "rr": 1.8,
-   "tp": 43447.09,
-   "sl": 41894.35,
-   "qty": 0.001,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796487621636,
-   "expires_ts": 1796488341636,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 42448.9,
-    "ema_fast": 42289.113333,
-    "ema_slow": 42248.20303,
-    "momentum": 254.5,
-    "vol_spike": 1.804,
-    "atr15": 792.214286,
-    "rsi14": 60.97,
-    "bb_z": 1.906,
-    "don_hi": 44300.0,
-    "don_lo": 40762.0,
-    "adx15": 33.73,
-    "atr_pct": 0.404,
-    "ts": 1796487540000
-   }
-  },
-  {
-   "id": "ETHUSDT-1796487621636",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "entry": 1290.83,
-   "dist": 16.67,
-   "rr": 1.8,
-   "tp": 1320.836,
-   "sl": 1274.16,
-   "qty": 0.03,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796487621636,
-   "expires_ts": 1796488341636,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 1290.83,
-    "ema_fast": 1288.963333,
-    "ema_slow": 1287.533896,
-    "momentum": 4.29,
-    "vol_spike": 1.39,
-    "atr15": 23.814286,
-    "rsi14": 58.92,
-    "bb_z": 1.098,
-    "don_hi": 1408.74,
-    "don_lo": 1242.15,
-    "adx15": 37.91,
-    "atr_pct": 0.447,
-    "ts": 1796487540000
-   }
-  },
-  {
-   "id": "SOLUSDT-1796487621636",
-   "symbol": "SOLUSDT",
-   "side": "long",
-   "entry": 54.15,
-   "dist": 0.612,
-   "rr": 1.8,
-   "tp": 55.2516,
-   "sl": 53.538,
-   "qty": 1.0,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796487621636,
-   "expires_ts": 1796488341636,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 54.15,
-    "ema_fast": 54.11,
-    "ema_slow": 54.079437,
-    "momentum": 0.2,
-    "vol_spike": 1.616,
-    "atr15": 0.874286,
-    "rsi14": 56.76,
-    "bb_z": 0.559,
-    "don_hi": 57.3,
-    "don_lo": 52.97,
-    "adx15": 29.2,
-    "atr_pct": 0.404,
-    "ts": 1796487540000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 107,
@@ -145,15 +42,15 @@
    "ewma": 0.1514
   },
   "baseline|trend_up": {
-   "n": 10,
-   "ewma": 0.1259
+   "n": 13,
+   "ewma": -0.0679
   }
  },
  "stats": {
-  "trades": 293,
+  "trades": 296,
   "wins": 128,
-  "losses": 165,
-  "pnl": -31.830892252583947
+  "losses": 168,
+  "pnl": -32.650004540389936
  },
- "updated": 1796488341106
+ "updated": 1796488663671
 }
