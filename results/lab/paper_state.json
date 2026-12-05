@@ -1,80 +1,11 @@
 {
- "equity": 964.6898628021568,
+ "equity": 963.6568492656987,
  "day_key": 20792,
  "day_start_equity": 966.500636240161,
- "consec_losses": 7,
- "paused_until": 1796139368138,
+ "consec_losses": 0,
+ "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ETHUSDT-1796457859070",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "entry": 1403.76,
-   "dist": 7.631,
-   "rr": 1.8,
-   "tp": 1390.0242,
-   "sl": 1411.391,
-   "qty": 0.07,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796457859070,
-   "expires_ts": 1796458579070,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 1403.76,
-    "ema_fast": 1405.810667,
-    "ema_slow": 1407.324935,
-    "momentum": -2.72,
-    "vol_spike": 1.422,
-    "atr15": 10.901429,
-    "rsi14": 40.11,
-    "bb_z": -1.427,
-    "don_hi": 1418.7,
-    "don_lo": 1376.31,
-    "adx15": 32.01,
-    "atr_pct": 0.085,
-    "ts": 1796457780000
-   }
-  },
-  {
-   "id": "SOLUSDT-1796457859070",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "entry": 57.43,
-   "dist": 0.3845,
-   "rr": 1.8,
-   "tp": 56.7379,
-   "sl": 57.8145,
-   "qty": 1.5,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796457859070,
-   "expires_ts": 1796458579070,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 57.43,
-    "ema_fast": 57.577556,
-    "ema_slow": 57.581948,
-    "momentum": -0.18,
-    "vol_spike": 2.507,
-    "atr15": 0.549286,
-    "rsi14": 45.65,
-    "bb_z": -1.503,
-    "don_hi": 58.09,
-    "don_lo": 55.75,
-    "adx15": 26.81,
-    "atr_pct": 0.043,
-    "ts": 1796457780000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 106,
@@ -107,8 +38,8 @@
    "blocked": 0
   },
   "baseline|trend_down": {
-   "n": 3,
-   "ewma": -0.1115
+   "n": 5,
+   "ewma": -0.2852
   },
   "baseline|trend_up": {
    "n": 1,
@@ -116,10 +47,10 @@
   }
  },
  "stats": {
-  "trades": 265,
+  "trades": 267,
   "wins": 112,
-  "losses": 153,
-  "pnl": -35.31013719784397
+  "losses": 155,
+  "pnl": -36.34315073430197
  },
- "updated": 1796458245450
+ "updated": 1796458654739
 }
