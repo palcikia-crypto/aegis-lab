@@ -39,6 +39,74 @@
     "atr_pct": 0.106,
     "ts": 1796456580000
    }
+  },
+  {
+   "id": "ZECUSDT-1796457065988",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "entry": 846.55,
+   "dist": 10.697,
+   "rr": 1.8,
+   "tp": 827.2954,
+   "sl": 857.247,
+   "qty": 0.07,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796457065988,
+   "expires_ts": 1796457785988,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 846.55,
+    "ema_fast": 850.826444,
+    "ema_slow": 851.252165,
+    "momentum": -2.7,
+    "vol_spike": 1.758,
+    "atr15": 15.281429,
+    "rsi14": 43.65,
+    "bb_z": -1.455,
+    "don_hi": 864.18,
+    "don_lo": 787.88,
+    "adx15": 17.35,
+    "atr_pct": 0.021,
+    "ts": 1796457000000
+   }
+  },
+  {
+   "id": "SOLUSDT-1796457065988",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "entry": 57.43,
+   "dist": 0.383,
+   "rr": 1.8,
+   "tp": 56.7406,
+   "sl": 57.813,
+   "qty": 1.9000000000000001,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796457065988,
+   "expires_ts": 1796457785988,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 57.43,
+    "ema_fast": 57.575778,
+    "ema_slow": 57.702727,
+    "momentum": -0.17,
+    "vol_spike": 1.984,
+    "atr15": 0.547143,
+    "rsi14": 21.05,
+    "bb_z": -1.796,
+    "don_hi": 58.09,
+    "don_lo": 55.21,
+    "adx15": 28.95,
+    "atr_pct": 0.0,
+    "ts": 1796457000000
+   }
   }
  ],
  "stats": {
@@ -47,7 +115,7 @@
   "losses": 151,
   "pnl": -29.369788437331245
  },
- "updated": 1796456659387,
+ "updated": 1796457089400,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
