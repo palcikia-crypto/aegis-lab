@@ -5,14 +5,117 @@
  "consec_losses": 1,
  "paused_until": 1796290350236,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "ZECUSDT-1796471552632",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "entry": 793.64,
+   "dist": 14.4625,
+   "rr": 1.8,
+   "tp": 767.6075,
+   "sl": 808.1025,
+   "qty": 0.05,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796471552632,
+   "expires_ts": 1796472272632,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 793.64,
+    "ema_fast": 800.141333,
+    "ema_slow": 808.194545,
+    "momentum": -18.45,
+    "vol_spike": 1.62,
+    "atr15": 20.660714,
+    "rsi14": 13.71,
+    "bb_z": -1.726,
+    "don_hi": 858.43,
+    "don_lo": 776.02,
+    "adx15": 23.07,
+    "atr_pct": 0.511,
+    "ts": 1796471460000
+   }
+  },
+  {
+   "id": "SOXLUSDT-1796471552632",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "entry": 37.86,
+   "dist": 0.206,
+   "rr": 1.8,
+   "tp": 37.4892,
+   "sl": 38.066,
+   "qty": 3.5700000000000003,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796471552632,
+   "expires_ts": 1796472272632,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 37.86,
+    "ema_fast": 37.94,
+    "ema_slow": 38.072554,
+    "momentum": -0.31,
+    "vol_spike": 3.247,
+    "atr15": 0.294286,
+    "rsi14": 24.32,
+    "bb_z": -1.509,
+    "don_hi": 38.43,
+    "don_lo": 37.23,
+    "adx15": 19.67,
+    "atr_pct": 0.426,
+    "ts": 1796471460000
+   }
+  },
+  {
+   "id": "SNDKUSDT-1796471552632",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "entry": 101.62,
+   "dist": 0.47,
+   "rr": 1.8,
+   "tp": 100.774,
+   "sl": 102.09,
+   "qty": 1.52,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796471552632,
+   "expires_ts": 1796472272632,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 101.62,
+    "ema_fast": 101.707111,
+    "ema_slow": 101.947273,
+    "momentum": -0.42,
+    "vol_spike": 4.684,
+    "atr15": 0.671429,
+    "rsi14": 28.07,
+    "bb_z": -1.273,
+    "don_hi": 102.64,
+    "don_lo": 99.92,
+    "adx15": 16.91,
+    "atr_pct": 0.426,
+    "ts": 1796471460000
+   }
+  }
+ ],
  "stats": {
   "trades": 294,
   "wins": 137,
   "losses": 157,
   "pnl": -29.39385358228228
  },
- "updated": 1796471029936,
+ "updated": 1796471577990,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -27,7 +130,7 @@
   "trend_follow|trend_down": {
    "n": 15,
    "ewma": -0.3531,
-   "blocked": 37
+   "blocked": 38
   },
   "baseline|trend_up": {
    "n": 29,
@@ -42,7 +145,7 @@
   "baseline|trend_down": {
    "n": 42,
    "ewma": -0.4326,
-   "blocked": 6
+   "blocked": 8
   },
   "baseline|volatile": {
    "n": 54,
