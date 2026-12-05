@@ -5,7 +5,76 @@
  "consec_losses": 1,
  "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "ETHUSDT-1796465098706",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "entry": 1398.67,
+   "dist": 7.2,
+   "rr": 1.8,
+   "tp": 1411.63,
+   "sl": 1391.47,
+   "qty": 0.07,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796465098706,
+   "expires_ts": 1796465818706,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 1398.67,
+    "ema_fast": 1393.937556,
+    "ema_slow": 1393.674762,
+    "momentum": 5.28,
+    "vol_spike": 5.159,
+    "atr15": 10.285714,
+    "rsi14": 65.17,
+    "bb_z": 2.657,
+    "don_hi": 1418.7,
+    "don_lo": 1375.36,
+    "adx15": 32.99,
+    "atr_pct": 0.404,
+    "ts": 1796464980000
+   }
+  },
+  {
+   "id": "ZECUSDT-1796465098706",
+   "symbol": "ZECUSDT",
+   "side": "long",
+   "entry": 808.64,
+   "dist": 9.334,
+   "rr": 1.8,
+   "tp": 825.4412,
+   "sl": 799.306,
+   "qty": 0.067,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796465098706,
+   "expires_ts": 1796465818706,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 808.64,
+    "ema_fast": 807.562667,
+    "ema_slow": 807.395844,
+    "momentum": 1.46,
+    "vol_spike": 1.367,
+    "atr15": 13.334286,
+    "rsi14": 48.46,
+    "bb_z": 0.594,
+    "don_hi": 858.43,
+    "don_lo": 797.97,
+    "adx15": 26.49,
+    "atr_pct": 0.021,
+    "ts": 1796464980000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 106,
@@ -52,5 +121,5 @@
   "losses": 156,
   "pnl": -36.99464855689016
  },
- "updated": 1796464717268
+ "updated": 1796465098706
 }
