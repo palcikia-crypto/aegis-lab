@@ -1,45 +1,11 @@
 {
- "equity": 965.0137077406841,
+ "equity": 964.1140911866742,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
- "consec_losses": 1,
+ "consec_losses": 2,
  "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "ETHUSDT-1796511793489",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "entry": 1314.31,
-   "dist": 8.15,
-   "rr": 1.8,
-   "tp": 1299.64,
-   "sl": 1322.46,
-   "qty": 0.09,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796511793489,
-   "expires_ts": 1796512513489,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 1314.31,
-    "ema_fast": 1321.403333,
-    "ema_slow": 1326.472771,
-    "momentum": -15.14,
-    "vol_spike": 2.026,
-    "atr15": 11.642857,
-    "rsi14": 20.57,
-    "bb_z": -2.091,
-    "don_hi": 1360.94,
-    "don_lo": 1298.5,
-    "adx15": 15.96,
-    "atr_pct": 0.106,
-    "ts": 1796511720000
-   }
-  },
   {
    "id": "SOLUSDT-1796511793489",
    "symbol": "SOLUSDT",
@@ -110,12 +76,12 @@
   }
  ],
  "stats": {
-  "trades": 348,
+  "trades": 349,
   "wins": 159,
-  "losses": 189,
-  "pnl": -34.98629225931608
+  "losses": 190,
+  "pnl": -35.88590881332608
  },
- "updated": 1796511818101,
+ "updated": 1796512203132,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -123,8 +89,8 @@
    "blocked": 15
   },
   "baseline|range": {
-   "n": 150,
-   "ewma": -0.2275,
+   "n": 151,
+   "ewma": -0.3433,
    "blocked": 0
   },
   "trend_follow|trend_down": {
