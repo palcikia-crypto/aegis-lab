@@ -1,45 +1,11 @@
 {
- "equity": 965.4924422327878,
+ "equity": 966.1781388452158,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
  "consec_losses": 0,
  "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SNDKUSDT-1796500557007",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 104.22,
-   "dist": 0.575,
-   "rr": 1.8,
-   "tp": 105.255,
-   "sl": 103.645,
-   "qty": 1.285,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796500557007,
-   "expires_ts": 1796501277007,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 104.22,
-    "ema_fast": 103.988,
-    "ema_slow": 103.924762,
-    "momentum": 0.33,
-    "vol_spike": 2.204,
-    "atr15": 0.821429,
-    "rsi14": 71.43,
-    "bb_z": 2.579,
-    "don_hi": 105.8,
-    "don_lo": 102.04,
-    "adx15": 17.49,
-    "atr_pct": 0.213,
-    "ts": 1796500500000
-   }
-  },
   {
    "id": "ZECUSDT-1796500893357",
    "symbol": "ZECUSDT",
@@ -73,15 +39,83 @@
     "atr_pct": 0.0,
     "ts": 1796500800000
    }
+  },
+  {
+   "id": "SOXLUSDT-1796501554404",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "entry": 38.06,
+   "dist": 0.254,
+   "rr": 1.8,
+   "tp": 38.5172,
+   "sl": 37.806,
+   "qty": 3.0,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796501554404,
+   "expires_ts": 1796502274404,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 38.06,
+    "ema_fast": 37.994222,
+    "ema_slow": 37.862165,
+    "momentum": 0.19,
+    "vol_spike": 1.658,
+    "atr15": 0.362857,
+    "rsi14": 72.88,
+    "bb_z": 1.412,
+    "don_hi": 38.55,
+    "don_lo": 36.88,
+    "adx15": 17.73,
+    "atr_pct": 0.468,
+    "ts": 1796501460000
+   }
+  },
+  {
+   "id": "SNDKUSDT-1796501554404",
+   "symbol": "SNDKUSDT",
+   "side": "long",
+   "entry": 104.79,
+   "dist": 0.5645,
+   "rr": 1.8,
+   "tp": 105.8061,
+   "sl": 104.2255,
+   "qty": 1.303,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796501554404,
+   "expires_ts": 1796502274404,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 104.79,
+    "ema_fast": 104.787333,
+    "ema_slow": 104.468788,
+    "momentum": 0.28,
+    "vol_spike": 3.368,
+    "atr15": 0.806429,
+    "rsi14": 71.55,
+    "bb_z": 0.895,
+    "don_hi": 105.8,
+    "don_lo": 102.04,
+    "adx15": 18.44,
+    "atr_pct": 0.532,
+    "ts": 1796501460000
+   }
   }
  ],
  "stats": {
-  "trades": 332,
-  "wins": 152,
+  "trades": 333,
+  "wins": 153,
   "losses": 180,
-  "pnl": -34.50755776721261
+  "pnl": -33.821861154784614
  },
- "updated": 1796501245398,
+ "updated": 1796501576771,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -89,8 +123,8 @@
    "blocked": 14
   },
   "baseline|range": {
-   "n": 134,
-   "ewma": -0.2275,
+   "n": 135,
+   "ewma": -0.0791,
    "blocked": 0
   },
   "trend_follow|trend_down": {
