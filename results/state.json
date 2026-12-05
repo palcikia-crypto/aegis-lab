@@ -39,6 +39,40 @@
     "atr_pct": 0.383,
     "ts": 1796504040000
    }
+  },
+  {
+   "id": "ETHUSDT-1796504531575",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "entry": 1320.97,
+   "dist": 10.1765,
+   "rr": 1.8,
+   "tp": 1339.2877,
+   "sl": 1310.7935,
+   "qty": 0.07,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796504531575,
+   "expires_ts": 1796505251575,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 1320.97,
+    "ema_fast": 1319.018,
+    "ema_slow": 1318.300303,
+    "momentum": 2.89,
+    "vol_spike": 2.244,
+    "atr15": 14.537857,
+    "rsi14": 61.73,
+    "bb_z": 1.984,
+    "don_hi": 1380.0,
+    "don_lo": 1271.3,
+    "adx15": 22.7,
+    "atr_pct": 0.0,
+    "ts": 1796504460000
+   }
   }
  ],
  "stats": {
@@ -47,7 +81,7 @@
   "losses": 182,
   "pnl": -33.77516709215363
  },
- "updated": 1796504142984,
+ "updated": 1796504554897,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
