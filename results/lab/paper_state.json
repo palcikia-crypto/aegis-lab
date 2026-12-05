@@ -5,7 +5,76 @@
  "consec_losses": 6,
  "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SOLUSDT-1796488992531",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "entry": 54.87,
+   "dist": 0.6305,
+   "rr": 1.8,
+   "tp": 56.0049,
+   "sl": 54.2395,
+   "qty": 1.0,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796488992531,
+   "expires_ts": 1796489712531,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 54.87,
+    "ema_fast": 54.499333,
+    "ema_slow": 54.372597,
+    "momentum": 0.74,
+    "vol_spike": 1.586,
+    "atr15": 0.900714,
+    "rsi14": 63.86,
+    "bb_z": 1.864,
+    "don_hi": 57.3,
+    "don_lo": 52.97,
+    "adx15": 27.57,
+    "atr_pct": 0.957,
+    "ts": 1796488920000
+   }
+  },
+  {
+   "id": "SOXLUSDT-1796488992531",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "entry": 37.4,
+   "dist": 0.3215,
+   "rr": 1.8,
+   "tp": 37.9787,
+   "sl": 37.0785,
+   "qty": 1.9100000000000001,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796488992531,
+   "expires_ts": 1796489712531,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 37.4,
+    "ema_fast": 37.238222,
+    "ema_slow": 37.138095,
+    "momentum": 0.34,
+    "vol_spike": 1.585,
+    "atr15": 0.459286,
+    "rsi14": 68.24,
+    "bb_z": 1.803,
+    "don_hi": 38.39,
+    "don_lo": 36.53,
+    "adx15": 26.1,
+    "atr_pct": 0.957,
+    "ts": 1796488920000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 107,
@@ -15,7 +84,7 @@
   "baseline|volatile": {
    "n": 32,
    "ewma": -0.4399,
-   "blocked": 12
+   "blocked": 13
   },
   "breakout|volatile": {
    "n": 10,
@@ -52,5 +121,5 @@
   "losses": 168,
   "pnl": -32.650004540389936
  },
- "updated": 1796488663671
+ "updated": 1796488992531
 }
