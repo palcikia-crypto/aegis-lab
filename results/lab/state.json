@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 3820,
- "llm_used": 3,
+ "phase": "evaluate",
+ "steps": 3821,
+ "llm_used": 4,
  "llm_day": "20261205",
- "last_plan_ts": 1796434643560,
+ "last_plan_ts": 1796436823143,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,18 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "risk_per_trade": 0.6,
+    "loss_streak_pause": 8
+   },
+   "module": null,
+   "note": "Уменьшение риска и увеличение паузы после серии проигрышей",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
@@ -66,14 +77,14 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796406047190,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796429476073,
+  "realism_mismatch": 1796436823090,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1796427586327,
  "ml_last_auc": 0.569,
  "patterns_seen_ts": "2026-12-04 20:41 UTC",
  "hunt_clean": 1,
- "last_escalation": null,
+ "last_escalation": "realism_mismatch",
  "deep_scan": {
   "ts": "2026-12-04 17:28 UTC",
   "days": 90,
