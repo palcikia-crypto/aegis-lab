@@ -1,45 +1,11 @@
 {
- "equity": 965.4791996722571,
+ "equity": 965.135461218721,
  "day_key": 20792,
  "day_start_equity": 966.500636240161,
- "consec_losses": 3,
+ "consec_losses": 4,
  "paused_until": 1796139368138,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "ETHUSDT-1796454970723",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "entry": 1404.53,
-   "dist": 8.327,
-   "rr": 1.8,
-   "tp": 1389.5414,
-   "sl": 1412.857,
-   "qty": 0.06,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796454970723,
-   "expires_ts": 1796455690723,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 1404.53,
-    "ema_fast": 1403.661556,
-    "ema_slow": 1405.051212,
-    "momentum": -0.12,
-    "vol_spike": 1.886,
-    "atr15": 11.895714,
-    "rsi14": 42.69,
-    "bb_z": -0.091,
-    "don_hi": 1417.55,
-    "don_lo": 1363.11,
-    "adx15": 37.42,
-    "atr_pct": 0.0,
-    "ts": 1796454900000
-   }
-  },
   {
    "id": "SOXLUSDT-1796455350828",
    "symbol": "SOXLUSDT",
@@ -105,13 +71,17 @@
    "n": 20,
    "ewma": -0.4949,
    "blocked": 0
+  },
+  "baseline|trend_down": {
+   "n": 1,
+   "ewma": -0.0737
   }
  },
  "stats": {
-  "trades": 261,
+  "trades": 262,
   "wins": 112,
-  "losses": 149,
-  "pnl": -34.52080032774358
+  "losses": 150,
+  "pnl": -34.86453878127957
  },
- "updated": 1796455350828
+ "updated": 1796455739749
 }
