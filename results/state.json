@@ -1,87 +1,18 @@
 {
- "equity": 966.6686626388398,
+ "equity": 966.5429449193668,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
  "consec_losses": 0,
  "paused_until": 1796290350236,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOXLUSDT-1796501554404",
-   "symbol": "SOXLUSDT",
-   "side": "long",
-   "entry": 38.06,
-   "dist": 0.254,
-   "rr": 1.8,
-   "tp": 38.5172,
-   "sl": 37.806,
-   "qty": 3.0,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796501554404,
-   "expires_ts": 1796502274404,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 38.06,
-    "ema_fast": 37.994222,
-    "ema_slow": 37.862165,
-    "momentum": 0.19,
-    "vol_spike": 1.658,
-    "atr15": 0.362857,
-    "rsi14": 72.88,
-    "bb_z": 1.412,
-    "don_hi": 38.55,
-    "don_lo": 36.88,
-    "adx15": 17.73,
-    "atr_pct": 0.468,
-    "ts": 1796501460000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796501554404",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 104.79,
-   "dist": 0.5645,
-   "rr": 1.8,
-   "tp": 105.8061,
-   "sl": 104.2255,
-   "qty": 1.303,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796501554404,
-   "expires_ts": 1796502274404,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 104.79,
-    "ema_fast": 104.787333,
-    "ema_slow": 104.468788,
-    "momentum": 0.28,
-    "vol_spike": 3.368,
-    "atr15": 0.806429,
-    "rsi14": 71.55,
-    "bb_z": 0.895,
-    "don_hi": 105.8,
-    "don_lo": 102.04,
-    "adx15": 18.44,
-    "atr_pct": 0.532,
-    "ts": 1796501460000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 334,
-  "wins": 154,
-  "losses": 180,
-  "pnl": -33.33133736116062
+  "trades": 336,
+  "wins": 155,
+  "losses": 181,
+  "pnl": -33.45705508063364
  },
- "updated": 1796502028839,
+ "updated": 1796502360451,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -89,8 +20,8 @@
    "blocked": 14
   },
   "baseline|range": {
-   "n": 136,
-   "ewma": 0.0145,
+   "n": 138,
+   "ewma": -0.0072,
    "blocked": 0
   },
   "trend_follow|trend_down": {
