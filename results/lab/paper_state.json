@@ -5,12 +5,115 @@
  "consec_losses": 1,
  "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "ETHUSDT-1796466592220",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "entry": 1401.03,
+   "dist": 8.152,
+   "rr": 1.8,
+   "tp": 1386.3564,
+   "sl": 1409.182,
+   "qty": 0.07,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796466592220,
+   "expires_ts": 1796467312220,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 1401.03,
+    "ema_fast": 1407.809556,
+    "ema_slow": 1408.308355,
+    "momentum": -11.9,
+    "vol_spike": 2.554,
+    "atr15": 11.645714,
+    "rsi14": 33.25,
+    "bb_z": -2.904,
+    "don_hi": 1418.7,
+    "don_lo": 1375.36,
+    "adx15": 31.71,
+    "atr_pct": 0.532,
+    "ts": 1796466480000
+   }
+  },
+  {
+   "id": "ZECUSDT-1796466592220",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "entry": 793.22,
+   "dist": 10.111,
+   "rr": 1.8,
+   "tp": 775.0202,
+   "sl": 803.331,
+   "qty": 0.063,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796466592220,
+   "expires_ts": 1796467312220,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 793.22,
+    "ema_fast": 802.324889,
+    "ema_slow": 807.511342,
+    "momentum": -14.98,
+    "vol_spike": 4.923,
+    "atr15": 14.444286,
+    "rsi14": 14.34,
+    "bb_z": -2.551,
+    "don_hi": 858.43,
+    "don_lo": 797.97,
+    "adx15": 28.31,
+    "atr_pct": 0.66,
+    "ts": 1796466480000
+   }
+  },
+  {
+   "id": "SOLUSDT-1796466592220",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "entry": 56.84,
+   "dist": 0.358,
+   "rr": 1.8,
+   "tp": 56.1956,
+   "sl": 57.198,
+   "qty": 1.6,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796466592220,
+   "expires_ts": 1796467312220,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 56.84,
+    "ema_fast": 57.064889,
+    "ema_slow": 57.149091,
+    "momentum": -0.3,
+    "vol_spike": 2.812,
+    "atr15": 0.511429,
+    "rsi14": 25.64,
+    "bb_z": -3.095,
+    "don_hi": 58.09,
+    "don_lo": 56.52,
+    "adx15": 25.87,
+    "atr_pct": 0.404,
+    "ts": 1796466480000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 106,
    "ewma": -0.4965,
-   "blocked": 31
+   "blocked": 32
   },
   "baseline|volatile": {
    "n": 32,
@@ -52,5 +155,5 @@
   "losses": 157,
   "pnl": -36.446471744192365
  },
- "updated": 1796466213879
+ "updated": 1796466592220
 }
