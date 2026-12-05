@@ -5,7 +5,76 @@
  "consec_losses": 3,
  "paused_until": 1796462254739,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "BTCUSDT-1796491415650",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "entry": 44352.5,
+   "dist": 574.66,
+   "rr": 1.8,
+   "tp": 45386.888,
+   "sl": 43777.84,
+   "qty": 0.001,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796491415650,
+   "expires_ts": 1796492135650,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 44352.5,
+    "ema_fast": 43409.335556,
+    "ema_slow": 43287.417749,
+    "momentum": 1216.5,
+    "vol_spike": 13.69,
+    "atr15": 820.942857,
+    "rsi14": 81.97,
+    "bb_z": 3.694,
+    "don_hi": 43890.0,
+    "don_lo": 40762.0,
+    "adx15": 26.44,
+    "atr_pct": 0.957,
+    "ts": 1796491320000
+   }
+  },
+  {
+   "id": "ETHUSDT-1796491415650",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "entry": 1333.46,
+   "dist": 16.0175,
+   "rr": 1.8,
+   "tp": 1362.2915,
+   "sl": 1317.4425,
+   "qty": 0.03,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796491415650,
+   "expires_ts": 1796492135650,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 1333.46,
+    "ema_fast": 1314.774667,
+    "ema_slow": 1314.161299,
+    "momentum": 21.11,
+    "vol_spike": 7.84,
+    "atr15": 22.882143,
+    "rsi14": 70.28,
+    "bb_z": 3.526,
+    "don_hi": 1361.81,
+    "don_lo": 1242.15,
+    "adx15": 34.26,
+    "atr_pct": 0.894,
+    "ts": 1796491320000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 107,
@@ -15,7 +84,7 @@
   "baseline|volatile": {
    "n": 32,
    "ewma": -0.4399,
-   "blocked": 13
+   "blocked": 17
   },
   "breakout|volatile": {
    "n": 10,
@@ -52,5 +121,5 @@
   "losses": 171,
   "pnl": -33.21991438235993
  },
- "updated": 1796491094852
+ "updated": 1796491415650
 }
