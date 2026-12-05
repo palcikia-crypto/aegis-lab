@@ -1,53 +1,18 @@
 {
- "equity": 963.4632710101382,
+ "equity": 963.5829533428582,
  "day_key": 20792,
  "day_start_equity": 972.1474106924193,
  "consec_losses": 0,
  "paused_until": 1796290350236,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ZECUSDT-1796512975251",
-   "symbol": "ZECUSDT",
-   "side": "short",
-   "entry": 825.59,
-   "dist": 9.6385,
-   "rr": 1.8,
-   "tp": 808.2407,
-   "sl": 835.2285,
-   "qty": 0.08,
-   "risk": 0.9,
-   "ttl": 720,
-   "opened_ts": 1796512975251,
-   "expires_ts": 1796513695251,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 825.59,
-    "ema_fast": 831.698444,
-    "ema_slow": 834.271385,
-    "momentum": -12.61,
-    "vol_spike": 1.938,
-    "atr15": 13.769286,
-    "rsi14": 4.02,
-    "bb_z": -2.63,
-    "don_hi": 867.91,
-    "don_lo": 804.77,
-    "adx15": 16.75,
-    "atr_pct": 0.17,
-    "ts": 1796512920000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 351,
-  "wins": 160,
+  "trades": 352,
+  "wins": 161,
   "losses": 191,
-  "pnl": -36.53672898986206
+  "pnl": -36.417046657142066
  },
- "updated": 1796513497810,
+ "updated": 1796513914290,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -55,8 +20,8 @@
    "blocked": 15
   },
   "baseline|range": {
-   "n": 153,
-   "ewma": -0.3343,
+   "n": 154,
+   "ewma": -0.2642,
    "blocked": 0
   },
   "trend_follow|trend_down": {
