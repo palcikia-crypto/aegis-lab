@@ -1,15 +1,35 @@
 {
- "ts": "2026-12-05 01:08 UTC",
+ "ts": "2026-12-05 01:30 UTC",
  "books": {
+  "ETHUSDT": {
+   "symbol": "ETHUSDT",
+   "bid": 1378.26,
+   "ask": 1378.27,
+   "spread_bps": 0.07,
+   "imbalance": 0.849,
+   "depth_bid_usd": 593988,
+   "depth_ask_usd": 48461,
+   "ts": 1796434221187
+  },
   "ZECUSDT": {
    "symbol": "ZECUSDT",
-   "bid": 865.09,
-   "ask": 865.1,
+   "bid": 845.3,
+   "ask": 845.31,
    "spread_bps": 0.12,
-   "imbalance": 0.915,
-   "depth_bid_usd": 581282,
-   "depth_ask_usd": 25954,
-   "ts": 1796432903340
+   "imbalance": 0.986,
+   "depth_bid_usd": 811486,
+   "depth_ask_usd": 5918,
+   "ts": 1796434221403
+  },
+  "SOLUSDT": {
+   "symbol": "SOLUSDT",
+   "bid": 55.65,
+   "ask": 55.66,
+   "spread_bps": 1.8,
+   "imbalance": -0.261,
+   "depth_bid_usd": 315835,
+   "depth_ask_usd": 538965,
+   "ts": 1796434221641
   }
  }
 }
