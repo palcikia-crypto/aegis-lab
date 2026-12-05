@@ -1,15 +1,25 @@
 {
- "ts": "2026-12-05 15:38 UTC",
+ "ts": "2026-12-05 15:57 UTC",
  "books": {
-  "BTCUSDT": {
-   "symbol": "BTCUSDT",
-   "bid": 42455.1,
-   "ask": 42455.2,
-   "spread_bps": 0.02,
-   "imbalance": 0.659,
-   "depth_bid_usd": 4542240,
-   "depth_ask_usd": 933594,
-   "ts": 1796485115176
+  "SOLUSDT": {
+   "symbol": "SOLUSDT",
+   "bid": 54.23,
+   "ask": 54.24,
+   "spread_bps": 1.84,
+   "imbalance": 0.142,
+   "depth_bid_usd": 398675,
+   "depth_ask_usd": 299863,
+   "ts": 1796486276191
+  },
+  "SNDKUSDT": {
+   "symbol": "SNDKUSDT",
+   "bid": 102.66,
+   "ask": 102.67,
+   "spread_bps": 0.97,
+   "imbalance": -0.353,
+   "depth_bid_usd": 57254,
+   "depth_ask_usd": 119760,
+   "ts": 1796486276439
   }
  }
 }
