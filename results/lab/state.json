@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4053,
+ "steps": 4054,
  "llm_used": 5,
  "llm_day": "20261206",
  "last_plan_ts": 1796525391401,
@@ -25,40 +25,8 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_reduction_2",
-   "params": {
-    "loss_streak_pause": 8,
-    "risk_per_trade": 0.8
-   },
-   "module": {
-    "name": "anomaly_filter",
-    "error": "нет NAME (str, snake_case)"
-   },
-   "note": "",
-   "rejected": []
-  },
-  {
-   "name": "fee_optimization",
-   "params": {
-    "fee_edge_mult": 3.2
-   },
-   "module": null,
-   "note": "",
-   "rejected": []
-  },
-  {
-   "name": "volatility_filter",
-   "params": {
-    "vol_spike_min": 1.8
-   },
-   "module": null,
-   "note": "",
-   "rejected": []
-  }
- ],
- "q_idx": 2,
+ "queue": [],
+ "q_idx": 0,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,

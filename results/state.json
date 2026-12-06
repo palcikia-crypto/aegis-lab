@@ -1,79 +1,11 @@
 {
- "equity": 964.2364503092284,
+ "equity": 962.5617407536216,
  "day_key": 20793,
  "day_start_equity": 963.5829533428582,
- "consec_losses": 3,
+ "consec_losses": 5,
  "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SOLUSDT-1796524992881",
-   "symbol": "SOLUSDT",
-   "side": "long",
-   "entry": 59.43,
-   "dist": 0.349,
-   "rr": 1.8,
-   "tp": 60.0582,
-   "sl": 59.081,
-   "qty": 2.3000000000000003,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796524992881,
-   "expires_ts": 1796525712881,
-   "status": "open",
-   "source": "okx",
-   "strategy": "trend_follow",
-   "regime": "trend_up",
-   "features": {
-    "close": 59.43,
-    "ema_fast": 59.167778,
-    "ema_slow": 59.117879,
-    "momentum": 0.32,
-    "vol_spike": 3.594,
-    "atr15": 0.498571,
-    "rsi14": 71.15,
-    "bb_z": 2.661,
-    "don_hi": 59.27,
-    "don_lo": 55.81,
-    "adx15": 34.85,
-    "atr_pct": 0.34,
-    "ts": 1796524920000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796524992881",
-   "symbol": "SNDKUSDT",
-   "side": "long",
-   "entry": 104.06,
-   "dist": 0.441,
-   "rr": 1.8,
-   "tp": 104.8538,
-   "sl": 103.619,
-   "qty": 1.7670000000000001,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796524992881,
-   "expires_ts": 1796525712881,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 104.06,
-    "ema_fast": 103.895556,
-    "ema_slow": 103.767792,
-    "momentum": 0.31,
-    "vol_spike": 1.928,
-    "atr15": 0.63,
-    "rsi14": 71.19,
-    "bb_z": 1.811,
-    "don_hi": 105.24,
-    "don_lo": 102.57,
-    "adx15": 14.64,
-    "atr_pct": 0.043,
-    "ts": 1796524920000
-   }
-  },
   {
    "id": "ZECUSDT-1796525671509",
    "symbol": "ZECUSDT",
@@ -110,12 +42,12 @@
   }
  ],
  "stats": {
-  "trades": 367,
+  "trades": 369,
   "wins": 170,
-  "losses": 197,
-  "pnl": -35.76354969077189
+  "losses": 199,
+  "pnl": -37.43825924637869
  },
- "updated": 1796525694237,
+ "updated": 1796526069018,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -123,8 +55,8 @@
    "blocked": 16
   },
   "baseline|range": {
-   "n": 169,
-   "ewma": -0.1556,
+   "n": 170,
+   "ewma": -0.2344,
    "blocked": 0
   },
   "trend_follow|trend_down": {
@@ -138,8 +70,8 @@
    "blocked": 2
   },
   "trend_follow|trend_up": {
-   "n": 25,
-   "ewma": -0.1939,
+   "n": 26,
+   "ewma": -0.3138,
    "blocked": 0
   },
   "baseline|trend_down": {
