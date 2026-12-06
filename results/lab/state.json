@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4032,
+ "steps": 4033,
  "llm_used": 2,
  "llm_day": "20261206",
  "last_plan_ts": 1796518228854,
@@ -25,17 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "увеличение_fee_edge_mult",
-   "params": {
-    "fee_edge_mult": 3.5
-   },
-   "module": null,
-   "note": "Повышение прибыльности сделок",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
