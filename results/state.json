@@ -1,53 +1,18 @@
 {
- "equity": 955.4312225469849,
+ "equity": 955.6614396768649,
  "day_key": 20793,
  "day_start_equity": 963.5829533428582,
  "consec_losses": 0,
  "paused_until": 1796540564255,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "DOGEUSDT-1796543084057",
-   "symbol": "DOGEUSDT",
-   "side": "long",
-   "entry": 0.04603,
-   "dist": 0.000186,
-   "rr": 1.8,
-   "tp": 0.046364,
-   "sl": 0.045845,
-   "qty": 4150.0,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796543084057,
-   "expires_ts": 1796543804057,
-   "status": "open",
-   "source": "okx",
-   "strategy": "breakout",
-   "regime": "trend_up",
-   "features": {
-    "close": 0.04603,
-    "ema_fast": 0.046024,
-    "ema_slow": 0.045962,
-    "momentum": 1e-05,
-    "vol_spike": 1.367,
-    "atr15": 0.000265,
-    "rsi14": 53.85,
-    "bb_z": 0.592,
-    "don_hi": 0.046,
-    "don_lo": 0.04489,
-    "adx15": 28.19,
-    "atr_pct": 0.34,
-    "ts": 1796543040000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 384,
-  "wins": 173,
+  "trades": 385,
+  "wins": 174,
   "losses": 211,
-  "pnl": -44.5687774530154
+  "pnl": -44.33856032313541
  },
- "updated": 1796543500449,
+ "updated": 1796543900630,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -94,8 +59,8 @@
    "ewma": -0.3735
   },
   "breakout|trend_up": {
-   "n": 13,
-   "ewma": -0.1165
+   "n": 14,
+   "ewma": -0.0645
   }
  }
 }

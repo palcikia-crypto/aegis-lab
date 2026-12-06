@@ -1,7 +1,21 @@
 {
- "ts": "2026-12-06 06:03:18 UTC",
- "latency_s": 0.3,
- "ok": false,
- "error": "HTTP Error 429: Too Many Requests",
- "last_trade_closed": 1796536685112
+ "ts": "2026-12-06 07:58:38 UTC",
+ "latency_s": 2.5,
+ "ok": true,
+ "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+ "verdict": "warn",
+ "summary": "Торговля идёт с незначительными убытками, дневная прибыль отрицательная. Система функционирует в пределах допустимых рисков.",
+ "risks": [
+  "дневной стоп-лосс может быть активирован",
+  "последовательные убытки могут привести к паузе"
+ ],
+ "actions_applied": [
+  {
+   "param": "loss_streak_pause",
+   "value": 5,
+   "reason": "уменьшить риск длительных убытков"
+  }
+ ],
+ "actions_rejected": [],
+ "last_trade_closed": 1796543804057
 }
