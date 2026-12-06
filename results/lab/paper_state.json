@@ -5,7 +5,42 @@
  "consec_losses": 1,
  "paused_until": 1796542739120,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "STRKUSDT-1796586538677",
+   "symbol": "STRKUSDT",
+   "side": "long",
+   "entry": 0.06493,
+   "dist": 0.001583,
+   "rr": 1.8,
+   "tp": 0.067779,
+   "sl": 0.063347,
+   "qty": 421.454,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796586538677,
+   "expires_ts": 1796587258677,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 0.06493,
+    "ema_fast": 0.065833,
+    "ema_slow": 0.066066,
+    "momentum": -0.00145,
+    "vol_spike": 3.359,
+    "atr15": 0.002261,
+    "rsi14": 24.42,
+    "bb_z": -3.079,
+    "don_hi": 0.06923,
+    "don_lo": 0.06217,
+    "adx15": 9.48,
+    "atr_pct": 0.085,
+    "ts": 1796586420000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 109,
@@ -54,5 +89,5 @@
   "losses": 196,
   "pnl": -41.301506539809864
  },
- "updated": 1796586142712
+ "updated": 1796586538677
 }
