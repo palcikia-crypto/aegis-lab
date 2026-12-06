@@ -1,45 +1,11 @@
 {
- "equity": 966.0535172050447,
+ "equity": 965.0462634895699,
  "day_key": 20793,
  "day_start_equity": 963.5829533428582,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "BTCUSDT-1796521772848",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "entry": 43356.3,
-   "dist": 274.86,
-   "rr": 1.8,
-   "tp": 42861.552,
-   "sl": 43631.16,
-   "qty": 0.003,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796521772848,
-   "expires_ts": 1796522492848,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 43356.3,
-    "ema_fast": 43438.273333,
-    "ema_slow": 43492.131169,
-    "momentum": -193.8,
-    "vol_spike": 2.482,
-    "atr15": 392.657143,
-    "rsi14": 33.57,
-    "bb_z": -1.989,
-    "don_hi": 44031.9,
-    "don_lo": 42520.0,
-    "adx15": 11.7,
-    "atr_pct": 0.0,
-    "ts": 1796521680000
-   }
-  },
   {
    "id": "ETHUSDT-1796522465250",
    "symbol": "ETHUSDT",
@@ -107,15 +73,49 @@
     "atr_pct": 0.0,
     "ts": 1796522400000
    }
+  },
+  {
+   "id": "BTCUSDT-1796522785875",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "entry": 43533.6,
+   "dist": 271.495,
+   "rr": 1.8,
+   "tp": 44022.291,
+   "sl": 43262.105,
+   "qty": 0.003,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796522785875,
+   "expires_ts": 1796523505875,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 43533.6,
+    "ema_fast": 43561.368889,
+    "ema_slow": 43466.301299,
+    "momentum": 172.1,
+    "vol_spike": 1.744,
+    "atr15": 387.85,
+    "rsi14": 60.72,
+    "bb_z": 0.551,
+    "don_hi": 44031.9,
+    "don_lo": 42520.0,
+    "adx15": 14.71,
+    "atr_pct": 0.255,
+    "ts": 1796522700000
+   }
   }
  ],
  "stats": {
-  "trades": 361,
+  "trades": 362,
   "wins": 168,
-  "losses": 193,
-  "pnl": -33.9464827949555
+  "losses": 194,
+  "pnl": -34.95373651043031
  },
- "updated": 1796522490240,
+ "updated": 1796522809590,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -123,8 +123,8 @@
    "blocked": 16
   },
   "baseline|range": {
-   "n": 163,
-   "ewma": 0.2147,
+   "n": 164,
+   "ewma": 0.0314,
    "blocked": 0
   },
   "trend_follow|trend_down": {
