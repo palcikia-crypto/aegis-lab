@@ -1,21 +1,14 @@
 {
- "ts": "2026-12-06 02:07:02 UTC",
- "latency_s": 2.8,
+ "ts": "2026-12-06 02:18:00 UTC",
+ "latency_s": 1.9,
  "ok": true,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "verdict": "warn",
- "summary": "Торговля идёт с небольшим прибылью, но есть риск последовательных убытков",
+ "verdict": "ok",
+ "summary": "Торговля идёт с небольшой прибылью, дневная прибыль составляет 2.53. Система функционирует в пределах допустимых рисков.",
  "risks": [
-  "последовательные убытки",
-  "низкая точность ML"
+  "loss_streak_pause может быть достигнут при серии убытков"
  ],
- "actions_applied": [
-  {
-   "param": "loss_streak_pause",
-   "value": 5,
-   "reason": "уменьшить риск последовательных убытков"
-  }
- ],
+ "actions_applied": [],
  "actions_rejected": [],
- "last_trade_closed": 1796522492848
+ "last_trade_closed": 1796523185250
 }
