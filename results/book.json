@@ -1,25 +1,15 @@
 {
- "ts": "2026-12-06 16:29 UTC",
+ "ts": "2026-12-06 18:02 UTC",
  "books": {
-  "SOLUSDT": {
-   "symbol": "SOLUSDT",
-   "bid": 62.65,
-   "ask": 62.66,
-   "spread_bps": 1.6,
-   "imbalance": 0.28,
-   "depth_bid_usd": 811607,
-   "depth_ask_usd": 456813,
-   "ts": 1796574598074
-  },
   "DOGEUSDT": {
    "symbol": "DOGEUSDT",
-   "bid": 0.04947,
-   "ask": 0.04948,
-   "spread_bps": 2.02,
-   "imbalance": 0.66,
-   "depth_bid_usd": 585,
-   "depth_ask_usd": 120,
-   "ts": 1796574598215
+   "bid": 0.04913,
+   "ask": 0.04914,
+   "spread_bps": 2.04,
+   "imbalance": 0.162,
+   "depth_bid_usd": 153,
+   "depth_ask_usd": 111,
+   "ts": 1796580174067
   }
  }
 }
