@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4025,
+ "steps": 4026,
  "llm_used": 1,
  "llm_day": "20261206",
  "last_plan_ts": 1796515495298,
@@ -25,18 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "увеличение_конкурентности",
-   "params": {
-    "max_concurrent": 3,
-    "loss_streak_pause": 4
-   },
-   "module": null,
-   "note": "Попробовать увеличить максимальное количество одновременных сделок и уменьшить паузу после серии проигрышей",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
