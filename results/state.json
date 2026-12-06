@@ -1,53 +1,18 @@
 {
- "equity": 955.796437757065,
+ "equity": 955.4312225469849,
  "day_key": 20793,
  "day_start_equity": 963.5829533428582,
- "consec_losses": 5,
- "paused_until": 1796530027248,
+ "consec_losses": 0,
+ "paused_until": 1796540564255,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOLUSDT-1796535965112",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "entry": 58.66,
-   "dist": 0.345,
-   "rr": 1.8,
-   "tp": 58.039,
-   "sl": 59.005,
-   "qty": 2.4000000000000004,
-   "risk": 1.0,
-   "ttl": 720,
-   "opened_ts": 1796535965112,
-   "expires_ts": 1796536685112,
-   "status": "open",
-   "source": "okx",
-   "strategy": "trend_follow",
-   "regime": "trend_down",
-   "features": {
-    "close": 58.66,
-    "ema_fast": 58.741778,
-    "ema_slow": 58.814545,
-    "momentum": -0.06,
-    "vol_spike": 1.531,
-    "atr15": 0.492857,
-    "rsi14": 34.12,
-    "bb_z": -1.456,
-    "don_hi": 59.75,
-    "don_lo": 57.15,
-    "adx15": 44.56,
-    "atr_pct": 0.0,
-    "ts": 1796535900000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 383,
+  "trades": 384,
   "wins": 173,
-  "losses": 210,
-  "pnl": -44.203562242935405
+  "losses": 211,
+  "pnl": -44.5687774530154
  },
- "updated": 1796536650292,
+ "updated": 1796536988315,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -60,8 +25,8 @@
    "blocked": 0
   },
   "trend_follow|trend_down": {
-   "n": 28,
-   "ewma": -0.3089,
+   "n": 29,
+   "ewma": -0.3173,
    "blocked": 0
   },
   "baseline|trend_up": {
