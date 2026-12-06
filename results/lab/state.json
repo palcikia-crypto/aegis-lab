@@ -1,9 +1,9 @@
 {
  "phase": "evaluate",
- "steps": 4031,
- "llm_used": 1,
+ "steps": 4032,
+ "llm_used": 2,
  "llm_day": "20261206",
- "last_plan_ts": 1796515495298,
+ "last_plan_ts": 1796518228854,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,17 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "увеличение_fee_edge_mult",
+   "params": {
+    "fee_edge_mult": 3.5
+   },
+   "module": null,
+   "note": "Повышение прибыльности сделок",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
