@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4092,
+ "steps": 4093,
  "llm_used": 6,
  "llm_day": "20261206",
  "last_plan_ts": 1796532865460,
@@ -50,7 +50,7 @@
    "note": "охота: пробой сжатого Donchian-канала"
   }
  ],
- "q_idx": 1,
+ "q_idx": 2,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
@@ -90,7 +90,7 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796539576330,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796532865387,
+  "realism_mismatch": 1796540107788,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1796445946745,

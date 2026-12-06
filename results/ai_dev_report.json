@@ -1,6 +1,68 @@
 {
- "ts": "2026-12-06 06:32:20 UTC",
- "ok": false,
- "latency_s": 0.4,
- "error": "HTTP Error 429: Too Many Requests"
+ "ts": "2026-12-06 06:52:38 UTC",
+ "ok": true,
+ "latency_s": 7.3,
+ "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+ "thoughts": "Осмотрел состояние системы и результаты. Система работает в режиме paper-only, с циклом 5 минут и TTL 300-900с. Эквити составляет 955.43, дневная прибыль -8.15. Последние сделки показывают смесь прибыльных и убыточных результатов. Оптимизатор показывает разные комбинации параметров с отрицательными результатами. Модель ML имеет AUC 0.515 и точность 0.546. Буду ставить эксперименты с вариантами параметров, чтобы улучшить результаты.",
+ "params_applied": [
+  {
+   "param": "fee_edge_mult",
+   "value": 2.8,
+   "reason": "увеличить прибыльность сделок"
+  },
+  {
+   "param": "ttl_min",
+   "value": 360,
+   "reason": "уменьшить время ожидания сделок"
+  }
+ ],
+ "experiments": [
+  {
+   "name": "baseline (текущий)",
+   "params": {},
+   "score": -1000000000.0,
+   "trades": 135,
+   "wr": 32.6,
+   "pnl": -27.36
+  },
+  {
+   "name": "exp1",
+   "params": {
+    "fee_edge_mult": 2.8,
+    "ttl_min": 360,
+    "vol_spike_min": 1.6
+   },
+   "score": -1000000000.0,
+   "trades": 121,
+   "wr": 33.1,
+   "pnl": -23.21
+  },
+  {
+   "name": "exp2",
+   "params": {
+    "atr_k": 0.9,
+    "rr": 2.2,
+    "spread_buffer": 0.0003
+   },
+   "score": -1000000000.0,
+   "trades": 187,
+   "wr": 30.5,
+   "pnl": -34.94
+  },
+  {
+   "name": "exp3",
+   "params": {
+    "max_concurrent": 2,
+    "loss_streak_pause": 5,
+    "risk_per_trade": 1.2
+   },
+   "score": -1000000000.0,
+   "trades": 125,
+   "wr": 32.0,
+   "pnl": -30.72
+  }
+ ],
+ "experiment_applied": [],
+ "module": null,
+ "modules_active": 0
 }
