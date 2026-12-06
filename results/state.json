@@ -1,79 +1,11 @@
 {
- "equity": 963.5829533428582,
+ "equity": 963.9317559169402,
  "day_key": 20793,
  "day_start_equity": 963.5829533428582,
  "consec_losses": 0,
  "paused_until": 1796290350236,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "BTCUSDT-1796515058517",
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "entry": 43040.0,
-   "dist": 278.36,
-   "rr": 1.8,
-   "tp": 43541.048,
-   "sl": 42761.64,
-   "qty": 0.003,
-   "risk": 1.1,
-   "ttl": 720,
-   "opened_ts": 1796515058517,
-   "expires_ts": 1796515778517,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 43040.0,
-    "ema_fast": 42981.804444,
-    "ema_slow": 42897.376623,
-    "momentum": 52.9,
-    "vol_spike": 2.116,
-    "atr15": 397.657143,
-    "rsi14": 63.67,
-    "bb_z": 1.449,
-    "don_hi": 44031.9,
-    "don_lo": 42520.0,
-    "adx15": 16.0,
-    "atr_pct": 0.128,
-    "ts": 1796514960000
-   }
-  },
-  {
-   "id": "ETHUSDT-1796515058517",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "entry": 1328.67,
-   "dist": 8.261,
-   "rr": 1.8,
-   "tp": 1343.5398,
-   "sl": 1320.409,
-   "qty": 0.11,
-   "risk": 1.1,
-   "ttl": 720,
-   "opened_ts": 1796515058517,
-   "expires_ts": 1796515778517,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 1328.67,
-    "ema_fast": 1327.432667,
-    "ema_slow": 1324.021948,
-    "momentum": 2.06,
-    "vol_spike": 2.536,
-    "atr15": 11.801429,
-    "rsi14": 67.37,
-    "bb_z": 1.268,
-    "don_hi": 1349.75,
-    "don_lo": 1298.5,
-    "adx15": 17.53,
-    "atr_pct": 0.149,
-    "ts": 1796514960000
-   }
-  },
   {
    "id": "ZECUSDT-1796515433455",
    "symbol": "ZECUSDT",
@@ -110,12 +42,12 @@
   }
  ],
  "stats": {
-  "trades": 352,
-  "wins": 161,
+  "trades": 354,
+  "wins": 163,
   "losses": 191,
-  "pnl": -36.417046657142066
+  "pnl": -36.06824408306007
  },
- "updated": 1796515791722,
+ "updated": 1796516154907,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -123,8 +55,8 @@
    "blocked": 15
   },
   "baseline|range": {
-   "n": 154,
-   "ewma": -0.2642,
+   "n": 156,
+   "ewma": -0.1444,
    "blocked": 0
   },
   "trend_follow|trend_down": {

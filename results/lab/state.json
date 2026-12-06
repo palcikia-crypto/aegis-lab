@@ -1,6 +1,6 @@
 {
- "phase": "evaluate",
- "steps": 4026,
+ "phase": "deep_scan",
+ "steps": 4027,
  "llm_used": 1,
  "llm_day": "20261206",
  "last_plan_ts": 1796515495298,
@@ -75,17 +75,17 @@
  "hunt_clean": 0,
  "last_escalation": null,
  "deep_scan": {
-  "ts": "2026-12-05 16:27 UTC",
+  "ts": "2026-12-06 00:16 UTC",
   "days": 90,
   "tf": "15m",
   "score_base": -1000000000.0,
-  "pnl_base": -41.86,
-  "trades_base": 229,
+  "pnl_base": -26.04,
+  "trades_base": 86,
   "score_best": -1000000000.0,
-  "pnl_best": -13.8,
-  "trades_best": 155,
+  "pnl_best": -9.97,
+  "trades_best": 115,
   "verdict": "fail"
  },
- "deep_ts": 1796488031184,
+ "deep_ts": 1796516208823,
  "hunt_ts": 1796503850960
 }
