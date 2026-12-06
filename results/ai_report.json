@@ -1,7 +1,26 @@
 {
- "ts": "2026-12-06 05:22:34 UTC",
- "latency_s": 0.3,
- "ok": false,
- "error": "HTTP Error 429: Too Many Requests",
- "last_trade_closed": 1796534460000
+ "ts": "2026-12-06 05:35:34 UTC",
+ "latency_s": 3.5,
+ "ok": true,
+ "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+ "verdict": "warn",
+ "summary": "Текущая торговля показывает убытки, система приостановлена из-за четырёх последовательных проигрышных сделок",
+ "risks": [
+  "Последовательные убытки",
+  "Низкая точность ML-модели"
+ ],
+ "actions_applied": [
+  {
+   "param": "loss_streak_pause",
+   "value": 5,
+   "reason": "Снижение порога для паузы при последовательных убытках"
+  },
+  {
+   "param": "fee_edge_mult",
+   "value": 3.0,
+   "reason": "Увеличение требований к минимальному расстоянию до тайка для открытия сделки"
+  }
+ ],
+ "actions_rejected": [],
+ "last_trade_closed": 1796535238793
 }
