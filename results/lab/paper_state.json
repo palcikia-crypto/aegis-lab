@@ -39,6 +39,40 @@
     "atr_pct": 0.362,
     "ts": 1796537880000
    }
+  },
+  {
+   "id": "STRKUSDT-1796538355266",
+   "symbol": "STRKUSDT",
+   "side": "short",
+   "entry": 0.06181,
+   "dist": 0.001844,
+   "rr": 1.8,
+   "tp": 0.058491,
+   "sl": 0.063654,
+   "qty": 364.93,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796538355266,
+   "expires_ts": 1796539075266,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 0.06181,
+    "ema_fast": 0.060557,
+    "ema_slow": 0.060126,
+    "momentum": 0.00183,
+    "vol_spike": 7.131,
+    "atr15": 0.002634,
+    "rsi14": 80.84,
+    "bb_z": 3.403,
+    "don_hi": 0.07049,
+    "don_lo": 0.05455,
+    "adx15": 23.02,
+    "atr_pct": 0.723,
+    "ts": 1796538240000
+   }
   }
  ],
  "adapt": {
@@ -88,5 +122,5 @@
   "losses": 189,
   "pnl": -38.31702218787268
  },
- "updated": 1796537979329
+ "updated": 1796538355266
 }
