@@ -1,15 +1,35 @@
 {
- "ts": "2026-12-06 13:06 UTC",
+ "ts": "2026-12-06 14:14 UTC",
  "books": {
+  "ETHUSDT": {
+   "symbol": "ETHUSDT",
+   "bid": 1429.66,
+   "ask": 1429.67,
+   "spread_bps": 0.07,
+   "imbalance": 0.642,
+   "depth_bid_usd": 887746,
+   "depth_ask_usd": 193720,
+   "ts": 1796566453564
+  },
   "SOLUSDT": {
    "symbol": "SOLUSDT",
-   "bid": 61.66,
-   "ask": 61.67,
-   "spread_bps": 1.62,
-   "imbalance": -0.361,
-   "depth_bid_usd": 242720,
-   "depth_ask_usd": 517389,
-   "ts": 1796562415211
+   "bid": 61.03,
+   "ask": 61.04,
+   "spread_bps": 1.64,
+   "imbalance": 0.233,
+   "depth_bid_usd": 610065,
+   "depth_ask_usd": 379520,
+   "ts": 1796566453712
+  },
+  "DOGEUSDT": {
+   "symbol": "DOGEUSDT",
+   "bid": 0.048,
+   "ask": 0.04801,
+   "spread_bps": 2.08,
+   "imbalance": 0.087,
+   "depth_bid_usd": 150,
+   "depth_ask_usd": 126,
+   "ts": 1796566453867
   }
  }
 }
