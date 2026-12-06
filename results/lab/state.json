@@ -1,9 +1,9 @@
 {
- "phase": "cooldown",
- "steps": 4047,
- "llm_used": 3,
+ "phase": "evaluate",
+ "steps": 4048,
+ "llm_used": 4,
  "llm_day": "20261206",
- "last_plan_ts": 1796521091259,
+ "last_plan_ts": 1796523831487,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,31 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "fee_edge_mult": 3.2,
+    "ttl_min": 540,
+    "loss_streak_pause": 7
+   },
+   "module": null,
+   "note": "Увеличение паузы после серии проигрышей и снижение комиссии",
+   "rejected": []
+  },
+  {
+   "name": "volatility_filter",
+   "params": {
+    "vol_spike_min": 1.3
+   },
+   "module": {
+    "name": "volatility_filter",
+    "error": "не исполняется: __import__ not found"
+   },
+   "note": "Добавление фильтра волатильности",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
