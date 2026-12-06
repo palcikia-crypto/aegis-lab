@@ -12,7 +12,7 @@
   "losses": 214,
   "pnl": -45.53736672241618
  },
- "updated": 1796564006076,
+ "updated": 1796564546820,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -27,7 +27,7 @@
   "trend_follow|trend_down": {
    "n": 30,
    "ewma": -0.4185,
-   "blocked": 2
+   "blocked": 3
   },
   "baseline|trend_up": {
    "n": 35,
@@ -42,7 +42,7 @@
   "baseline|trend_down": {
    "n": 42,
    "ewma": -0.4326,
-   "blocked": 24
+   "blocked": 27
   },
   "baseline|volatile": {
    "n": 54,
@@ -52,7 +52,7 @@
   "breakout|volatile": {
    "n": 15,
    "ewma": -0.5132,
-   "blocked": 27
+   "blocked": 28
   },
   "breakout|trend_down": {
    "n": 12,
