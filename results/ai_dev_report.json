@@ -1,56 +1,6 @@
 {
- "ts": "2026-12-06 04:01:37 UTC",
- "ok": true,
- "latency_s": 4.6,
- "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Система функционирует с незначительными убытками, дневная прибыль составляет -1.58. Необходимо проанализировать результаты бэктестов и оптимизации, а также оценить эффективность стратегий и параметров.",
- "params_applied": [
-  {
-   "param": "fee_edge_mult",
-   "value": 3.0,
-   "reason": "возвращение к исходному значению"
-  },
-  {
-   "param": "ttl_min",
-   "value": 480,
-   "reason": "коррекция минимального времени жизни сделки"
-  }
- ],
- "experiments": [
-  {
-   "name": "baseline (текущий)",
-   "params": {},
-   "score": -1000000000.0,
-   "trades": 137,
-   "wr": 37.2,
-   "pnl": -17.97
-  },
-  {
-   "name": "exp1",
-   "params": {
-    "fee_edge_mult": 3.2,
-    "ttl_min": 540,
-    "ttl_max": 780
-   },
-   "score": -1000000000.0,
-   "trades": 120,
-   "wr": 39.2,
-   "pnl": -12.33
-  },
-  {
-   "name": "exp2",
-   "params": {
-    "atr_k": 0.8,
-    "vol_spike_min": 1.6,
-    "rr": 2.2
-   },
-   "score": -1000000000.0,
-   "trades": 119,
-   "wr": 24.4,
-   "pnl": -32.28
-  }
- ],
- "experiment_applied": [],
- "module": null,
- "modules_active": 0
+ "ts": "2026-12-06 05:06:19 UTC",
+ "ok": false,
+ "latency_s": 0.5,
+ "error": "HTTP Error 429: Too Many Requests"
 }

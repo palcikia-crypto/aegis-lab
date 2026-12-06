@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-06 04:42 UTC",
+ "ts": "2026-12-06 05:06 UTC",
  "books": {
   "BTCUSDT": {
    "symbol": "BTCUSDT",
-   "bid": 43902.7,
-   "ask": 43902.8,
+   "bid": 43959.7,
+   "ask": 43959.8,
    "spread_bps": 0.02,
-   "imbalance": -0.983,
-   "depth_bid_usd": 172537,
-   "depth_ask_usd": 19711040,
-   "ts": 1796532160392
+   "imbalance": -0.94,
+   "depth_bid_usd": 582026,
+   "depth_ask_usd": 18933085,
+   "ts": 1796533567222
   }
  }
 }
