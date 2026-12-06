@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-06 03:18 UTC",
- "phase": "cooldown",
- "steps": 4057,
+ "ts": "2026-12-06 03:25 UTC",
+ "phase": "evaluate",
+ "steps": 4058,
  "llm_used_today": 5,
  "llm_day_limit": 6,
- "queue_left": 0,
+ "queue_left": 3,
  "checkpoints": 1,
  "baseline": {
   "score": -1000000000.0,
@@ -22,11 +22,11 @@
  },
  "promoted": [],
  "last": {
-  "idle": true
+  "hunt": 3
  },
  "patterns": {
   "count": 0,
-  "ts": "2026-12-06 00:23 UTC",
+  "ts": "2026-12-06 03:25 UTC",
   "top": []
  },
  "deep_scan": {
@@ -48,7 +48,7 @@
   "active_pack": "risk_reduction"
  },
  "paper_realcheck": {
-  "updated": "2026-12-06 03:18 UTC",
+  "updated": "2026-12-06 03:24 UTC",
   "trades": 22,
   "real_total": -9.955,
   "recorded_total": -10.436,
