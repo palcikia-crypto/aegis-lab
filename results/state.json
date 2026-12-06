@@ -5,14 +5,49 @@
  "consec_losses": 0,
  "paused_until": 1796290350236,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "SOLUSDT-1796517399727",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "entry": 57.45,
+   "dist": 0.3365,
+   "rr": 1.8,
+   "tp": 58.0557,
+   "sl": 57.1135,
+   "qty": 2.7,
+   "risk": 1.1,
+   "ttl": 720,
+   "opened_ts": 1796517399727,
+   "expires_ts": 1796518119727,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 57.45,
+    "ema_fast": 57.270444,
+    "ema_slow": 57.108009,
+    "momentum": 0.39,
+    "vol_spike": 1.986,
+    "atr15": 0.480714,
+    "rsi14": 89.66,
+    "bb_z": 2.089,
+    "don_hi": 57.6,
+    "don_lo": 55.43,
+    "adx15": 12.67,
+    "atr_pct": 0.191,
+    "ts": 1796517300000
+   }
+  }
+ ],
  "stats": {
   "trades": 355,
   "wins": 164,
   "losses": 191,
   "pnl": -35.85398236320007
  },
- "updated": 1796516922034,
+ "updated": 1796517422362,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
