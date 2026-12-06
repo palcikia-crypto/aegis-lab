@@ -1,5 +1,5 @@
 {
- "equity": 965.7799450156688,
+ "equity": 966.0535172050447,
  "day_key": 20793,
  "day_start_equity": 963.5829533428582,
  "consec_losses": 0,
@@ -7,47 +7,47 @@
  "halted_until": 0,
  "positions": [
   {
-   "id": "SOXLUSDT-1796521046297",
-   "symbol": "SOXLUSDT",
+   "id": "BTCUSDT-1796521772848",
+   "symbol": "BTCUSDT",
    "side": "short",
-   "entry": 37.88,
-   "dist": 0.1995,
+   "entry": 43356.3,
+   "dist": 274.86,
    "rr": 1.8,
-   "tp": 37.5209,
-   "sl": 38.0795,
-   "qty": 4.08,
+   "tp": 42861.552,
+   "sl": 43631.16,
+   "qty": 0.003,
    "risk": 1.0,
    "ttl": 720,
-   "opened_ts": 1796521046297,
-   "expires_ts": 1796521766297,
+   "opened_ts": 1796521772848,
+   "expires_ts": 1796522492848,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "range",
    "features": {
-    "close": 37.88,
-    "ema_fast": 38.008,
-    "ema_slow": 38.082597,
-    "momentum": -0.15,
-    "vol_spike": 7.195,
-    "atr15": 0.285,
-    "rsi14": 29.23,
-    "bb_z": -2.452,
-    "don_hi": 38.28,
-    "don_lo": 37.24,
-    "adx15": 11.53,
-    "atr_pct": 0.319,
-    "ts": 1796520960000
+    "close": 43356.3,
+    "ema_fast": 43438.273333,
+    "ema_slow": 43492.131169,
+    "momentum": -193.8,
+    "vol_spike": 2.482,
+    "atr15": 392.657143,
+    "rsi14": 33.57,
+    "bb_z": -1.989,
+    "don_hi": 44031.9,
+    "don_lo": 42520.0,
+    "adx15": 11.7,
+    "atr_pct": 0.0,
+    "ts": 1796521680000
    }
   }
  ],
  "stats": {
-  "trades": 360,
-  "wins": 167,
+  "trades": 361,
+  "wins": 168,
   "losses": 193,
-  "pnl": -34.22005498433151
+  "pnl": -33.9464827949555
  },
- "updated": 1796521386220,
+ "updated": 1796521798115,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -55,8 +55,8 @@
    "blocked": 15
   },
   "baseline|range": {
-   "n": 162,
-   "ewma": 0.2043,
+   "n": 163,
+   "ewma": 0.2147,
    "blocked": 0
   },
   "trend_follow|trend_down": {
