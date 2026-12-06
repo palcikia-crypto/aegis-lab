@@ -1,53 +1,87 @@
 {
- "equity": 954.8031211780242,
+ "equity": 954.7137274664962,
  "day_key": 20793,
  "day_start_equity": 963.5829533428582,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796540564255,
  "halted_until": 0,
  "positions": [
   {
-   "id": "DOGEUSDT-1796554270648",
-   "symbol": "DOGEUSDT",
+   "id": "ETHUSDT-1796555045227",
+   "symbol": "ETHUSDT",
    "side": "long",
-   "entry": 0.04664,
-   "dist": 0.000227,
+   "entry": 1414.06,
+   "dist": 6.772,
    "rr": 1.8,
-   "tp": 0.047049,
-   "sl": 0.046413,
-   "qty": 3530.0,
+   "tp": 1426.2496,
+   "sl": 1407.288,
+   "qty": 0.11,
    "risk": 1.0,
    "ttl": 720,
-   "opened_ts": 1796554270648,
-   "expires_ts": 1796554990648,
+   "opened_ts": 1796555045227,
+   "expires_ts": 1796555765227,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "trend_up",
    "features": {
-    "close": 0.04664,
-    "ema_fast": 0.046632,
-    "ema_slow": 0.046582,
-    "momentum": 0.0001,
-    "vol_spike": 1.555,
-    "atr15": 0.000324,
-    "rsi14": 68.57,
-    "bb_z": 0.758,
-    "don_hi": 0.04678,
-    "don_lo": 0.04537,
-    "adx15": 35.66,
-    "atr_pct": 0.085,
-    "ts": 1796554200000
+    "close": 1414.06,
+    "ema_fast": 1413.475111,
+    "ema_slow": 1411.764329,
+    "momentum": 2.08,
+    "vol_spike": 2.467,
+    "atr15": 9.674286,
+    "rsi14": 62.56,
+    "bb_z": 1.019,
+    "don_hi": 1418.89,
+    "don_lo": 1383.08,
+    "adx15": 29.83,
+    "atr_pct": 0.34,
+    "ts": 1796554980000
+   }
+  },
+  {
+   "id": "SOLUSDT-1796555045227",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "entry": 59.89,
+   "dist": 0.3045,
+   "rr": 1.8,
+   "tp": 60.4381,
+   "sl": 59.5855,
+   "qty": 2.6,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796555045227,
+   "expires_ts": 1796555765227,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 59.89,
+    "ema_fast": 59.911333,
+    "ema_slow": 59.809481,
+    "momentum": 0.06,
+    "vol_spike": 1.834,
+    "atr15": 0.435,
+    "rsi14": 60.44,
+    "bb_z": 0.6,
+    "don_hi": 60.2,
+    "don_lo": 58.32,
+    "adx15": 38.45,
+    "atr_pct": 0.149,
+    "ts": 1796554980000
    }
   }
  ],
  "stats": {
-  "trades": 387,
+  "trades": 388,
   "wins": 175,
-  "losses": 212,
-  "pnl": -45.19687882197619
+  "losses": 213,
+  "pnl": -45.2862725335042
  },
- "updated": 1796554675542,
+ "updated": 1796555070589,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -57,7 +91,7 @@
   "baseline|range": {
    "n": 174,
    "ewma": -0.3665,
-   "blocked": 10
+   "blocked": 11
   },
   "trend_follow|trend_down": {
    "n": 30,
@@ -65,8 +99,8 @@
    "blocked": 0
   },
   "baseline|trend_up": {
-   "n": 32,
-   "ewma": -0.333,
+   "n": 33,
+   "ewma": -0.2965,
    "blocked": 2
   },
   "trend_follow|trend_up": {
