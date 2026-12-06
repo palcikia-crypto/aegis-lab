@@ -1,25 +1,15 @@
 {
- "ts": "2026-12-06 05:22 UTC",
+ "ts": "2026-12-06 05:27 UTC",
  "books": {
-  "SOLUSDT": {
-   "symbol": "SOLUSDT",
-   "bid": 58.95,
-   "ask": 58.96,
-   "spread_bps": 1.7,
-   "imbalance": -0.522,
-   "depth_bid_usd": 276936,
-   "depth_ask_usd": 883733,
-   "ts": 1796534540811
-  },
-  "STRKUSDT": {
-   "symbol": "STRKUSDT",
-   "bid": 0.05851,
-   "ask": 0.05853,
-   "spread_bps": 3.42,
-   "imbalance": -0.134,
-   "depth_bid_usd": 3618,
-   "depth_ask_usd": 4743,
-   "ts": 1796534541032
+  "ZECUSDT": {
+   "symbol": "ZECUSDT",
+   "bid": 821.04,
+   "ask": 821.05,
+   "spread_bps": 0.12,
+   "imbalance": 0.19,
+   "depth_bid_usd": 360425,
+   "depth_ask_usd": 245507,
+   "ts": 1796534871057
   }
  }
 }
