@@ -39,6 +39,74 @@
     "atr_pct": 0.0,
     "ts": 1796521680000
    }
+  },
+  {
+   "id": "ETHUSDT-1796522465250",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "entry": 1350.72,
+   "dist": 7.7515,
+   "rr": 1.8,
+   "tp": 1364.6727,
+   "sl": 1342.9685,
+   "qty": 0.1,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796522465250,
+   "expires_ts": 1796523185250,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 1350.72,
+    "ema_fast": 1348.317333,
+    "ema_slow": 1347.931255,
+    "momentum": 6.05,
+    "vol_spike": 2.067,
+    "atr15": 11.073571,
+    "rsi14": 57.8,
+    "bb_z": 1.448,
+    "don_hi": 1355.99,
+    "don_lo": 1311.85,
+    "adx15": 12.24,
+    "atr_pct": 0.0,
+    "ts": 1796522400000
+   }
+  },
+  {
+   "id": "SOLUSDT-1796522465250",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "entry": 58.75,
+   "dist": 0.33,
+   "rr": 1.8,
+   "tp": 59.344,
+   "sl": 58.42,
+   "qty": 2.4000000000000004,
+   "risk": 1.0,
+   "ttl": 720,
+   "opened_ts": 1796522465250,
+   "expires_ts": 1796523185250,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 58.75,
+    "ema_fast": 58.462,
+    "ema_slow": 58.319264,
+    "momentum": 0.61,
+    "vol_spike": 2.088,
+    "atr15": 0.471429,
+    "rsi14": 79.8,
+    "bb_z": 1.965,
+    "don_hi": 58.85,
+    "don_lo": 55.81,
+    "adx15": 22.71,
+    "atr_pct": 0.0,
+    "ts": 1796522400000
+   }
   }
  ],
  "stats": {
@@ -47,7 +115,7 @@
   "losses": 193,
   "pnl": -33.9464827949555
  },
- "updated": 1796522141214,
+ "updated": 1796522490240,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
