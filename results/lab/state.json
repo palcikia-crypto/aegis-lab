@@ -1,9 +1,9 @@
 {
  "phase": "evaluate",
- "steps": 4275,
- "llm_used": 5,
+ "steps": 4276,
+ "llm_used": 6,
  "llm_day": "20261207",
- "last_plan_ts": 1796612808775,
+ "last_plan_ts": 1796613647489,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,31 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "fee_edge_mult": 3.0,
+    "ttl_min": 480,
+    "loss_streak_pause": 7
+   },
+   "module": null,
+   "note": "Увеличение паузы после серии проигрышей и снижение комиссии",
+   "rejected": []
+  },
+  {
+   "name": "volatility_filter",
+   "params": {
+    "vol_spike_min": 1.6
+   },
+   "module": {
+    "name": "volatility_filter",
+    "error": "нет NAME (str, snake_case)"
+   },
+   "note": "Добавление фильтра по волатильности",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
@@ -66,14 +90,14 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796611577646,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796606406667,
+  "realism_mismatch": 1796613647387,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1796608461217,
  "ml_last_auc": 0.549,
  "patterns_seen_ts": "2026-12-07 02:41 UTC",
  "hunt_clean": 0,
- "last_escalation": null,
+ "last_escalation": "realism_mismatch",
  "deep_scan": {
   "ts": "2026-12-06 00:16 UTC",
   "days": 90,
