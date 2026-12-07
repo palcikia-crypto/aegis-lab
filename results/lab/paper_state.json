@@ -1,80 +1,11 @@
 {
- "equity": 957.7738299876975,
+ "equity": 957.372695098048,
  "day_key": 20794,
  "day_start_equity": 958.3308542864368,
- "consec_losses": 2,
+ "consec_losses": 0,
  "paused_until": 1796542739120,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ZECUSDT-1796619100581",
-   "symbol": "ZECUSDT",
-   "side": "long",
-   "entry": 802.3,
-   "dist": 7.508,
-   "rr": 1.8,
-   "tp": 815.8144,
-   "sl": 794.792,
-   "qty": 0.082,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796619100581,
-   "expires_ts": 1796619820581,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 802.3,
-    "ema_fast": 797.493778,
-    "ema_slow": 795.69697,
-    "momentum": 11.12,
-    "vol_spike": 2.524,
-    "atr15": 10.725714,
-    "rsi14": 73.66,
-    "bb_z": 2.026,
-    "don_hi": 826.26,
-    "don_lo": 790.51,
-    "adx15": 27.48,
-    "atr_pct": 0.66,
-    "ts": 1796619000000
-   }
-  },
-  {
-   "id": "STRKUSDT-1796619100581",
-   "symbol": "STRKUSDT",
-   "side": "long",
-   "entry": 0.05561,
-   "dist": 0.001126,
-   "rr": 1.8,
-   "tp": 0.057637,
-   "sl": 0.054484,
-   "qty": 586.8870000000001,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796619100581,
-   "expires_ts": 1796619820581,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 0.05561,
-    "ema_fast": 0.055358,
-    "ema_slow": 0.054851,
-    "momentum": 0.00113,
-    "vol_spike": 1.329,
-    "atr15": 0.001609,
-    "rsi14": 67.29,
-    "bb_z": 1.122,
-    "don_hi": 0.05859,
-    "don_lo": 0.05191,
-    "adx15": 35.16,
-    "atr_pct": 0.17,
-    "ts": 1796619000000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 109,
@@ -112,16 +43,16 @@
    "blocked": 18
   },
   "baseline|trend_up": {
-   "n": 29,
-   "ewma": -0.1006,
+   "n": 31,
+   "ewma": -0.1359,
    "blocked": 0
   }
  },
  "stats": {
-  "trades": 343,
-  "wins": 141,
-  "losses": 202,
-  "pnl": -42.22617001230301
+  "trades": 345,
+  "wins": 142,
+  "losses": 203,
+  "pnl": -42.62730490195243
  },
- "updated": 1796619490292
+ "updated": 1796619889637
 }
