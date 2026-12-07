@@ -10,7 +10,7 @@
   "baseline|range": {
    "n": 110,
    "ewma": -0.4963,
-   "blocked": 14
+   "blocked": 15
   },
   "baseline|volatile": {
    "n": 32,
@@ -40,7 +40,7 @@
   "baseline|trend_down": {
    "n": 34,
    "ewma": -0.5712,
-   "blocked": 1
+   "blocked": 2
   },
   "baseline|trend_up": {
    "n": 40,
@@ -54,5 +54,5 @@
   "losses": 210,
   "pnl": -45.61361128825394
  },
- "updated": 1796669613874
+ "updated": 1796669954236
 }
