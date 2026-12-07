@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 4257,
- "llm_used": 2,
+ "phase": "evaluate",
+ "steps": 4258,
+ "llm_used": 3,
  "llm_day": "20261207",
- "last_plan_ts": 1796604685608,
+ "last_plan_ts": 1796606406778,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,19 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "fee_edge_mult": 3.0,
+    "ttl_min": 420,
+    "loss_streak_pause": 7
+   },
+   "module": null,
+   "note": "Увеличение паузы после серии проигрышей и коррекция fee_edge_mult",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
@@ -66,14 +78,14 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796573026686,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796598925742,
+  "realism_mismatch": 1796606406667,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1796556957146,
  "ml_last_auc": 0.557,
  "patterns_seen_ts": "2026-12-06 23:24 UTC",
  "hunt_clean": 2,
- "last_escalation": null,
+ "last_escalation": "realism_mismatch",
  "deep_scan": {
   "ts": "2026-12-06 00:16 UTC",
   "days": 90,
