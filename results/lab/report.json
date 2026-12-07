@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-07 01:46 UTC",
+ "ts": "2026-12-07 01:53 UTC",
  "phase": "deep_scan",
- "steps": 4262,
+ "steps": 4263,
  "llm_used_today": 3,
  "llm_day_limit": 6,
  "queue_left": 0,
@@ -21,7 +21,9 @@
   "note": "Снижение риска и увеличение паузы после серии проигрышей"
  },
  "promoted": [],
- "last": {},
+ "last": {
+  "paper_opened": 1
+ },
  "patterns": {
   "count": 0,
   "ts": "2026-12-06 23:24 UTC",
@@ -42,11 +44,11 @@
   "trades": 337,
   "wins": 139,
   "pnl": -41.67,
-  "open": 0,
+  "open": 1,
   "active_pack": "risk_reduction"
  },
  "paper_realcheck": {
-  "updated": "2026-12-07 01:46 UTC",
+  "updated": "2026-12-07 01:52 UTC",
   "trades": 22,
   "real_total": -9.955,
   "recorded_total": -10.436,
