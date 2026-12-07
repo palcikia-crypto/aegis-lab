@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-07 04:45 UTC",
+ "ts": "2026-12-07 04:51 UTC",
  "books": {
-  "STRKUSDT": {
-   "symbol": "STRKUSDT",
-   "bid": 0.05506,
-   "ask": 0.05508,
-   "spread_bps": 3.63,
-   "imbalance": 0.45,
-   "depth_bid_usd": 12580,
-   "depth_ask_usd": 4774,
-   "ts": 1796618705189
+  "ZECUSDT": {
+   "symbol": "ZECUSDT",
+   "bid": 801.32,
+   "ask": 801.33,
+   "spread_bps": 0.12,
+   "imbalance": -0.387,
+   "depth_bid_usd": 226773,
+   "depth_ask_usd": 512887,
+   "ts": 1796619087780
   }
  }
 }
