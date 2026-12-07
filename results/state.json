@@ -1,53 +1,53 @@
 {
- "equity": 950.4644618024646,
+ "equity": 950.2739558012646,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796647900343,
  "halted_until": 0,
  "positions": [
   {
-   "id": "SOLUSDT-1796651774359",
-   "symbol": "SOLUSDT",
+   "id": "ZECUSDT-1796652572971",
+   "symbol": "ZECUSDT",
    "side": "short",
-   "entry": 60.89,
-   "dist": 0.3195,
+   "entry": 775.04,
+   "dist": 6.543,
    "rr": 1.8,
-   "tp": 60.3149,
-   "sl": 61.2095,
-   "qty": 2.0,
+   "tp": 763.2626,
+   "sl": 781.583,
+   "qty": 0.1,
    "risk": 0.8,
    "ttl": 720,
-   "opened_ts": 1796651774359,
-   "expires_ts": 1796652494359,
+   "opened_ts": 1796652572971,
+   "expires_ts": 1796653292971,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "range",
    "features": {
-    "close": 60.89,
-    "ema_fast": 60.930889,
-    "ema_slow": 60.967489,
-    "momentum": -0.02,
-    "vol_spike": 1.686,
-    "atr15": 0.456429,
-    "rsi14": 44.0,
-    "bb_z": -0.712,
-    "don_hi": 62.93,
-    "don_lo": 60.73,
-    "adx15": 21.82,
-    "atr_pct": 0.277,
-    "ts": 1796651700000
+    "close": 775.04,
+    "ema_fast": 779.565333,
+    "ema_slow": 779.825714,
+    "momentum": -4.27,
+    "vol_spike": 4.487,
+    "atr15": 9.347143,
+    "rsi14": 42.67,
+    "bb_z": -2.741,
+    "don_hi": 834.98,
+    "don_lo": 775.74,
+    "adx15": 20.34,
+    "atr_pct": 0.468,
+    "ts": 1796652480000
    }
   }
  ],
  "stats": {
-  "trades": 443,
+  "trades": 444,
   "wins": 197,
-  "losses": 246,
-  "pnl": -49.53553819753561
+  "losses": 247,
+  "pnl": -49.72604419873559
  },
- "updated": 1796652192427,
+ "updated": 1796652598880,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -55,8 +55,8 @@
    "blocked": 20
   },
   "baseline|range": {
-   "n": 177,
-   "ewma": -0.1615,
+   "n": 178,
+   "ewma": -0.173,
    "blocked": 0
   },
   "trend_follow|trend_down": {
