@@ -39,6 +39,40 @@
     "atr_pct": 0.021,
     "ts": 1796637600000
    }
+  },
+  {
+   "id": "STRKUSDT-1796638118753",
+   "symbol": "STRKUSDT",
+   "side": "short",
+   "entry": 0.05554,
+   "dist": 0.002187,
+   "rr": 1.8,
+   "tp": 0.051603,
+   "sl": 0.057727,
+   "qty": 354.0,
+   "risk": 0.8,
+   "ttl": 720,
+   "opened_ts": 1796638118753,
+   "expires_ts": 1796638838753,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 0.05554,
+    "ema_fast": 0.056564,
+    "ema_slow": 0.056682,
+    "momentum": -0.00131,
+    "vol_spike": 2.3,
+    "atr15": 0.003124,
+    "rsi14": 27.8,
+    "bb_z": -2.793,
+    "don_hi": 0.06864,
+    "don_lo": 0.055,
+    "adx15": 28.52,
+    "atr_pct": 0.511,
+    "ts": 1796638020000
+   }
   }
  ],
  "stats": {
@@ -47,7 +81,7 @@
   "losses": 239,
   "pnl": -49.13131363330784
  },
- "updated": 1796637713643,
+ "updated": 1796638143999,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
