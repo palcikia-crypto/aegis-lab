@@ -5,14 +5,49 @@
  "consec_losses": 0,
  "paused_until": 1796540564255,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "STRKUSDT-1796633623850",
+   "symbol": "STRKUSDT",
+   "side": "short",
+   "entry": 0.05874,
+   "dist": 0.002151,
+   "rr": 1.8,
+   "tp": 0.054868,
+   "sl": 0.060891,
+   "qty": 360.0,
+   "risk": 0.8,
+   "ttl": 720,
+   "opened_ts": 1796633623850,
+   "expires_ts": 1796634343850,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 0.05874,
+    "ema_fast": 0.060008,
+    "ema_slow": 0.060359,
+    "momentum": -0.0017,
+    "vol_spike": 5.505,
+    "atr15": 0.003073,
+    "rsi14": 19.82,
+    "bb_z": -3.193,
+    "don_hi": 0.06864,
+    "don_lo": 0.05331,
+    "adx15": 37.09,
+    "atr_pct": 0.787,
+    "ts": 1796633580000
+   }
+  }
+ ],
  "stats": {
   "trades": 421,
   "wins": 186,
   "losses": 235,
   "pnl": -49.00793827511691
  },
- "updated": 1796633241410,
+ "updated": 1796633648434,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
