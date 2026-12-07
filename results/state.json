@@ -1,87 +1,18 @@
 {
- "equity": 951.9303723861312,
+ "equity": 951.5757537515173,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 0,
+ "consec_losses": 2,
  "paused_until": 1796540564255,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ETHUSDT-1796639726165",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "entry": 1487.13,
-   "dist": 6.5885,
-   "rr": 1.8,
-   "tp": 1475.2707,
-   "sl": 1493.7185,
-   "qty": 0.09,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796639726165,
-   "expires_ts": 1796640446165,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 1487.13,
-    "ema_fast": 1490.713111,
-    "ema_slow": 1493.822641,
-    "momentum": -8.1,
-    "vol_spike": 2.683,
-    "atr15": 9.412143,
-    "rsi14": 19.24,
-    "bb_z": -2.158,
-    "don_hi": 1517.94,
-    "don_lo": 1480.16,
-    "adx15": 42.86,
-    "atr_pct": 0.255,
-    "ts": 1796639640000
-   }
-  },
-  {
-   "id": "SOXLUSDT-1796639726165",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 35.63,
-   "dist": 0.397,
-   "rr": 1.8,
-   "tp": 34.9154,
-   "sl": 36.027,
-   "qty": 1.81,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796639726165,
-   "expires_ts": 1796640446165,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 35.63,
-    "ema_fast": 35.797111,
-    "ema_slow": 35.923074,
-    "momentum": -0.36,
-    "vol_spike": 2.406,
-    "atr15": 0.567143,
-    "rsi14": 26.88,
-    "bb_z": -2.296,
-    "don_hi": 37.11,
-    "don_lo": 35.07,
-    "adx15": 26.62,
-    "atr_pct": 0.064,
-    "ts": 1796639640000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 431,
+  "trades": 433,
   "wins": 192,
-  "losses": 239,
-  "pnl": -48.06962761386904
+  "losses": 241,
+  "pnl": -48.42424624848302
  },
- "updated": 1796640252519,
+ "updated": 1796640629921,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -109,8 +40,8 @@
    "blocked": 22
   },
   "baseline|trend_down": {
-   "n": 62,
-   "ewma": 0.1469,
+   "n": 64,
+   "ewma": 0.0404,
    "blocked": 0
   },
   "baseline|volatile": {
