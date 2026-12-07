@@ -1,87 +1,18 @@
 {
- "equity": 952.6308778142554,
+ "equity": 951.8725670869005,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 2,
+ "consec_losses": 4,
  "paused_until": 1796540564255,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ETHUSDT-1796630812593",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "entry": 1496.11,
-   "dist": 6.814,
-   "rr": 1.8,
-   "tp": 1508.3752,
-   "sl": 1489.296,
-   "qty": 0.09,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796630812593,
-   "expires_ts": 1796631532593,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 1496.11,
-    "ema_fast": 1492.703778,
-    "ema_slow": 1489.817792,
-    "momentum": 6.95,
-    "vol_spike": 3.166,
-    "atr15": 9.734286,
-    "rsi14": 78.29,
-    "bb_z": 1.907,
-    "don_hi": 1499.0,
-    "don_lo": 1460.1,
-    "adx15": 46.09,
-    "atr_pct": 0.489,
-    "ts": 1796630700000
-   }
-  },
-  {
-   "id": "STRKUSDT-1796630812593",
-   "symbol": "STRKUSDT",
-   "side": "short",
-   "entry": 0.06082,
-   "dist": 0.002176,
-   "rr": 1.8,
-   "tp": 0.056904,
-   "sl": 0.062995,
-   "qty": 355.0,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796630812593,
-   "expires_ts": 1796631532593,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 0.06082,
-    "ema_fast": 0.062624,
-    "ema_slow": 0.063228,
-    "momentum": -0.00295,
-    "vol_spike": 2.96,
-    "atr15": 0.003108,
-    "rsi14": 36.06,
-    "bb_z": -2.638,
-    "don_hi": 0.06864,
-    "don_lo": 0.05218,
-    "adx15": 39.19,
-    "atr_pct": 0.702,
-    "ts": 1796630760000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 416,
+  "trades": 418,
   "wins": 185,
-  "losses": 231,
-  "pnl": -47.36912218574483
+  "losses": 233,
+  "pnl": -48.127432913099824
  },
- "updated": 1796631198227,
+ "updated": 1796631564991,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -99,8 +30,8 @@
    "blocked": 15
   },
   "baseline|trend_up": {
-   "n": 47,
-   "ewma": -0.2264,
+   "n": 48,
+   "ewma": -0.235,
    "blocked": 2
   },
   "trend_follow|trend_up": {
@@ -109,8 +40,8 @@
    "blocked": 20
   },
   "baseline|trend_down": {
-   "n": 53,
-   "ewma": -0.1078,
+   "n": 54,
+   "ewma": -0.1912,
    "blocked": 0
   },
   "baseline|volatile": {
