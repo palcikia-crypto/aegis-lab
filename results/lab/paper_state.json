@@ -39,6 +39,74 @@
     "atr_pct": 0.17,
     "ts": 1796608260000
    }
+  },
+  {
+   "id": "SOLUSDT-1796608703753",
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "entry": 61.04,
+   "dist": 0.3425,
+   "rr": 1.8,
+   "tp": 60.4235,
+   "sl": 61.3825,
+   "qty": 1.6,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796608703753,
+   "expires_ts": 1796609423753,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 61.04,
+    "ema_fast": 60.778667,
+    "ema_slow": 60.717056,
+    "momentum": 0.44,
+    "vol_spike": 3.799,
+    "atr15": 0.489286,
+    "rsi14": 75.95,
+    "bb_z": 2.674,
+    "don_hi": 62.31,
+    "don_lo": 60.28,
+    "adx15": 17.45,
+    "atr_pct": 0.83,
+    "ts": 1796608620000
+   }
+  },
+  {
+   "id": "DOGEUSDT-1796608703753",
+   "symbol": "DOGEUSDT",
+   "side": "short",
+   "entry": 0.04898,
+   "dist": 0.00026,
+   "rr": 1.8,
+   "tp": 0.048513,
+   "sl": 0.04924,
+   "qty": 2199.348,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1796608703753,
+   "expires_ts": 1796609423753,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "mean_reversion",
+   "regime": "range",
+   "features": {
+    "close": 0.04898,
+    "ema_fast": 0.048775,
+    "ema_slow": 0.048763,
+    "momentum": 0.00033,
+    "vol_spike": 3.66,
+    "atr15": 0.000371,
+    "rsi14": 71.67,
+    "bb_z": 2.456,
+    "don_hi": 0.04946,
+    "don_lo": 0.04816,
+    "adx15": 9.26,
+    "atr_pct": 0.723,
+    "ts": 1796608620000
+   }
   }
  ],
  "adapt": {
@@ -50,7 +118,7 @@
   "baseline|volatile": {
    "n": 32,
    "ewma": -0.4399,
-   "blocked": 25
+   "blocked": 27
   },
   "breakout|volatile": {
    "n": 10,
@@ -89,5 +157,5 @@
   "losses": 198,
   "pnl": -41.66914571356373
  },
- "updated": 1796608326340
+ "updated": 1796608703753
 }
