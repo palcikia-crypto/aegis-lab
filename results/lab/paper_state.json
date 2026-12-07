@@ -1,46 +1,11 @@
 {
- "equity": 955.0686816855986,
+ "equity": 954.3863887117466,
  "day_key": 20794,
  "day_start_equity": 958.3308542864368,
- "consec_losses": 4,
+ "consec_losses": 5,
  "paused_until": 1796542739120,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "SOLUSDT-1796666740644",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "entry": 60.05,
-   "dist": 0.403,
-   "rr": 1.8,
-   "tp": 59.3246,
-   "sl": 60.453,
-   "qty": 1.4000000000000001,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796666740644,
-   "expires_ts": 1796667460644,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 60.05,
-    "ema_fast": 60.049111,
-    "ema_slow": 60.146537,
-    "momentum": -0.05,
-    "vol_spike": 1.863,
-    "atr15": 0.575714,
-    "rsi14": 36.92,
-    "bb_z": -0.83,
-    "don_hi": 62.2,
-    "don_lo": 59.57,
-    "adx15": 27.7,
-    "atr_pct": 0.0,
-    "ts": 1796666640000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 110,
@@ -50,7 +15,7 @@
   "baseline|volatile": {
    "n": 32,
    "ewma": -0.4399,
-   "blocked": 38
+   "blocked": 39
   },
   "breakout|volatile": {
    "n": 10,
@@ -73,8 +38,8 @@
    "blocked": 14
   },
   "baseline|trend_down": {
-   "n": 33,
-   "ewma": -0.5,
+   "n": 34,
+   "ewma": -0.5712,
    "blocked": 0
   },
   "baseline|trend_up": {
@@ -84,10 +49,10 @@
   }
  },
  "stats": {
-  "trades": 355,
+  "trades": 356,
   "wins": 146,
-  "losses": 209,
-  "pnl": -44.931318314401935
+  "losses": 210,
+  "pnl": -45.61361128825394
  },
- "updated": 1796666740644
+ "updated": 1796667176008
 }
