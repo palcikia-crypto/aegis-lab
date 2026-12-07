@@ -1,121 +1,53 @@
 {
- "equity": 949.8919349515106,
+ "equity": 950.4644618024646,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 1,
+ "consec_losses": 0,
  "paused_until": 1796647900343,
  "halted_until": 0,
  "positions": [
   {
-   "id": "ETHUSDT-1796650862674",
-   "symbol": "ETHUSDT",
-   "side": "short",
-   "entry": 1456.43,
-   "dist": 6.648,
-   "rr": 1.8,
-   "tp": 1444.4636,
-   "sl": 1463.078,
-   "qty": 0.09,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796650862674,
-   "expires_ts": 1796651582674,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 1456.43,
-    "ema_fast": 1457.094889,
-    "ema_slow": 1457.844719,
-    "momentum": -5.42,
-    "vol_spike": 1.5,
-    "atr15": 9.497143,
-    "rsi14": 44.75,
-    "bb_z": -0.681,
-    "don_hi": 1517.94,
-    "don_lo": 1455.25,
-    "adx15": 31.94,
-    "atr_pct": 0.553,
-    "ts": 1796650800000
-   }
-  },
-  {
-   "id": "ZECUSDT-1796650862674",
-   "symbol": "ZECUSDT",
-   "side": "short",
-   "entry": 781.96,
-   "dist": 7.116,
-   "rr": 1.8,
-   "tp": 769.1512,
-   "sl": 789.076,
-   "qty": 0.09,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796650862674,
-   "expires_ts": 1796651582674,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 781.96,
-    "ema_fast": 785.172444,
-    "ema_slow": 787.18684,
-    "momentum": -7.83,
-    "vol_spike": 2.809,
-    "atr15": 10.165714,
-    "rsi14": 31.89,
-    "bb_z": -1.94,
-    "don_hi": 834.98,
-    "don_lo": 785.4,
-    "adx15": 19.11,
-    "atr_pct": 0.787,
-    "ts": 1796650800000
-   }
-  },
-  {
-   "id": "SOLUSDT-1796650862674",
+   "id": "SOLUSDT-1796651774359",
    "symbol": "SOLUSDT",
    "side": "short",
-   "entry": 60.92,
-   "dist": 0.3275,
+   "entry": 60.89,
+   "dist": 0.3195,
    "rr": 1.8,
-   "tp": 60.3305,
-   "sl": 61.2475,
-   "qty": 1.9000000000000001,
+   "tp": 60.3149,
+   "sl": 61.2095,
+   "qty": 2.0,
    "risk": 0.8,
    "ttl": 720,
-   "opened_ts": 1796650862674,
-   "expires_ts": 1796651582674,
+   "opened_ts": 1796651774359,
+   "expires_ts": 1796652494359,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "range",
    "features": {
-    "close": 60.92,
-    "ema_fast": 61.057778,
-    "ema_slow": 61.145974,
-    "momentum": -0.33,
-    "vol_spike": 2.138,
-    "atr15": 0.467857,
-    "rsi14": 34.48,
-    "bb_z": -1.699,
+    "close": 60.89,
+    "ema_fast": 60.930889,
+    "ema_slow": 60.967489,
+    "momentum": -0.02,
+    "vol_spike": 1.686,
+    "atr15": 0.456429,
+    "rsi14": 44.0,
+    "bb_z": -0.712,
     "don_hi": 62.93,
-    "don_lo": 61.08,
-    "adx15": 20.52,
-    "atr_pct": 0.745,
-    "ts": 1796650800000
+    "don_lo": 60.73,
+    "adx15": 21.82,
+    "atr_pct": 0.277,
+    "ts": 1796651700000
    }
   }
  ],
  "stats": {
-  "trades": 440,
-  "wins": 194,
+  "trades": 443,
+  "wins": 197,
   "losses": 246,
-  "pnl": -50.1080650484896
+  "pnl": -49.53553819753561
  },
- "updated": 1796651389736,
+ "updated": 1796651798690,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -123,14 +55,14 @@
    "blocked": 20
   },
   "baseline|range": {
-   "n": 175,
-   "ewma": -0.3276,
+   "n": 177,
+   "ewma": -0.1615,
    "blocked": 0
   },
   "trend_follow|trend_down": {
    "n": 30,
    "ewma": -0.4185,
-   "blocked": 21
+   "blocked": 23
   },
   "baseline|trend_up": {
    "n": 56,
@@ -143,8 +75,8 @@
    "blocked": 23
   },
   "baseline|trend_down": {
-   "n": 67,
-   "ewma": 0.0453,
+   "n": 68,
+   "ewma": 0.0622,
    "blocked": 0
   },
   "baseline|volatile": {
