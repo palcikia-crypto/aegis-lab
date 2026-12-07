@@ -1,53 +1,53 @@
 {
- "equity": 953.0541065968631,
+ "equity": 954.36113931908,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 3,
+ "consec_losses": 0,
  "paused_until": 1796540564255,
  "halted_until": 0,
  "positions": [
   {
-   "id": "STRKUSDT-1796621185842",
+   "id": "STRKUSDT-1796621577547",
    "symbol": "STRKUSDT",
    "side": "long",
-   "entry": 0.05815,
-   "dist": 0.001165,
+   "entry": 0.06015,
+   "dist": 0.001199,
    "rr": 1.8,
-   "tp": 0.060247,
-   "sl": 0.056985,
-   "qty": 647.0,
+   "tp": 0.062308,
+   "sl": 0.058951,
+   "qty": 629.0,
    "risk": 0.8,
    "ttl": 720,
-   "opened_ts": 1796621185842,
-   "expires_ts": 1796621905842,
+   "opened_ts": 1796621577547,
+   "expires_ts": 1796622297547,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "trend_up",
    "features": {
-    "close": 0.05815,
-    "ema_fast": 0.057622,
-    "ema_slow": 0.057318,
-    "momentum": 0.00062,
-    "vol_spike": 1.462,
-    "atr15": 0.001664,
-    "rsi14": 62.16,
-    "bb_z": 1.767,
-    "don_hi": 0.05818,
+    "close": 0.06015,
+    "ema_fast": 0.058784,
+    "ema_slow": 0.058127,
+    "momentum": 0.0025,
+    "vol_spike": 1.491,
+    "atr15": 0.001713,
+    "rsi14": 75.46,
+    "bb_z": 2.265,
+    "don_hi": 0.0597,
     "don_lo": 0.05191,
-    "adx15": 38.83,
-    "atr_pct": 0.447,
-    "ts": 1796621100000
+    "adx15": 40.54,
+    "atr_pct": 0.532,
+    "ts": 1796621520000
    }
   }
  ],
  "stats": {
-  "trades": 400,
-  "wins": 179,
+  "trades": 401,
+  "wins": 180,
   "losses": 221,
-  "pnl": -46.94589340313718
+  "pnl": -45.638860680920175
  },
- "updated": 1796621206757,
+ "updated": 1796621598710,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -65,8 +65,8 @@
    "blocked": 15
   },
   "baseline|trend_up": {
-   "n": 40,
-   "ewma": -0.2866,
+   "n": 41,
+   "ewma": 0.0015,
    "blocked": 2
   },
   "trend_follow|trend_up": {
