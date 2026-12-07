@@ -1,68 +1,67 @@
 {
- "equity": 836.10834683372,
- "day_key": 20793,
- "day_start_equity": 838.2665041773556,
+ "equity": 821.0614162773869,
+ "day_key": 20794,
+ "day_start_equity": 821.3179062600386,
  "consec_losses": 2,
- "paused_until": 1796479920000,
+ "paused_until": 1796543700000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
-  "trend_follow|trend_down": {
-   "n": 152,
-   "ewma": -0.3966,
-   "blocked": 34
-  },
-  "baseline|trend_up": {
-   "n": 112,
-   "ewma": -0.4081,
-   "blocked": 0
+  "trend_follow|trend_up": {
+   "n": 125,
+   "ewma": -0.5689,
+   "blocked": 30
   },
   "baseline|range": {
-   "n": 194,
-   "ewma": -0.4742,
-   "blocked": 37
-  },
-  "trend_follow|trend_up": {
-   "n": 126,
-   "ewma": -0.4305,
-   "blocked": 36
-  },
-  "baseline|trend_down": {
-   "n": 129,
-   "ewma": -0.5104,
-   "blocked": 27
-  },
-  "baseline|volatile": {
-   "n": 52,
-   "ewma": -0.4525,
-   "blocked": 7
-  },
-  "mean_reversion|range": {
-   "n": 33,
-   "ewma": -0.3517,
+   "n": 161,
+   "ewma": -0.4785,
    "blocked": 10
   },
-  "breakout|volatile": {
-   "n": 14,
-   "ewma": -0.4813,
-   "blocked": 12
+  "baseline|trend_up": {
+   "n": 64,
+   "ewma": -0.3702,
+   "blocked": 33
   },
-  "breakout|trend_up": {
-   "n": 12,
-   "ewma": -0.4872,
-   "blocked": 3
+  "baseline|volatile": {
+   "n": 47,
+   "ewma": -0.3623,
+   "blocked": 21
+  },
+  "baseline|trend_down": {
+   "n": 218,
+   "ewma": -0.0367,
+   "blocked": 1
+  },
+  "trend_follow|trend_down": {
+   "n": 97,
+   "ewma": -0.4383,
+   "blocked": 21
+  },
+  "mean_reversion|range": {
+   "n": 27,
+   "ewma": -0.5078,
+   "blocked": 39
+  },
+  "breakout|volatile": {
+   "n": 10,
+   "ewma": -0.6111,
+   "blocked": 10
   },
   "breakout|trend_down": {
-   "n": 52,
-   "ewma": -0.4219,
-   "blocked": 1
+   "n": 33,
+   "ewma": -0.4479,
+   "blocked": 26
+  },
+  "breakout|trend_up": {
+   "n": 7,
+   "ewma": -0.4496
   }
  },
  "stats": {
-  "trades": 876,
-  "wins": 310,
-  "losses": 566,
-  "pnl": -163.89165316628097
+  "trades": 789,
+  "wins": 245,
+  "losses": 544,
+  "pnl": -178.93858372261266
  },
- "updated": 1796556956416
+ "updated": 1796608460677
 }
