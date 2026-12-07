@@ -1,79 +1,11 @@
 {
- "equity": 955.8647657234058,
+ "equity": 955.2808312440977,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 0,
+ "consec_losses": 2,
  "paused_until": 1796540564255,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SOLUSDT-1796622762912",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "entry": 61.26,
-   "dist": 0.307,
-   "rr": 1.8,
-   "tp": 60.7074,
-   "sl": 61.567,
-   "qty": 2.1,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796622762912,
-   "expires_ts": 1796623482912,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 61.26,
-    "ema_fast": 61.412,
-    "ema_slow": 61.594199,
-    "momentum": -0.3,
-    "vol_spike": 1.772,
-    "atr15": 0.438571,
-    "rsi14": 18.06,
-    "bb_z": -1.761,
-    "don_hi": 62.42,
-    "don_lo": 60.28,
-    "adx15": 26.43,
-    "atr_pct": 0.234,
-    "ts": 1796622660000
-   }
-  },
-  {
-   "id": "SOXLUSDT-1796622762912",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 35.2,
-   "dist": 0.4385,
-   "rr": 1.8,
-   "tp": 34.4107,
-   "sl": 35.6385,
-   "qty": 1.6600000000000001,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796622762912,
-   "expires_ts": 1796623482912,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 35.2,
-    "ema_fast": 35.454222,
-    "ema_slow": 35.635931,
-    "momentum": -0.55,
-    "vol_spike": 2.217,
-    "atr15": 0.626429,
-    "rsi14": 25.89,
-    "bb_z": -2.451,
-    "don_hi": 39.0,
-    "don_lo": 35.38,
-    "adx15": 38.18,
-    "atr_pct": 0.574,
-    "ts": 1796622720000
-   }
-  },
   {
    "id": "BTCUSDT-1796623165403",
    "symbol": "BTCUSDT",
@@ -107,15 +39,49 @@
     "atr_pct": 0.511,
     "ts": 1796623080000
    }
+  },
+  {
+   "id": "STRKUSDT-1796623547081",
+   "symbol": "STRKUSDT",
+   "side": "short",
+   "entry": 0.05844,
+   "dist": 0.001181,
+   "rr": 1.8,
+   "tp": 0.056315,
+   "sl": 0.05962,
+   "qty": 639.0,
+   "risk": 0.8,
+   "ttl": 720,
+   "opened_ts": 1796623547081,
+   "expires_ts": 1796624267081,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_down",
+   "features": {
+    "close": 0.05844,
+    "ema_fast": 0.058946,
+    "ema_slow": 0.059144,
+    "momentum": -0.00142,
+    "vol_spike": 2.464,
+    "atr15": 0.001686,
+    "rsi14": 32.97,
+    "bb_z": -2.095,
+    "don_hi": 0.0607,
+    "don_lo": 0.05191,
+    "adx15": 35.96,
+    "atr_pct": 0.043,
+    "ts": 1796623500000
+   }
   }
  ],
  "stats": {
-  "trades": 405,
+  "trades": 407,
   "wins": 183,
-  "losses": 222,
-  "pnl": -44.135234276594446
+  "losses": 224,
+  "pnl": -44.719168755902466
  },
- "updated": 1796623188683,
+ "updated": 1796623573188,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -143,8 +109,8 @@
    "blocked": 20
   },
   "baseline|trend_down": {
-   "n": 49,
-   "ewma": 0.1924,
+   "n": 51,
+   "ewma": 0.0399,
    "blocked": 0
   },
   "baseline|volatile": {
