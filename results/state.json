@@ -1,53 +1,18 @@
 {
- "equity": 950.9209355452301,
+ "equity": 950.67615138199,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 2,
+ "consec_losses": 3,
  "paused_until": 1796540564255,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "ETHUSDT-1796635185815",
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "entry": 1514.46,
-   "dist": 6.762,
-   "rr": 1.8,
-   "tp": 1526.6316,
-   "sl": 1507.698,
-   "qty": 0.09,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796635185815,
-   "expires_ts": 1796635905815,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 1514.46,
-    "ema_fast": 1511.484889,
-    "ema_slow": 1507.992468,
-    "momentum": 7.48,
-    "vol_spike": 2.163,
-    "atr15": 9.66,
-    "rsi14": 73.63,
-    "bb_z": 1.859,
-    "don_hi": 1514.17,
-    "don_lo": 1466.28,
-    "adx15": 50.9,
-    "atr_pct": 0.277,
-    "ts": 1796635080000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 424,
+  "trades": 425,
   "wins": 187,
-  "losses": 237,
-  "pnl": -49.07906445477022
+  "losses": 238,
+  "pnl": -49.32384861801024
  },
- "updated": 1796635603592,
+ "updated": 1796636007382,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -65,8 +30,8 @@
    "blocked": 15
   },
   "baseline|trend_up": {
-   "n": 51,
-   "ewma": -0.3096,
+   "n": 52,
+   "ewma": -0.3091,
    "blocked": 2
   },
   "trend_follow|trend_up": {
