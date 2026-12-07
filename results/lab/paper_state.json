@@ -1,124 +1,21 @@
 {
- "equity": 958.3308542864368,
+ "equity": 958.0751519528629,
  "day_key": 20794,
  "day_start_equity": 958.3308542864368,
- "consec_losses": 1,
+ "consec_losses": 2,
  "paused_until": 1796542739120,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "STRKUSDT-1796608326340",
-   "symbol": "STRKUSDT",
-   "side": "long",
-   "entry": 0.05327,
-   "dist": 0.001144,
-   "rr": 1.8,
-   "tp": 0.05533,
-   "sl": 0.052125,
-   "qty": 579.266,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796608326340,
-   "expires_ts": 1796609046340,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "baseline",
-   "regime": "trend_up",
-   "features": {
-    "close": 0.05327,
-    "ema_fast": 0.053348,
-    "ema_slow": 0.053183,
-    "momentum": 0.00046,
-    "vol_spike": 1.292,
-    "atr15": 0.001635,
-    "rsi14": 45.18,
-    "bb_z": 0.21,
-    "don_hi": 0.06426,
-    "don_lo": 0.05238,
-    "adx15": 45.96,
-    "atr_pct": 0.17,
-    "ts": 1796608260000
-   }
-  },
-  {
-   "id": "SOLUSDT-1796608703753",
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "entry": 61.04,
-   "dist": 0.3425,
-   "rr": 1.8,
-   "tp": 60.4235,
-   "sl": 61.3825,
-   "qty": 1.6,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796608703753,
-   "expires_ts": 1796609423753,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 61.04,
-    "ema_fast": 60.778667,
-    "ema_slow": 60.717056,
-    "momentum": 0.44,
-    "vol_spike": 3.799,
-    "atr15": 0.489286,
-    "rsi14": 75.95,
-    "bb_z": 2.674,
-    "don_hi": 62.31,
-    "don_lo": 60.28,
-    "adx15": 17.45,
-    "atr_pct": 0.83,
-    "ts": 1796608620000
-   }
-  },
-  {
-   "id": "DOGEUSDT-1796608703753",
-   "symbol": "DOGEUSDT",
-   "side": "short",
-   "entry": 0.04898,
-   "dist": 0.00026,
-   "rr": 1.8,
-   "tp": 0.048513,
-   "sl": 0.04924,
-   "qty": 2199.348,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796608703753,
-   "expires_ts": 1796609423753,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 0.04898,
-    "ema_fast": 0.048775,
-    "ema_slow": 0.048763,
-    "momentum": 0.00033,
-    "vol_spike": 3.66,
-    "atr15": 0.000371,
-    "rsi14": 71.67,
-    "bb_z": 2.456,
-    "don_hi": 0.04946,
-    "don_lo": 0.04816,
-    "adx15": 9.26,
-    "atr_pct": 0.723,
-    "ts": 1796608620000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 109,
    "ewma": -0.5585,
-   "blocked": 18
+   "blocked": 19
   },
   "baseline|volatile": {
    "n": 32,
    "ewma": -0.4399,
-   "blocked": 27
+   "blocked": 31
   },
   "breakout|volatile": {
    "n": 10,
@@ -126,14 +23,14 @@
    "blocked": 20
   },
   "mean_reversion|range": {
-   "n": 62,
-   "ewma": -0.151,
+   "n": 64,
+   "ewma": -0.3888,
    "blocked": 0
   },
   "trend_follow|trend_up": {
    "n": 46,
    "ewma": -0.4421,
-   "blocked": 6
+   "blocked": 7
   },
   "trend_follow|trend_down": {
    "n": 20,
@@ -146,16 +43,16 @@
    "blocked": 13
   },
   "baseline|trend_up": {
-   "n": 25,
-   "ewma": -0.3567,
+   "n": 26,
+   "ewma": -0.0562,
    "blocked": 0
   }
  },
  "stats": {
-  "trades": 337,
-  "wins": 139,
-  "losses": 198,
-  "pnl": -41.66914571356373
+  "trades": 340,
+  "wins": 140,
+  "losses": 200,
+  "pnl": -41.92484804713752
  },
- "updated": 1796608703753
+ "updated": 1796609082153
 }
