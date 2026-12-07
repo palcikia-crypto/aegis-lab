@@ -1,45 +1,11 @@
 {
- "equity": 951.6982869742274,
+ "equity": 950.9209355452301,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 1,
+ "consec_losses": 2,
  "paused_until": 1796540564255,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "ZECUSDT-1796634802766",
-   "symbol": "ZECUSDT",
-   "side": "short",
-   "entry": 808.92,
-   "dist": 7.4995,
-   "rr": 1.8,
-   "tp": 795.4209,
-   "sl": 816.4195,
-   "qty": 0.09,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796634802766,
-   "expires_ts": 1796635522766,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 808.92,
-    "ema_fast": 813.002667,
-    "ema_slow": 814.768918,
-    "momentum": -6.24,
-    "vol_spike": 2.646,
-    "atr15": 10.713571,
-    "rsi14": 30.47,
-    "bb_z": -2.787,
-    "don_hi": 818.61,
-    "don_lo": 782.08,
-    "adx15": 25.69,
-    "atr_pct": 0.447,
-    "ts": 1796634720000
-   }
-  },
   {
    "id": "ETHUSDT-1796635185815",
    "symbol": "ETHUSDT",
@@ -76,12 +42,12 @@
   }
  ],
  "stats": {
-  "trades": 423,
+  "trades": 424,
   "wins": 187,
-  "losses": 236,
-  "pnl": -48.301713025772926
+  "losses": 237,
+  "pnl": -49.07906445477022
  },
- "updated": 1796635206717,
+ "updated": 1796635603592,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -109,8 +75,8 @@
    "blocked": 21
   },
   "baseline|trend_down": {
-   "n": 56,
-   "ewma": 0.0225,
+   "n": 57,
+   "ewma": -0.1266,
    "blocked": 0
   },
   "baseline|volatile": {
