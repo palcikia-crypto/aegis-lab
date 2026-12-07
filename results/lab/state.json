@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4277,
+ "steps": 4278,
  "llm_used": 6,
  "llm_day": "20261207",
  "last_plan_ts": 1796613647489,
@@ -25,32 +25,8 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_reduction_2",
-   "params": {
-    "fee_edge_mult": 3.0,
-    "ttl_min": 480,
-    "loss_streak_pause": 7
-   },
-   "module": null,
-   "note": "Увеличение паузы после серии проигрышей и снижение комиссии",
-   "rejected": []
-  },
-  {
-   "name": "volatility_filter",
-   "params": {
-    "vol_spike_min": 1.6
-   },
-   "module": {
-    "name": "volatility_filter",
-    "error": "нет NAME (str, snake_case)"
-   },
-   "note": "Добавление фильтра по волатильности",
-   "rejected": []
-  }
- ],
- "q_idx": 1,
+ "queue": [],
+ "q_idx": 0,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
