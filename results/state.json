@@ -1,5 +1,5 @@
 {
- "equity": 950.5514875081764,
+ "equity": 950.6530530421204,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
  "consec_losses": 0,
@@ -7,47 +7,47 @@
  "halted_until": 0,
  "positions": [
   {
-   "id": "BTCUSDT-1796648357078",
+   "id": "BTCUSDT-1796649144944",
    "symbol": "BTCUSDT",
    "side": "short",
-   "entry": 46784.7,
-   "dist": 226.365,
+   "entry": 46638.7,
+   "dist": 225.38,
    "rr": 1.8,
-   "tp": 46377.243,
-   "sl": 47011.065,
+   "tp": 46233.016,
+   "sl": 46864.08,
    "qty": 0.002,
    "risk": 0.8,
    "ttl": 720,
-   "opened_ts": 1796648357078,
-   "expires_ts": 1796649077078,
+   "opened_ts": 1796649144944,
+   "expires_ts": 1796649864944,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "trend_down",
    "features": {
-    "close": 46784.7,
-    "ema_fast": 46856.842222,
-    "ema_slow": 46915.271429,
-    "momentum": -33.6,
-    "vol_spike": 1.571,
-    "atr15": 323.378571,
-    "rsi14": 38.82,
-    "bb_z": -1.319,
+    "close": 46638.7,
+    "ema_fast": 46808.744444,
+    "ema_slow": 46837.942424,
+    "momentum": -188.4,
+    "vol_spike": 5.627,
+    "atr15": 321.971429,
+    "rsi14": 37.55,
+    "bb_z": -2.964,
     "don_hi": 48747.2,
-    "don_lo": 46785.0,
-    "adx15": 33.53,
-    "atr_pct": 0.106,
-    "ts": 1796648280000
+    "don_lo": 46760.0,
+    "adx15": 33.89,
+    "atr_pct": 0.574,
+    "ts": 1796649060000
    }
   }
  ],
  "stats": {
-  "trades": 437,
-  "wins": 192,
+  "trades": 438,
+  "wins": 193,
   "losses": 245,
-  "pnl": -49.44851249182383
+  "pnl": -49.34694695787984
  },
- "updated": 1796648786025,
+ "updated": 1796649170337,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -62,7 +62,7 @@
   "trend_follow|trend_down": {
    "n": 30,
    "ewma": -0.4185,
-   "blocked": 19
+   "blocked": 20
   },
   "baseline|trend_up": {
    "n": 55,
@@ -75,8 +75,8 @@
    "blocked": 23
   },
   "baseline|trend_down": {
-   "n": 65,
-   "ewma": 0.0282,
+   "n": 66,
+   "ewma": 0.043,
    "blocked": 0
   },
   "baseline|volatile": {
