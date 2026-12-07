@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4255,
+ "steps": 4256,
  "llm_used": 2,
  "llm_day": "20261207",
  "last_plan_ts": 1796604685608,
@@ -25,27 +25,8 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "test_fee_edge_mult",
-   "params": {
-    "fee_edge_mult": 3.8
-   },
-   "module": null,
-   "note": "Проверка влияния увеличения fee_edge_mult на результаты",
-   "rejected": []
-  },
-  {
-   "name": "test_loss_streak_pause",
-   "params": {
-    "loss_streak_pause": 8
-   },
-   "module": null,
-   "note": "Проверка влияния увеличения loss_streak_pause на результаты",
-   "rejected": []
-  }
- ],
- "q_idx": 1,
+ "queue": [],
+ "q_idx": 0,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
