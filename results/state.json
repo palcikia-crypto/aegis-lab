@@ -39,6 +39,40 @@
     "atr_pct": 0.043,
     "ts": 1796642520000
    }
+  },
+  {
+   "id": "BTCUSDT-1796642994806",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "entry": 47733.1,
+   "dist": 211.325,
+   "rr": 1.8,
+   "tp": 48113.485,
+   "sl": 47521.775,
+   "qty": 0.002,
+   "risk": 0.8,
+   "ttl": 720,
+   "opened_ts": 1796642994806,
+   "expires_ts": 1796643714806,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 47733.1,
+    "ema_fast": 47660.593333,
+    "ema_slow": 47646.615152,
+    "momentum": 79.7,
+    "vol_spike": 4.611,
+    "atr15": 301.892857,
+    "rsi14": 62.08,
+    "bb_z": 1.967,
+    "don_hi": 48747.2,
+    "don_lo": 47383.1,
+    "adx15": 31.51,
+    "atr_pct": 0.191,
+    "ts": 1796642880000
+   }
   }
  ],
  "stats": {
@@ -47,7 +81,7 @@
   "losses": 242,
   "pnl": -48.50981644751102
  },
- "updated": 1796642611487,
+ "updated": 1796643019690,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
