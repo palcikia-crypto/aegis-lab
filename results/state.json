@@ -1,53 +1,18 @@
 {
- "equity": 955.4199632359046,
+ "equity": 955.3648395351966,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 0,
+ "consec_losses": 1,
  "paused_until": 1796540564255,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "STRKUSDT-1796611914015",
-   "symbol": "STRKUSDT",
-   "side": "short",
-   "entry": 0.05244,
-   "dist": 0.001293,
-   "rr": 1.8,
-   "tp": 0.050113,
-   "sl": 0.053733,
-   "qty": 590.0,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796611914015,
-   "expires_ts": 1796612634015,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 0.05244,
-    "ema_fast": 0.053097,
-    "ema_slow": 0.053498,
-    "momentum": -0.00178,
-    "vol_spike": 1.718,
-    "atr15": 0.001847,
-    "rsi14": 37.63,
-    "bb_z": -2.022,
-    "don_hi": 0.06307,
-    "don_lo": 0.05238,
-    "adx15": 49.73,
-    "atr_pct": 0.66,
-    "ts": 1796611860000
-   }
-  }
- ],
+ "positions": [],
  "stats": {
-  "trades": 391,
+  "trades": 392,
   "wins": 177,
-  "losses": 214,
-  "pnl": -44.58003676409578
+  "losses": 215,
+  "pnl": -44.63516046480378
  },
- "updated": 1796612344673,
+ "updated": 1796612769930,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -75,8 +40,8 @@
    "blocked": 19
   },
   "baseline|trend_down": {
-   "n": 43,
-   "ewma": -0.1882,
+   "n": 44,
+   "ewma": -0.1703,
    "blocked": 0
   },
   "baseline|volatile": {
