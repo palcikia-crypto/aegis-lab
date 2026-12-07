@@ -39,6 +39,40 @@
     "atr_pct": 0.447,
     "ts": 1796634720000
    }
+  },
+  {
+   "id": "ETHUSDT-1796635185815",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "entry": 1514.46,
+   "dist": 6.762,
+   "rr": 1.8,
+   "tp": 1526.6316,
+   "sl": 1507.698,
+   "qty": 0.09,
+   "risk": 0.8,
+   "ttl": 720,
+   "opened_ts": 1796635185815,
+   "expires_ts": 1796635905815,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 1514.46,
+    "ema_fast": 1511.484889,
+    "ema_slow": 1507.992468,
+    "momentum": 7.48,
+    "vol_spike": 2.163,
+    "atr15": 9.66,
+    "rsi14": 73.63,
+    "bb_z": 1.859,
+    "don_hi": 1514.17,
+    "don_lo": 1466.28,
+    "adx15": 50.9,
+    "atr_pct": 0.277,
+    "ts": 1796635080000
+   }
   }
  ],
  "stats": {
@@ -47,7 +81,7 @@
   "losses": 236,
   "pnl": -48.301713025772926
  },
- "updated": 1796634823962,
+ "updated": 1796635206717,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -57,7 +91,7 @@
   "baseline|range": {
    "n": 174,
    "ewma": -0.3665,
-   "blocked": 36
+   "blocked": 37
   },
   "trend_follow|trend_down": {
    "n": 30,
@@ -72,7 +106,7 @@
   "trend_follow|trend_up": {
    "n": 28,
    "ewma": -0.4916,
-   "blocked": 20
+   "blocked": 21
   },
   "baseline|trend_down": {
    "n": 56,
