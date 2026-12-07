@@ -1,53 +1,53 @@
 {
- "equity": 951.4577081931852,
+ "equity": 951.3630282155252,
  "day_key": 20794,
  "day_start_equity": 954.4626332775841,
- "consec_losses": 4,
+ "consec_losses": 5,
  "paused_until": 1796540564255,
  "halted_until": 0,
  "positions": [
   {
-   "id": "BTCUSDT-1796642994806",
-   "symbol": "BTCUSDT",
+   "id": "SOXLUSDT-1796643914634",
+   "symbol": "SOXLUSDT",
    "side": "long",
-   "entry": 47733.1,
-   "dist": 211.325,
+   "entry": 36.35,
+   "dist": 0.4105,
    "rr": 1.8,
-   "tp": 48113.485,
-   "sl": 47521.775,
-   "qty": 0.002,
+   "tp": 37.0889,
+   "sl": 35.9395,
+   "qty": 1.76,
    "risk": 0.8,
    "ttl": 720,
-   "opened_ts": 1796642994806,
-   "expires_ts": 1796643714806,
+   "opened_ts": 1796643914634,
+   "expires_ts": 1796644634634,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "trend_up",
    "features": {
-    "close": 47733.1,
-    "ema_fast": 47660.593333,
-    "ema_slow": 47646.615152,
-    "momentum": 79.7,
-    "vol_spike": 4.611,
-    "atr15": 301.892857,
-    "rsi14": 62.08,
-    "bb_z": 1.967,
-    "don_hi": 48747.2,
-    "don_lo": 47383.1,
-    "adx15": 31.51,
-    "atr_pct": 0.191,
-    "ts": 1796642880000
+    "close": 36.35,
+    "ema_fast": 36.079778,
+    "ema_slow": 35.906277,
+    "momentum": 0.61,
+    "vol_spike": 2.002,
+    "atr15": 0.586429,
+    "rsi14": 77.12,
+    "bb_z": 2.219,
+    "don_hi": 37.11,
+    "don_lo": 35.23,
+    "adx15": 27.24,
+    "atr_pct": 0.787,
+    "ts": 1796643840000
    }
   }
  ],
  "stats": {
-  "trades": 435,
+  "trades": 436,
   "wins": 192,
-  "losses": 243,
-  "pnl": -48.54229180681502
+  "losses": 244,
+  "pnl": -48.63697178447502
  },
- "updated": 1796643380572,
+ "updated": 1796643938226,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -65,14 +65,14 @@
    "blocked": 19
   },
   "baseline|trend_up": {
-   "n": 53,
-   "ewma": -0.2502,
+   "n": 54,
+   "ewma": -0.2304,
    "blocked": 2
   },
   "trend_follow|trend_up": {
    "n": 28,
    "ewma": -0.4916,
-   "blocked": 22
+   "blocked": 23
   },
   "baseline|trend_down": {
    "n": 65,
