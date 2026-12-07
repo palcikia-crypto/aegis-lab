@@ -1,80 +1,11 @@
 {
- "equity": 958.4182225717768,
- "day_key": 20793,
- "day_start_equity": 965.9849188703544,
+ "equity": 958.3308542864368,
+ "day_key": 20794,
+ "day_start_equity": 958.3308542864368,
  "consec_losses": 1,
  "paused_until": 1796542739120,
  "halted_until": 0,
- "positions": [
-  {
-   "id": "BTCUSDT-1796601051558",
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "entry": 46519.0,
-   "dist": 242.38,
-   "rr": 1.8,
-   "tp": 46082.716,
-   "sl": 46761.38,
-   "qty": 0.002,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796601051558,
-   "expires_ts": 1796601771558,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 46519.0,
-    "ema_fast": 46381.657778,
-    "ema_slow": 46334.489177,
-    "momentum": 288.3,
-    "vol_spike": 2.785,
-    "atr15": 346.257143,
-    "rsi14": 82.99,
-    "bb_z": 2.412,
-    "don_hi": 46999.7,
-    "don_lo": 45503.0,
-    "adx15": 23.2,
-    "atr_pct": 0.277,
-    "ts": 1796600940000
-   }
-  },
-  {
-   "id": "DOGEUSDT-1796601051558",
-   "symbol": "DOGEUSDT",
-   "side": "short",
-   "entry": 0.04906,
-   "dist": 0.000243,
-   "rr": 1.8,
-   "tp": 0.048622,
-   "sl": 0.049304,
-   "qty": 2315.029,
-   "risk": 0.7,
-   "ttl": 720,
-   "opened_ts": 1796601051558,
-   "expires_ts": 1796601771558,
-   "status": "open",
-   "source": "lab-paper",
-   "strategy": "mean_reversion",
-   "regime": "range",
-   "features": {
-    "close": 0.04906,
-    "ema_fast": 0.048926,
-    "ema_slow": 0.048916,
-    "momentum": 0.00021,
-    "vol_spike": 2.893,
-    "atr15": 0.000348,
-    "rsi14": 72.97,
-    "bb_z": 2.63,
-    "don_hi": 0.04967,
-    "don_lo": 0.04816,
-    "adx15": 19.61,
-    "atr_pct": 0.064,
-    "ts": 1796600940000
-   }
-  }
- ],
+ "positions": [],
  "adapt": {
   "baseline|range": {
    "n": 109,
@@ -92,8 +23,8 @@
    "blocked": 20
   },
   "mean_reversion|range": {
-   "n": 60,
-   "ewma": -0.1767,
+   "n": 62,
+   "ewma": -0.151,
    "blocked": 0
   },
   "trend_follow|trend_up": {
@@ -109,7 +40,7 @@
   "baseline|trend_down": {
    "n": 33,
    "ewma": -0.5,
-   "blocked": 11
+   "blocked": 12
   },
   "baseline|trend_up": {
    "n": 25,
@@ -118,10 +49,10 @@
   }
  },
  "stats": {
-  "trades": 335,
-  "wins": 138,
-  "losses": 197,
-  "pnl": -41.58177742822369
+  "trades": 337,
+  "wins": 139,
+  "losses": 198,
+  "pnl": -41.66914571356373
  },
- "updated": 1796601468394
+ "updated": 1796601859208
 }
