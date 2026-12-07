@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-07 02:11:39 UTC",
+ "ts": "2026-12-07 03:11:56 UTC",
  "ok": true,
- "latency_s": 7.1,
+ "latency_s": 5.6,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Система работает с небольшим дневным прибылом, но последние сделки показывают убытки. Риск последовательных убытков повышен. Буду проверять параметры и фильтры, чтобы найти причину убытков.",
+ "thoughts": "Система показывает небольшой дневной доход, но последние сделки убыточны. Риск последовательных потерь увеличивается. Буду экспериментировать с параметрами, чтобы найти оптимальные значения.",
  "params_applied": [
   {
-   "param": "atr_k",
-   "value": 0.7,
-   "reason": "Понижение atr_k для снижения риска убытков"
+   "param": "fee_edge_mult",
+   "value": 2.2,
+   "reason": "Уменьшить комиссию за сделку"
   },
   {
-   "param": "vol_spike_min",
-   "value": 1.4,
-   "reason": "Увеличение vol_spike_min для фильтрации слабых сигналов"
+   "param": "ttl_min",
+   "value": 360,
+   "reason": "Увеличить минимальное время жизни сделки"
   }
  ],
  "experiments": [
@@ -21,49 +21,46 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 196,
-   "wr": 39.3,
-   "pnl": -18.0
+   "trades": 130,
+   "wr": 38.5,
+   "pnl": -16.29
   },
   {
    "name": "exp1",
    "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.2
+    "fee_edge_mult": 2.2,
+    "ttl_min": 360,
+    "ttl_max": 720
    },
    "score": -1000000000.0,
-   "trades": 184,
-   "wr": 42.9,
-   "pnl": -7.9
+   "trades": 148,
+   "wr": 34.5,
+   "pnl": -20.63
   },
   {
    "name": "exp2",
-   "params": {
-    "fee_edge_mult": 3.5,
-    "ttl_min": 420
-   },
-   "score": -1000000000.0,
-   "trades": 146,
-   "wr": 45.2,
-   "pnl": -7.2
-  },
-  {
-   "name": "exp3",
    "params": {
     "risk_per_trade": 0.9,
     "loss_streak_pause": 5
    },
    "score": -1000000000.0,
-   "trades": 187,
-   "wr": 41.7,
-   "pnl": -12.03
+   "trades": 133,
+   "wr": 35.3,
+   "pnl": -20.25
+  },
+  {
+   "name": "exp3",
+   "params": {
+    "atr_k": 0.8,
+    "rr": 1.9
+   },
+   "score": -1000000000.0,
+   "trades": 205,
+   "wr": 35.6,
+   "pnl": -17.55
   }
  ],
  "experiment_applied": [],
- "module": {
-  "ok": false,
-  "error": "нет NAME (str, snake_case)",
-  "purpose": "Фильтр сигналов на основе риска"
- },
+ "module": null,
  "modules_active": 0
 }
