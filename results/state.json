@@ -1,53 +1,53 @@
 {
- "equity": 950.5467940288457,
+ "equity": 950.6118773121598,
  "day_key": 20795,
  "day_start_equity": 951.7910118979468,
- "consec_losses": 4,
+ "consec_losses": 0,
  "paused_until": 1796670712943,
  "halted_until": 0,
  "positions": [
   {
-   "id": "SOXLUSDT-1796716985104",
-   "symbol": "SOXLUSDT",
+   "id": "ZECUSDT-1796717777468",
+   "symbol": "ZECUSDT",
    "side": "short",
-   "entry": 35.37,
-   "dist": 0.241,
+   "entry": 759.02,
+   "dist": 4.384,
    "rr": 1.8,
-   "tp": 34.9362,
-   "sl": 35.611,
-   "qty": 3.17,
+   "tp": 751.1288,
+   "sl": 763.404,
+   "qty": 0.16,
    "risk": 0.9,
    "ttl": 720,
-   "opened_ts": 1796716985104,
-   "expires_ts": 1796717705104,
+   "opened_ts": 1796717777468,
+   "expires_ts": 1796718497468,
    "status": "open",
    "source": "okx",
    "strategy": "baseline",
    "regime": "trend_down",
    "features": {
-    "close": 35.37,
-    "ema_fast": 35.674889,
-    "ema_slow": 35.75355,
-    "momentum": -0.46,
-    "vol_spike": 3.933,
-    "atr15": 0.344286,
-    "rsi14": 12.31,
-    "bb_z": -2.979,
-    "don_hi": 35.99,
-    "don_lo": 34.54,
-    "adx15": 26.59,
-    "atr_pct": 0.915,
-    "ts": 1796716920000
+    "close": 759.02,
+    "ema_fast": 761.980889,
+    "ema_slow": 763.323463,
+    "momentum": -6.68,
+    "vol_spike": 2.41,
+    "atr15": 6.262857,
+    "rsi14": 26.83,
+    "bb_z": -2.511,
+    "don_hi": 779.9,
+    "don_lo": 757.41,
+    "adx15": 30.72,
+    "atr_pct": 0.0,
+    "ts": 1796717700000
    }
   }
  ],
  "stats": {
-  "trades": 477,
-  "wins": 211,
+  "trades": 478,
+  "wins": 212,
   "losses": 266,
-  "pnl": -49.453205971154624
+  "pnl": -49.38812268784062
  },
- "updated": 1796717400626,
+ "updated": 1796717799692,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -62,7 +62,7 @@
   "trend_follow|trend_down": {
    "n": 30,
    "ewma": -0.4185,
-   "blocked": 29
+   "blocked": 30
   },
   "baseline|trend_up": {
    "n": 56,
@@ -75,8 +75,8 @@
    "blocked": 33
   },
   "baseline|trend_down": {
-   "n": 79,
-   "ewma": 0.0678,
+   "n": 80,
+   "ewma": 0.0685,
    "blocked": 0
   },
   "baseline|volatile": {
