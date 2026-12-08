@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4423,
+ "steps": 4424,
  "llm_used": 1,
  "llm_day": "20261208",
  "last_plan_ts": 1796688839170,
@@ -25,19 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_reduction_2",
-   "params": {
-    "fee_edge_mult": 3.8,
-    "risk_per_trade": 0.6,
-    "loss_streak_pause": 7
-   },
-   "module": null,
-   "note": "Уменьшение рисков и увеличение паузы после серии проигрышей",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
@@ -81,8 +69,8 @@
   "realism_mismatch": 1796686007483,
   "deep_scan_fail": 1796405666932
  },
- "ml_seen_ts": 1796646918725,
- "ml_last_auc": 0.506,
+ "ml_seen_ts": 1796688809022,
+ "ml_last_auc": 0.532,
  "patterns_seen_ts": "2026-12-07 23:48 UTC",
  "hunt_clean": 2,
  "last_escalation": null,
