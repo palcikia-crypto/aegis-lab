@@ -1,79 +1,11 @@
 {
- "equity": 951.7910118979468,
+ "equity": 952.6590438197522,
  "day_key": 20795,
  "day_start_equity": 951.7910118979468,
  "consec_losses": 0,
  "paused_until": 1796670712943,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "ZECUSDT-1796691207679",
-   "symbol": "ZECUSDT",
-   "side": "short",
-   "entry": 741.2,
-   "dist": 5.7525,
-   "rr": 1.8,
-   "tp": 730.8455,
-   "sl": 746.9525,
-   "qty": 0.12,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796691207679,
-   "expires_ts": 1796691927679,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "range",
-   "features": {
-    "close": 741.2,
-    "ema_fast": 744.118222,
-    "ema_slow": 745.652814,
-    "momentum": -4.34,
-    "vol_spike": 1.967,
-    "atr15": 8.217857,
-    "rsi14": 30.7,
-    "bb_z": -2.605,
-    "don_hi": 761.37,
-    "don_lo": 724.68,
-    "adx15": 15.71,
-    "atr_pct": 0.106,
-    "ts": 1796691120000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796691207679",
-   "symbol": "SNDKUSDT",
-   "side": "short",
-   "entry": 90.37,
-   "dist": 0.464,
-   "rr": 1.8,
-   "tp": 89.5348,
-   "sl": 90.834,
-   "qty": 1.397,
-   "risk": 0.8,
-   "ttl": 720,
-   "opened_ts": 1796691207679,
-   "expires_ts": 1796691927679,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 90.37,
-    "ema_fast": 90.673111,
-    "ema_slow": 90.771299,
-    "momentum": -0.52,
-    "vol_spike": 2.617,
-    "atr15": 0.662857,
-    "rsi14": 28.66,
-    "bb_z": -2.137,
-    "don_hi": 91.54,
-    "don_lo": 89.08,
-    "adx15": 30.14,
-    "atr_pct": 0.447,
-    "ts": 1796691120000
-   }
-  },
   {
    "id": "SOXLUSDT-1796691924658",
    "symbol": "SOXLUSDT",
@@ -110,12 +42,12 @@
   }
  ],
  "stats": {
-  "trades": 458,
-  "wins": 203,
-  "losses": 255,
-  "pnl": -48.20898810205359
+  "trades": 460,
+  "wins": 204,
+  "losses": 256,
+  "pnl": -47.34095618024816
  },
- "updated": 1796691947145,
+ "updated": 1796692326364,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -123,8 +55,8 @@
    "blocked": 20
   },
   "baseline|range": {
-   "n": 185,
-   "ewma": -0.0334,
+   "n": 186,
+   "ewma": -0.0538,
    "blocked": 0
   },
   "trend_follow|trend_down": {
@@ -143,8 +75,8 @@
    "blocked": 27
   },
   "baseline|trend_down": {
-   "n": 75,
-   "ewma": 0.0267,
+   "n": 76,
+   "ewma": 0.2108,
    "blocked": 0
   },
   "baseline|volatile": {
