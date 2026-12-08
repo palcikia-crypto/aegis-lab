@@ -25,7 +25,7 @@
   "mean_reversion|range": {
    "n": 64,
    "ewma": -0.3888,
-   "blocked": 5
+   "blocked": 6
   },
   "trend_follow|trend_up": {
    "n": 46,
@@ -54,5 +54,5 @@
   "losses": 212,
   "pnl": -46.18379922411894
  },
- "updated": 1796735395339
+ "updated": 1796735807889
 }
