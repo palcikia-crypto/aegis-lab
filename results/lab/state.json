@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 4429,
- "llm_used": 1,
+ "phase": "evaluate",
+ "steps": 4430,
+ "llm_used": 2,
  "llm_day": "20261208",
- "last_plan_ts": 1796688839170,
+ "last_plan_ts": 1796691642906,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,18 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "risk_per_trade": 0.6,
+    "loss_streak_pause": 7
+   },
+   "module": null,
+   "note": "Снижение риска и увеличение паузы после серии проигрышей",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
