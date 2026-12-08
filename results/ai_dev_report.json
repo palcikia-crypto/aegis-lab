@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-08 06:48:20 UTC",
+ "ts": "2026-12-08 07:48:52 UTC",
  "ok": true,
- "latency_s": 8.6,
+ "latency_s": 4.9,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Система показывает небольшой убыток за день и несколько последовательных убыточных сделок. Необходимо проанализировать параметры и результаты, чтобы найти причину убытка и оптимизировать систему.",
+ "thoughts": "Система испытывает трудности, последовательные убытки и низкая точность ML-гейта. Будем экспериментировать с параметрами fee_edge_mult и ttl_min, чтобы улучшить результаты.",
  "params_applied": [
   {
    "param": "fee_edge_mult",
-   "value": 3.2,
-   "reason": "Уменьшить комиссию для увеличения прибыли"
+   "value": 3.0,
+   "reason": "Уменьшить риск"
   },
   {
    "param": "ttl_min",
-   "value": 480,
-   "reason": "Уменьшить минимальное время жизни сделки для увеличения частоты сделок"
+   "value": 420,
+   "reason": "Увеличить время жизни сделки"
   }
  ],
  "experiments": [
@@ -21,50 +21,34 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 130,
-   "wr": 34.6,
-   "pnl": -20.33
-  },
-  {
-   "name": "exp1",
-   "params": {
-    "fee_edge_mult": 3.2,
-    "ttl_min": 480,
-    "ttl_max": 720
-   },
-   "score": -1000000000.0,
    "trades": 125,
    "wr": 33.6,
    "pnl": -21.67
   },
   {
-   "name": "exp2",
+   "name": "exp1",
    "params": {
-    "risk_per_trade": 0.8,
-    "loss_streak_pause": 5
+    "fee_edge_mult": 2.5,
+    "ttl_min": 300
    },
    "score": -1000000000.0,
-   "trades": 121,
-   "wr": 33.9,
-   "pnl": -16.59
+   "trades": 141,
+   "wr": 31.2,
+   "pnl": -28.37
   },
   {
-   "name": "exp3",
+   "name": "exp2",
    "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.6
+    "fee_edge_mult": 3.5,
+    "ttl_min": 540
    },
    "score": -1000000000.0,
-   "trades": 125,
-   "wr": 33.6,
-   "pnl": -22.14
+   "trades": 130,
+   "wr": 34.6,
+   "pnl": -20.33
   }
  ],
  "experiment_applied": [],
- "module": {
-  "ok": false,
-  "error": "не исполняется: __import__ not found",
-  "purpose": "Фильтр сигналов для предотвращения убыточных сделок"
- },
+ "module": null,
  "modules_active": 0
 }
