@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-08 07:48:52 UTC",
+ "ts": "2026-12-08 08:49:05 UTC",
  "ok": true,
- "latency_s": 4.9,
+ "latency_s": 6.7,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Система испытывает трудности, последовательные убытки и низкая точность ML-гейта. Будем экспериментировать с параметрами fee_edge_mult и ttl_min, чтобы улучшить результаты.",
+ "thoughts": "Система функционирует с незначительным убытком, дневная прибыль составляет -1.02. Необходимо проанализировать результаты и параметры, чтобы найти возможности для улучшения.",
  "params_applied": [
   {
    "param": "fee_edge_mult",
-   "value": 3.0,
-   "reason": "Уменьшить риск"
+   "value": 2.5,
+   "reason": "Попытка уменьшить убыток"
   },
   {
-   "param": "ttl_min",
-   "value": 420,
-   "reason": "Увеличить время жизни сделки"
+   "param": "vol_spike_min",
+   "value": 1.6,
+   "reason": "Попытка увеличить прибыль"
   }
  ],
  "experiments": [
@@ -21,31 +21,42 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 125,
-   "wr": 33.6,
-   "pnl": -21.67
+   "trades": 203,
+   "wr": 34.0,
+   "pnl": -33.03
   },
   {
    "name": "exp1",
    "params": {
     "fee_edge_mult": 2.5,
-    "ttl_min": 300
+    "vol_spike_min": 1.6
    },
    "score": -1000000000.0,
-   "trades": 141,
-   "wr": 31.2,
-   "pnl": -28.37
+   "trades": 202,
+   "wr": 30.7,
+   "pnl": -40.26
   },
   {
    "name": "exp2",
    "params": {
-    "fee_edge_mult": 3.5,
-    "ttl_min": 540
+    "atr_k": 0.8,
+    "rr": 2.0
    },
    "score": -1000000000.0,
-   "trades": 130,
-   "wr": 34.6,
-   "pnl": -20.33
+   "trades": 246,
+   "wr": 32.9,
+   "pnl": -38.95
+  },
+  {
+   "name": "exp3",
+   "params": {
+    "ttl_min": 300,
+    "max_concurrent": 2
+   },
+   "score": -1000000000.0,
+   "trades": 179,
+   "wr": 31.8,
+   "pnl": -30.84
   }
  ],
  "experiment_applied": [],
