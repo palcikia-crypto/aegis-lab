@@ -1,7 +1,7 @@
 {
  "equity": 954.3863887117466,
- "day_key": 20794,
- "day_start_equity": 958.3308542864368,
+ "day_key": 20795,
+ "day_start_equity": 954.3863887117466,
  "consec_losses": 5,
  "paused_until": 1796542739120,
  "halted_until": 0,
@@ -54,5 +54,5 @@
   "losses": 210,
   "pnl": -45.61361128825394
  },
- "updated": 1796687623867
+ "updated": 1796688035150
 }

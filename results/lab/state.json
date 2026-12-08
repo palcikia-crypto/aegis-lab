@@ -1,8 +1,8 @@
 {
  "phase": "evaluate",
- "steps": 4420,
- "llm_used": 6,
- "llm_day": "20261207",
+ "steps": 4421,
+ "llm_used": 0,
+ "llm_day": "20261208",
  "last_plan_ts": 1796613647489,
  "baseline_ts": 1794975621027,
  "baseline": {
@@ -50,7 +50,7 @@
    "note": "охота: пробой сжатого Donchian-канала"
   }
  ],
- "q_idx": 1,
+ "q_idx": 2,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
