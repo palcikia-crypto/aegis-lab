@@ -1,91 +1,24 @@
 {
- "generated_ts": 1796645250841,
+ "generated_ts": 1796686984683,
  "days": 30,
  "robust": false,
  "cfg_overrides": {},
  "best": {
   "params": {
    "atr_k": 0.6,
-   "vol_spike_min": 1.7
+   "vol_spike_min": 1.7,
+   "rr": 1.0,
+   "fee_edge_mult": 3.0
   },
-  "trades": 424,
-  "win_rate": 42.0,
-  "pnl": -50.23,
-  "profit_factor": 0.73,
-  "chunk_mean_pnl": -16.74,
-  "chunk_worst_pnl": -17.32,
+  "trades": 391,
+  "win_rate": 45.3,
+  "pnl": -63.78,
+  "profit_factor": 0.6,
+  "chunk_mean_pnl": -21.26,
+  "chunk_worst_pnl": -32.35,
   "score": -1000000000.0
  },
  "leaderboard": [
-  {
-   "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.7
-   },
-   "trades": 424,
-   "win_rate": 42.0,
-   "pnl": -50.23,
-   "profit_factor": 0.73,
-   "chunk_mean_pnl": -16.74,
-   "chunk_worst_pnl": -17.32,
-   "score": -1000000000.0
-  },
-  {
-   "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.7,
-    "rr": 1.5,
-    "fee_edge_mult": 3.0
-   },
-   "trades": 424,
-   "win_rate": 42.0,
-   "pnl": -50.23,
-   "profit_factor": 0.73,
-   "chunk_mean_pnl": -16.74,
-   "chunk_worst_pnl": -17.32,
-   "score": -1000000000.0
-  },
-  {
-   "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.7,
-    "rr": 2.0,
-    "fee_edge_mult": 3.0
-   },
-   "trades": 336,
-   "win_rate": 38.7,
-   "pnl": -51.56,
-   "profit_factor": 0.66,
-   "chunk_mean_pnl": -17.19,
-   "chunk_worst_pnl": -31.14,
-   "score": -1000000000.0
-  },
-  {
-   "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.2
-   },
-   "trades": 397,
-   "win_rate": 40.1,
-   "pnl": -52.32,
-   "profit_factor": 0.69,
-   "chunk_mean_pnl": -17.44,
-   "chunk_worst_pnl": -22.91,
-   "score": -1000000000.0
-  },
-  {
-   "params": {
-    "atr_k": 0.6,
-    "vol_spike_min": 1.4
-   },
-   "trades": 355,
-   "win_rate": 38.9,
-   "pnl": -54.82,
-   "profit_factor": 0.65,
-   "chunk_mean_pnl": -18.27,
-   "chunk_worst_pnl": -26.33,
-   "score": -1000000000.0
-  },
   {
    "params": {
     "atr_k": 0.6,
@@ -94,24 +27,80 @@
     "fee_edge_mult": 3.0
    },
    "trades": 391,
-   "win_rate": 45.0,
-   "pnl": -58.47,
-   "profit_factor": 0.63,
-   "chunk_mean_pnl": -19.49,
-   "chunk_worst_pnl": -22.3,
+   "win_rate": 45.3,
+   "pnl": -63.78,
+   "profit_factor": 0.6,
+   "chunk_mean_pnl": -21.26,
+   "chunk_worst_pnl": -32.35,
    "score": -1000000000.0
   },
   {
    "params": {
-    "atr_k": 0.8,
+    "atr_k": 0.6,
+    "vol_spike_min": 1.7,
+    "rr": 2.0,
+    "fee_edge_mult": 3.0
+   },
+   "trades": 386,
+   "win_rate": 37.6,
+   "pnl": -64.1,
+   "profit_factor": 0.63,
+   "chunk_mean_pnl": -21.37,
+   "chunk_worst_pnl": -26.65,
+   "score": -1000000000.0
+  },
+  {
+   "params": {
+    "atr_k": 0.6,
     "vol_spike_min": 1.7
    },
-   "trades": 377,
-   "win_rate": 36.1,
-   "pnl": -63.37,
-   "profit_factor": 0.55,
-   "chunk_mean_pnl": -21.12,
-   "chunk_worst_pnl": -24.72,
+   "trades": 247,
+   "win_rate": 34.4,
+   "pnl": -65.29,
+   "profit_factor": 0.48,
+   "chunk_mean_pnl": -21.76,
+   "chunk_worst_pnl": -27.42,
+   "score": -1000000000.0
+  },
+  {
+   "params": {
+    "atr_k": 0.6,
+    "vol_spike_min": 1.7,
+    "rr": 1.5,
+    "fee_edge_mult": 3.0
+   },
+   "trades": 247,
+   "win_rate": 34.4,
+   "pnl": -65.29,
+   "profit_factor": 0.48,
+   "chunk_mean_pnl": -21.76,
+   "chunk_worst_pnl": -27.42,
+   "score": -1000000000.0
+  },
+  {
+   "params": {
+    "atr_k": 0.6,
+    "vol_spike_min": 1.4
+   },
+   "trades": 242,
+   "win_rate": 35.1,
+   "pnl": -67.54,
+   "profit_factor": 0.45,
+   "chunk_mean_pnl": -22.51,
+   "chunk_worst_pnl": -25.97,
+   "score": -1000000000.0
+  },
+  {
+   "params": {
+    "atr_k": 0.6,
+    "vol_spike_min": 1.2
+   },
+   "trades": 256,
+   "win_rate": 34.4,
+   "pnl": -68.76,
+   "profit_factor": 0.46,
+   "chunk_mean_pnl": -22.92,
+   "chunk_worst_pnl": -25.6,
    "score": -1000000000.0
   },
   {
@@ -121,12 +110,12 @@
     "rr": 1.0,
     "fee_edge_mult": 2.0
    },
-   "trades": 421,
-   "win_rate": 44.7,
-   "pnl": -69.58,
-   "profit_factor": 0.59,
-   "chunk_mean_pnl": -23.19,
-   "chunk_worst_pnl": -27.86,
+   "trades": 276,
+   "win_rate": 39.1,
+   "pnl": -70.81,
+   "profit_factor": 0.44,
+   "chunk_mean_pnl": -23.6,
+   "chunk_worst_pnl": -33.09,
    "score": -1000000000.0
   },
   {
@@ -136,38 +125,12 @@
     "rr": 2.0,
     "fee_edge_mult": 2.0
    },
-   "trades": 327,
-   "win_rate": 35.2,
-   "pnl": -74.75,
-   "profit_factor": 0.53,
-   "chunk_mean_pnl": -24.92,
-   "chunk_worst_pnl": -29.8,
-   "score": -1000000000.0
-  },
-  {
-   "params": {
-    "atr_k": 0.8,
-    "vol_spike_min": 1.4
-   },
-   "trades": 417,
-   "win_rate": 35.5,
-   "pnl": -76.48,
-   "profit_factor": 0.53,
-   "chunk_mean_pnl": -25.49,
-   "chunk_worst_pnl": -43.51,
-   "score": -1000000000.0
-  },
-  {
-   "params": {
-    "atr_k": 0.8,
-    "vol_spike_min": 1.2
-   },
-   "trades": 515,
-   "win_rate": 37.1,
-   "pnl": -78.8,
-   "profit_factor": 0.56,
-   "chunk_mean_pnl": -26.27,
-   "chunk_worst_pnl": -34.6,
+   "trades": 231,
+   "win_rate": 31.2,
+   "pnl": -72.24,
+   "profit_factor": 0.4,
+   "chunk_mean_pnl": -24.08,
+   "chunk_worst_pnl": -31.52,
    "score": -1000000000.0
   },
   {
@@ -177,56 +140,95 @@
     "rr": 1.5,
     "fee_edge_mult": 2.0
    },
-   "trades": 360,
-   "win_rate": 33.9,
-   "pnl": -84.89,
-   "profit_factor": 0.5,
-   "chunk_mean_pnl": -28.3,
-   "chunk_worst_pnl": -37.68,
+   "trades": 370,
+   "win_rate": 39.2,
+   "pnl": -73.8,
+   "profit_factor": 0.54,
+   "chunk_mean_pnl": -24.6,
+   "chunk_worst_pnl": -35.99,
+   "score": -1000000000.0
+  },
+  {
+   "params": {
+    "atr_k": 0.8,
+    "vol_spike_min": 1.7
+   },
+   "trades": 264,
+   "win_rate": 27.3,
+   "pnl": -75.35,
+   "profit_factor": 0.36,
+   "chunk_mean_pnl": -25.12,
+   "chunk_worst_pnl": -30.61,
+   "score": -1000000000.0
+  },
+  {
+   "params": {
+    "atr_k": 0.8,
+    "vol_spike_min": 1.4
+   },
+   "trades": 552,
+   "win_rate": 37.1,
+   "pnl": -81.23,
+   "profit_factor": 0.6,
+   "chunk_mean_pnl": -27.08,
+   "chunk_worst_pnl": -34.67,
+   "score": -1000000000.0
+  },
+  {
+   "params": {
+    "atr_k": 0.8,
+    "vol_spike_min": 1.2
+   },
+   "trades": 338,
+   "win_rate": 30.8,
+   "pnl": -82.01,
+   "profit_factor": 0.43,
+   "chunk_mean_pnl": -27.34,
+   "chunk_worst_pnl": -34.05,
    "score": -1000000000.0
   }
  ],
  "combo_stats": {
   "baseline|range": {
-   "n": 75,
-   "ewma": -0.5059
-  },
-  "trend_follow|trend_up": {
-   "n": 122,
-   "ewma": -0.6228
-  },
-  "baseline|volatile": {
-   "n": 35,
-   "ewma": -0.5022
+   "n": 102,
+   "ewma": -0.0564
   },
   "trend_follow|trend_down": {
-   "n": 172,
-   "ewma": -0.356
+   "n": 145,
+   "ewma": -0.4334
+  },
+  "baseline|volatile": {
+   "n": 49,
+   "ewma": -0.4089
   },
   "baseline|trend_down": {
-   "n": 80,
-   "ewma": -0.5284
+   "n": 63,
+   "ewma": -0.4345
   },
   "baseline|trend_up": {
-   "n": 107,
-   "ewma": -0.3595
+   "n": 41,
+   "ewma": -0.5136
+  },
+  "trend_follow|trend_up": {
+   "n": 76,
+   "ewma": -0.414
   },
   "mean_reversion|range": {
-   "n": 32,
-   "ewma": -0.3881
-  },
-  "breakout|trend_up": {
-   "n": 16,
-   "ewma": -0.4153
+   "n": 17,
+   "ewma": -0.4687
   },
   "breakout|volatile": {
-   "n": 15,
-   "ewma": -0.4213
+   "n": 22,
+   "ewma": -0.3541
   },
   "breakout|trend_down": {
-   "n": 16,
-   "ewma": -0.4719
+   "n": 34,
+   "ewma": -0.466
+  },
+  "breakout|trend_up": {
+   "n": 15,
+   "ewma": -0.5127
   }
  },
- "elapsed_s": 1128.3
+ "elapsed_s": 1161.2
 }
