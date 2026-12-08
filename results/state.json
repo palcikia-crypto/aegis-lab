@@ -39,6 +39,74 @@
     "atr_pct": 0.17,
     "ts": 1796730600000
    }
+  },
+  {
+   "id": "BTCUSDT-1796731275739",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "entry": 47733.4,
+   "dist": 166.995,
+   "rr": 1.8,
+   "tp": 47432.809,
+   "sl": 47900.395,
+   "qty": 0.004,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796731275739,
+   "expires_ts": 1796731995739,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 47733.4,
+    "ema_fast": 47805.471111,
+    "ema_slow": 47834.05368,
+    "momentum": -106.0,
+    "vol_spike": 3.689,
+    "atr15": 238.564286,
+    "rsi14": 31.67,
+    "bb_z": -2.851,
+    "don_hi": 48010.0,
+    "don_lo": 47216.3,
+    "adx15": 18.19,
+    "atr_pct": 0.106,
+    "ts": 1796731200000
+   }
+  },
+  {
+   "id": "SOXLUSDT-1796731275739",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "entry": 35.25,
+   "dist": 0.2535,
+   "rr": 1.8,
+   "tp": 34.7937,
+   "sl": 35.5035,
+   "qty": 3.04,
+   "risk": 0.9,
+   "ttl": 720,
+   "opened_ts": 1796731275739,
+   "expires_ts": 1796731995739,
+   "status": "open",
+   "source": "okx",
+   "strategy": "baseline",
+   "regime": "range",
+   "features": {
+    "close": 35.25,
+    "ema_fast": 35.368222,
+    "ema_slow": 35.399784,
+    "momentum": -0.11,
+    "vol_spike": 5.644,
+    "atr15": 0.362143,
+    "rsi14": 40.0,
+    "bb_z": -2.336,
+    "don_hi": 35.96,
+    "don_lo": 34.69,
+    "adx15": 13.31,
+    "atr_pct": 0.468,
+    "ts": 1796731200000
+   }
   }
  ],
  "stats": {
@@ -47,7 +115,7 @@
   "losses": 271,
   "pnl": -49.96502339206698
  },
- "updated": 1796730739251,
+ "updated": 1796731298493,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
