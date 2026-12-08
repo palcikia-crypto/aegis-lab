@@ -1,25 +1,15 @@
 {
- "ts": "2026-12-08 12:01 UTC",
+ "ts": "2026-12-08 12:14 UTC",
  "books": {
-  "BTCUSDT": {
-   "symbol": "BTCUSDT",
-   "bid": 47730.1,
-   "ask": 47730.2,
-   "spread_bps": 0.02,
-   "imbalance": -0.411,
-   "depth_bid_usd": 4481379,
-   "depth_ask_usd": 10725931,
-   "ts": 1796731298257
-  },
-  "SOXLUSDT": {
-   "symbol": "SOXLUSDT",
-   "bid": 35.25,
-   "ask": 35.26,
-   "spread_bps": 2.84,
-   "imbalance": 0.026,
-   "depth_bid_usd": 747536,
-   "depth_ask_usd": 710781,
-   "ts": 1796731298492
+  "SNDKUSDT": {
+   "symbol": "SNDKUSDT",
+   "bid": 92.0,
+   "ask": 92.01,
+   "spread_bps": 1.09,
+   "imbalance": 0.409,
+   "depth_bid_usd": 373240,
+   "depth_ask_usd": 156732,
+   "ts": 1796732049060
   }
  }
 }
