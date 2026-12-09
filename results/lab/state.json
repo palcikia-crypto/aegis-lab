@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4718,
+ "steps": 4719,
  "llm_used": 6,
  "llm_day": "20261209",
  "last_plan_ts": 1796800254522,
@@ -25,32 +25,8 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "pack_scalp",
-   "params": {
-    "s_scalp": 1,
-    "ttl_min": 180,
-    "ttl_max": 300
-   },
-   "note": "охота: pack скальпинга на спокойном рынке"
-  },
-  {
-   "name": "pack_pump_fade",
-   "params": {
-    "s_pump_fade": 1
-   },
-   "note": "охота: фейд пампов/дампов на аномальном объёме"
-  },
-  {
-   "name": "pack_squeeze_break",
-   "params": {
-    "s_squeeze_break": 1
-   },
-   "note": "охота: пробой сжатого Donchian-канала"
-  }
- ],
- "q_idx": 2,
+ "queue": [],
+ "q_idx": 0,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
@@ -86,15 +62,15 @@
  "ckpts": 1,
  "pending": null,
  "triggers": {
-  "ml_shift": 1796763055093,
+  "ml_shift": 1796831913549,
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796808908464,
   "ml_weak": 1795951883450,
   "realism_mismatch": 1796830292852,
   "deep_scan_fail": 1796405666932
  },
- "ml_seen_ts": 1796739245433,
- "ml_last_auc": 0.552,
+ "ml_seen_ts": 1796831719565,
+ "ml_last_auc": 0.513,
  "patterns_seen_ts": "2026-12-09 15:38 UTC",
  "hunt_clean": 2,
  "last_escalation": "realism_mismatch",
