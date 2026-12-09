@@ -1,53 +1,53 @@
 {
- "equity": 941.6060559598822,
+ "equity": 943.1220541682121,
  "day_key": 20796,
  "day_start_equity": 947.8287972531393,
- "consec_losses": 3,
+ "consec_losses": 0,
  "paused_until": 1796840883374,
  "halted_until": 0,
  "positions": [
   {
-   "id": "ZECUSDT-1796859741638",
+   "id": "ZECUSDT-1796860107947",
    "symbol": "ZECUSDT",
    "side": "long",
-   "entry": 783.63,
-   "dist": 6.1845,
+   "entry": 792.35,
+   "dist": 6.5195,
    "rr": 1.8,
-   "tp": 794.7621,
-   "sl": 777.4455,
-   "qty": 0.15,
+   "tp": 804.0851,
+   "sl": 785.8305,
+   "qty": 0.14,
    "risk": 1.1,
    "ttl": 660,
-   "opened_ts": 1796859741638,
-   "expires_ts": 1796860401638,
+   "opened_ts": 1796860107947,
+   "expires_ts": 1796860767947,
    "status": "open",
    "source": "okx",
    "strategy": "breakout",
    "regime": "trend_up",
    "features": {
-    "close": 783.63,
-    "ema_fast": 779.203333,
-    "ema_slow": 775.81658,
-    "momentum": 10.22,
-    "vol_spike": 2.353,
-    "atr15": 8.835,
-    "rsi14": 79.33,
-    "bb_z": 2.104,
-    "don_hi": 778.15,
+    "close": 792.35,
+    "ema_fast": 786.229111,
+    "ema_slow": 780.317965,
+    "momentum": 13.58,
+    "vol_spike": 3.44,
+    "atr15": 9.313571,
+    "rsi14": 87.74,
+    "bb_z": 1.873,
+    "don_hi": 789.34,
     "don_lo": 729.38,
-    "adx15": 25.04,
-    "atr_pct": 0.83,
-    "ts": 1796859660000
+    "adx15": 26.65,
+    "atr_pct": 0.468,
+    "ts": 1796860020000
    }
   }
  ],
  "stats": {
-  "trades": 509,
-  "wins": 222,
+  "trades": 510,
+  "wins": 223,
   "losses": 287,
-  "pnl": -58.393944040117994
+  "pnl": -56.87794583178798
  },
- "updated": 1796859767289,
+ "updated": 1796860132727,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -57,7 +57,7 @@
   "baseline|range": {
    "n": 214,
    "ewma": -0.3563,
-   "blocked": 18
+   "blocked": 19
   },
   "trend_follow|trend_down": {
    "n": 30,
@@ -95,8 +95,8 @@
    "blocked": 7
   },
   "breakout|trend_up": {
-   "n": 22,
-   "ewma": -0.1553
+   "n": 23,
+   "ewma": 0.0747
   }
  }
 }
