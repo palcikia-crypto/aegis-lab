@@ -1,14 +1,14 @@
 {
  "summary": {
-  "updated": "2026-12-09 11:01 UTC",
-  "trades": 138,
-  "recorded_total": -26.803,
-  "real_total": -24.612,
-  "realism_bias": 2.191,
-  "avg_bias": 0.016,
+  "updated": "2026-12-09 11:06 UTC",
+  "trades": 150,
+  "recorded_total": -29.537,
+  "real_total": -27.568,
+  "realism_bias": 1.969,
+  "avg_bias": 0.013,
   "ambiguous": 0,
-  "kind_mismatch": 5,
-  "errors": 355
+  "kind_mismatch": 6,
+  "errors": 0
  },
  "trades": [
   {
@@ -1664,6 +1664,150 @@
    "kind_real": "timeout",
    "pnl_recorded": -0.3991,
    "pnl_real": -0.4752,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ZECUSDT-1796732474180",
+   "symbol": "ZECUSDT",
+   "side": "long",
+   "opened": "12-08 12:21",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.9046,
+   "pnl_real": -0.4913,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SNDKUSDT-1796732026178",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "opened": "12-08 12:13",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.9301,
+   "pnl_real": -0.9612,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1796731275739",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "opened": "12-08 12:01",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.2759,
+   "pnl_real": 0.337,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1796731275739",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "12-08 12:01",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.9358,
+   "pnl_real": -1.0257,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1796730714112",
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "opened": "12-08 11:51",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.2884,
+   "pnl_real": 0.3219,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1796728776745",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "opened": "12-08 11:19",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.2233,
+   "pnl_real": 0.0769,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1796728379428",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "opened": "12-08 11:12",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.317,
+   "pnl_real": 0.3171,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1796728379428",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "opened": "12-08 11:12",
+   "status_recorded": "win",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.9288,
+   "pnl_real": 0.5287,
+   "ambiguous": false,
+   "match": false
+  },
+  {
+   "id": "SNDKUSDT-1796727585554",
+   "symbol": "SNDKUSDT",
+   "side": "short",
+   "opened": "12-08 10:59",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.9297,
+   "pnl_real": -0.9603,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ZECUSDT-1796726702329",
+   "symbol": "ZECUSDT",
+   "side": "short",
+   "opened": "12-08 10:45",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.9187,
+   "pnl_real": -1.0261,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1796724267121",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "opened": "12-08 10:04",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.9208,
+   "pnl_real": -0.8715,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOXLUSDT-1796723352223",
+   "symbol": "SOXLUSDT",
+   "side": "short",
+   "opened": "12-08 09:49",
+   "status_recorded": "win",
+   "kind_real": "win",
+   "pnl_recorded": 1.2192,
+   "pnl_real": 0.7983,
    "ambiguous": false,
    "match": true
   }

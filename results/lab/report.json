@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-09 11:02 UTC",
- "phase": "cooldown",
- "steps": 4671,
+ "ts": "2026-12-09 11:07 UTC",
+ "phase": "deep_scan",
+ "steps": 4672,
  "llm_used_today": 6,
  "llm_day_limit": 6,
  "queue_left": 0,
@@ -22,7 +22,7 @@
  },
  "promoted": [],
  "last": {
-  "idle": true
+  "deep_scan": "fail"
  },
  "patterns": {
   "count": 0,
@@ -30,14 +30,14 @@
   "top": []
  },
  "deep_scan": {
-  "ts": "2026-12-06 00:16 UTC",
+  "ts": "2026-12-09 11:07 UTC",
   "verdict": "fail",
   "days": 90,
   "tf": "15m",
   "score_base": -1000000000.0,
   "score_best": -1000000000.0,
-  "trades_base": 86,
-  "trades_best": 115
+  "trades_base": 189,
+  "trades_best": 141
  },
  "paper": {
   "equity": 954.29,
@@ -48,11 +48,11 @@
   "active_pack": "risk_reduction"
  },
  "paper_realcheck": {
-  "updated": "2026-12-09 11:02 UTC",
-  "trades": 22,
-  "real_total": -9.955,
-  "recorded_total": -10.436,
-  "avg_bias": 0.022
+  "updated": "2026-12-09 11:06 UTC",
+  "trades": 24,
+  "real_total": -9.668,
+  "recorded_total": -10.401,
+  "avg_bias": 0.031
  },
  "escalation": {
   "kind": "realism_mismatch",
