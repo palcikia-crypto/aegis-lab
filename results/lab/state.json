@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 4596,
- "llm_used": 3,
+ "phase": "evaluate",
+ "steps": 4597,
+ "llm_used": 4,
  "llm_day": "20261209",
- "last_plan_ts": 1796781022917,
+ "last_plan_ts": 1796783907586,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,30 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction",
+   "params": {
+    "risk_per_trade": 0.8,
+    "loss_streak_pause": 7
+   },
+   "module": null,
+   "note": "Снижение риска и увеличение паузы после серии проигрышей",
+   "rejected": []
+  },
+  {
+   "name": "signal_filter",
+   "params": {
+    "fee_edge_mult": 3.0
+   },
+   "module": {
+    "name": "signal_filter",
+    "error": "синтаксис: 'return' outside function (<ai-module>, line 5)"
+   },
+   "note": "Добавление модуля-фильтра для сигналов",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
