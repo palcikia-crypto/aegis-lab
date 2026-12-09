@@ -1,9 +1,9 @@
 {
- "phase": "cooldown",
- "steps": 4573,
- "llm_used": 6,
- "llm_day": "20261208",
- "last_plan_ts": 1796708665754,
+ "phase": "evaluate",
+ "steps": 4574,
+ "llm_used": 1,
+ "llm_day": "20261209",
+ "last_plan_ts": 1796774488142,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,18 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "fee_edge_mult": 3.0,
+    "loss_streak_pause": 7
+   },
+   "module": null,
+   "note": "Увеличение паузы после серии проигрышей и снижение комиссии",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
@@ -73,7 +84,7 @@
  "ml_last_auc": 0.552,
  "patterns_seen_ts": "2026-12-08 21:46 UTC",
  "hunt_clean": 0,
- "last_escalation": "realism_mismatch",
+ "last_escalation": null,
  "deep_scan": {
   "ts": "2026-12-06 00:16 UTC",
   "days": 90,

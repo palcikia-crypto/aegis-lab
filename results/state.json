@@ -1,7 +1,7 @@
 {
  "equity": 947.8287972531393,
- "day_key": 20795,
- "day_start_equity": 951.7910118979468,
+ "day_key": 20796,
+ "day_start_equity": 947.8287972531393,
  "consec_losses": 2,
  "paused_until": 1796670712943,
  "halted_until": 0,
@@ -12,7 +12,7 @@
   "losses": 274,
   "pnl": -52.17120274686086
  },
- "updated": 1796773933950,
+ "updated": 1796774464740,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -22,7 +22,7 @@
   "baseline|range": {
    "n": 214,
    "ewma": -0.3563,
-   "blocked": 18
+   "blocked": 19
   },
   "trend_follow|trend_down": {
    "n": 30,
