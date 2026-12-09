@@ -1,79 +1,11 @@
 {
- "equity": 945.6780861513478,
+ "equity": 944.5783287430828,
  "day_key": 20796,
  "day_start_equity": 947.8287972531393,
- "consec_losses": 4,
- "paused_until": 1796670712943,
+ "consec_losses": 0,
+ "paused_until": 1796840883374,
  "halted_until": 0,
  "positions": [
-  {
-   "id": "SOXLUSDT-1796836375447",
-   "symbol": "SOXLUSDT",
-   "side": "short",
-   "entry": 34.38,
-   "dist": 0.58,
-   "rr": 1.8,
-   "tp": 33.336,
-   "sl": 34.96,
-   "qty": 1.77,
-   "risk": 1.1,
-   "ttl": 660,
-   "opened_ts": 1796836375447,
-   "expires_ts": 1796837035447,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 34.38,
-    "ema_fast": 34.481333,
-    "ema_slow": 34.5129,
-    "momentum": -0.11,
-    "vol_spike": 3.393,
-    "atr15": 0.828571,
-    "rsi14": 49.09,
-    "bb_z": -1.195,
-    "don_hi": 35.68,
-    "don_lo": 30.67,
-    "adx15": 45.64,
-    "atr_pct": 0.34,
-    "ts": 1796836320000
-   }
-  },
-  {
-   "id": "SNDKUSDT-1796836375447",
-   "symbol": "SNDKUSDT",
-   "side": "short",
-   "entry": 91.51,
-   "dist": 1.006,
-   "rr": 1.8,
-   "tp": 89.6992,
-   "sl": 92.516,
-   "qty": 0.985,
-   "risk": 1.1,
-   "ttl": 660,
-   "opened_ts": 1796836375447,
-   "expires_ts": 1796837035447,
-   "status": "open",
-   "source": "okx",
-   "strategy": "baseline",
-   "regime": "trend_down",
-   "features": {
-    "close": 91.51,
-    "ema_fast": 91.886,
-    "ema_slow": 92.01303,
-    "momentum": -0.51,
-    "vol_spike": 3.118,
-    "atr15": 1.437143,
-    "rsi14": 38.86,
-    "bb_z": -2.028,
-    "don_hi": 94.51,
-    "don_lo": 85.25,
-    "adx15": 43.73,
-    "atr_pct": 0.766,
-    "ts": 1796836320000
-   }
-  },
   {
    "id": "SOLUSDT-1796836865361",
    "symbol": "SOLUSDT",
@@ -110,12 +42,12 @@
   }
  ],
  "stats": {
-  "trades": 499,
+  "trades": 501,
   "wins": 220,
-  "losses": 279,
-  "pnl": -54.32191384865242
+  "losses": 281,
+  "pnl": -55.42167125691741
  },
- "updated": 1796836886963,
+ "updated": 1796837307544,
  "adapt": {
   "mean_reversion|range": {
    "n": 93,
@@ -143,8 +75,8 @@
    "blocked": 9
   },
   "baseline|trend_down": {
-   "n": 87,
-   "ewma": -0.1826,
+   "n": 89,
+   "ewma": -0.2715,
    "blocked": 0
   },
   "baseline|volatile": {
