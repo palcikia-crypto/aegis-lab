@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4582,
+ "steps": 4583,
  "llm_used": 2,
  "llm_day": "20261209",
  "last_plan_ts": 1796777195409,
@@ -25,27 +25,8 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "увеличение_fee_edge_mult",
-   "params": {
-    "fee_edge_mult": 3.0
-   },
-   "module": null,
-   "note": "Повышение прибыльности сделок",
-   "rejected": []
-  },
-  {
-   "name": "уменьшение_loss_streak_pause",
-   "params": {
-    "loss_streak_pause": 4
-   },
-   "module": null,
-   "note": "Уменьшение паузы после серии проигрышей",
-   "rejected": []
-  }
- ],
- "q_idx": 1,
+ "queue": [],
+ "q_idx": 0,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
@@ -85,7 +66,7 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796766812024,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796770522212,
+  "realism_mismatch": 1796778079764,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1796739245433,
