@@ -5,6 +5,6 @@
  "atr_k": 0.7,
  "ttl_max": 660,
  "loss_streak_pause": 6,
- "risk_per_trade": 0.8,
+ "risk_per_trade": 0.9,
  "rr": 1.8
 }
