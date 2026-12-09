@@ -2,10 +2,10 @@
  "symbols": [
   "BTCUSDT",
   "ETHUSDT",
-  "ZECUSDT",
   "SOXLUSDT",
+  "ZECUSDT",
   "SOLUSDT",
   "SNDKUSDT"
  ],
- "ts": 1796806258893
+ "ts": 1796849502545
 }
