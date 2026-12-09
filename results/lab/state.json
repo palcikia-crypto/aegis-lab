@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 4636,
- "llm_used": 5,
+ "phase": "evaluate",
+ "steps": 4637,
+ "llm_used": 6,
  "llm_day": "20261209",
- "last_plan_ts": 1796785610516,
+ "last_plan_ts": 1796800254522,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,22 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_v2",
+   "params": {
+    "fee_edge_mult": 3.2,
+    "ttl_min": 480,
+    "ttl_max": 720,
+    "max_concurrent": 2,
+    "risk_per_trade": 0.6,
+    "loss_streak_pause": 7
+   },
+   "module": null,
+   "note": "Усовершенствование параметров для повышения реализма и прибыльности",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
@@ -66,7 +81,7 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796766812024,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796792977756,
+  "realism_mismatch": 1796800254399,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1796739245433,
