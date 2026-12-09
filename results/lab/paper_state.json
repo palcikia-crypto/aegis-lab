@@ -45,7 +45,7 @@
   "baseline|trend_up": {
    "n": 40,
    "ewma": -0.4157,
-   "blocked": 38
+   "blocked": 39
   }
  },
  "stats": {
@@ -54,5 +54,5 @@
   "losses": 212,
   "pnl": -46.18379922411894
  },
- "updated": 1796805515178
+ "updated": 1796805906050
 }
