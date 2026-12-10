@@ -1,9 +1,9 @@
 {
- "phase": "cooldown",
- "steps": 4808,
- "llm_used": 2,
+ "phase": "evaluate",
+ "steps": 4809,
+ "llm_used": 3,
  "llm_day": "20261210",
- "last_plan_ts": 1796864030526,
+ "last_plan_ts": 1796866813459,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,29 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "fee_edge_mult": 3.0,
+    "loss_streak_pause": 5,
+    "atr_k": 0.8
+   },
+   "module": null,
+   "note": "Увеличение коэффициента fee_edge_mult и уменьшение значения loss_streak_pause",
+   "rejected": []
+  },
+  {
+   "name": "signal_filter",
+   "params": {},
+   "module": {
+    "name": "signal_filter_module",
+    "error": "не исполняется: __import__ not found"
+   },
+   "note": "Добавление модуля-фильтра для сигналов",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
