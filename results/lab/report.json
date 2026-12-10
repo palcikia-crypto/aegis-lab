@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-10 04:28 UTC",
- "phase": "deep_scan",
- "steps": 4834,
+ "ts": "2026-12-10 04:35 UTC",
+ "phase": "evaluate",
+ "steps": 4835,
  "llm_used_today": 6,
  "llm_day_limit": 6,
- "queue_left": 0,
+ "queue_left": 3,
  "checkpoints": 1,
  "baseline": {
   "score": -1000000000.0,
@@ -21,10 +21,12 @@
   "note": "Снижение риска и увеличение паузы после серии проигрышей"
  },
  "promoted": [],
- "last": {},
+ "last": {
+  "hunt": 3
+ },
  "patterns": {
   "count": 0,
-  "ts": "2026-12-10 01:07 UTC",
+  "ts": "2026-12-10 04:35 UTC",
   "top": []
  },
  "deep_scan": {
@@ -46,7 +48,7 @@
   "active_pack": "risk_reduction"
  },
  "paper_realcheck": {
-  "updated": "2026-12-10 04:27 UTC",
+  "updated": "2026-12-10 04:34 UTC",
   "trades": 28,
   "real_total": -11.201,
   "recorded_total": -11.449,
