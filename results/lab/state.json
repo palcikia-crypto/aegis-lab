@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4809,
+ "steps": 4810,
  "llm_used": 3,
  "llm_day": "20261210",
  "last_plan_ts": 1796866813459,
@@ -48,7 +48,7 @@
    "rejected": []
   }
  ],
- "q_idx": 0,
+ "q_idx": 1,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
