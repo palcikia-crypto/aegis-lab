@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4816,
+ "steps": 4817,
  "llm_used": 4,
  "llm_day": "20261210",
  "last_plan_ts": 1796869682630,
@@ -25,22 +25,7 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_reduction_2",
-   "params": {
-    "fee_edge_mult": 3.0,
-    "ttl_min": 480,
-    "ttl_max": 720,
-    "max_concurrent": 2,
-    "risk_per_trade": 0.8,
-    "loss_streak_pause": 7
-   },
-   "module": null,
-   "note": "Уменьшение риска и увеличение паузы после серии проигрышей",
-   "rejected": []
-  }
- ],
+ "queue": [],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
