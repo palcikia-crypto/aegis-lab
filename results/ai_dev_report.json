@@ -1,19 +1,14 @@
 {
- "ts": "2026-12-10 00:51:21 UTC",
+ "ts": "2026-12-10 01:53:52 UTC",
  "ok": true,
- "latency_s": 6.6,
+ "latency_s": 5.1,
  "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Система торгуется с небольшим убытком, последние сделки в основном убыточные. Риск на сделку немного выше 1 USDT. Необходимо скорректировать параметры, чтобы минимизировать убытки и повысить эффективность сделок.",
+ "thoughts": "Система торгуется с небольшим убытком, последние сделки в основном убыточные. Риск на сделку немного выше 1 USDT. Необходимо скорректировать параметры, чтобы улучшить результаты.",
  "params_applied": [
   {
-   "param": "fee_edge_mult",
-   "value": 2.2,
-   "reason": "Уменьшить риск убытков"
-  },
-  {
-   "param": "ttl_min",
-   "value": 540,
-   "reason": "Увеличить время жизни сделки"
+   "param": "risk_per_trade",
+   "value": 1.0,
+   "reason": "Снижение риска на сделку"
   }
  ],
  "experiments": [
@@ -21,52 +16,34 @@
    "name": "baseline (текущий)",
    "params": {},
    "score": -1000000000.0,
-   "trades": 159,
-   "wr": 34.6,
-   "pnl": -28.38
+   "trades": 165,
+   "wr": 31.5,
+   "pnl": -39.59
   },
   {
    "name": "exp1",
    "params": {
-    "fee_edge_mult": 2.2,
-    "ttl_min": 540,
-    "ttl_max": 720
+    "fee_edge_mult": 2.5,
+    "vol_spike_min": 1.6
    },
    "score": -1000000000.0,
-   "trades": 174,
-   "wr": 33.3,
-   "pnl": -33.34
+   "trades": 144,
+   "wr": 32.6,
+   "pnl": -36.61
   },
   {
    "name": "exp2",
    "params": {
-    "max_concurrent": 2,
-    "risk_per_trade": 1.0,
-    "loss_streak_pause": 5
+    "atr_k": 0.8,
+    "rr": 2.2
    },
    "score": -1000000000.0,
-   "trades": 221,
-   "wr": 35.3,
-   "pnl": -34.5
-  },
-  {
-   "name": "exp3",
-   "params": {
-    "atr_k": 0.65,
-    "rr": 1.7,
-    "vol_spike_min": 1.4
-   },
-   "score": -1000000000.0,
-   "trades": 171,
-   "wr": 38.0,
-   "pnl": -26.68
+   "trades": 197,
+   "wr": 32.0,
+   "pnl": -47.48
   }
  ],
  "experiment_applied": [],
- "module": {
-  "ok": false,
-  "error": "нет NAME (str, snake_case)",
-  "purpose": "Фильтр рискованных сделок"
- },
+ "module": null,
  "modules_active": 0
 }

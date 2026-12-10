@@ -1,6 +1,6 @@
 {
  "phase": "evaluate",
- "steps": 4810,
+ "steps": 4811,
  "llm_used": 3,
  "llm_day": "20261210",
  "last_plan_ts": 1796866813459,
@@ -25,30 +25,8 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [
-  {
-   "name": "risk_reduction_2",
-   "params": {
-    "fee_edge_mult": 3.0,
-    "loss_streak_pause": 5,
-    "atr_k": 0.8
-   },
-   "module": null,
-   "note": "Увеличение коэффициента fee_edge_mult и уменьшение значения loss_streak_pause",
-   "rejected": []
-  },
-  {
-   "name": "signal_filter",
-   "params": {},
-   "module": {
-    "name": "signal_filter_module",
-    "error": "не исполняется: __import__ not found"
-   },
-   "note": "Добавление модуля-фильтра для сигналов",
-   "rejected": []
-  }
- ],
- "q_idx": 1,
+ "queue": [],
+ "q_idx": 0,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
@@ -88,7 +66,7 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796842902381,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1796860350453,
+  "realism_mismatch": 1796867814613,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1796831719565,
