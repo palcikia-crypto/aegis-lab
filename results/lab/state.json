@@ -1,9 +1,9 @@
 {
- "phase": "deep_scan",
- "steps": 4822,
- "llm_used": 4,
+ "phase": "evaluate",
+ "steps": 4823,
+ "llm_used": 5,
  "llm_day": "20261210",
- "last_plan_ts": 1796869682630,
+ "last_plan_ts": 1796872560321,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,25 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "fee_edge_mult": 3.0,
+    "ttl_min": 480,
+    "ttl_max": 720,
+    "max_concurrent": 2,
+    "risk_per_trade": 0.6,
+    "loss_streak_pause": 7
+   },
+   "module": {
+    "name": "filter_by_atr",
+    "error": "нет NAME (str, snake_case)"
+   },
+   "note": "Уменьшить количество одновременных сделок и добавить фильтр по ATR",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
