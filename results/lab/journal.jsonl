@@ -687921,3 +687921,5 @@
 {"ts": "2026-12-11 03:05 UTC", "event": "paper_open", "symbol": "SNDKUSDT", "side": "long", "strategy": "baseline", "detail": "equity 954.15"}
 {"ts": "2026-12-11 03:05 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -11.12"}
 {"ts": "2026-12-11 03:05 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}
+{"ts": "2026-12-12 14:14 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -12.41"}
+{"ts": "2026-12-12 14:14 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}
