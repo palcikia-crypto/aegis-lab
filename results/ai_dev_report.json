@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-12 16:37:50 UTC",
+ "ts": "2026-12-13 06:02:09 UTC",
  "ok": false,
- "latency_s": 0.6,
+ "latency_s": 0.4,
  "error": "HTTP Error 429: Too Many Requests"
 }
