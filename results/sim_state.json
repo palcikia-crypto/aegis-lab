@@ -1,68 +1,68 @@
 {
- "equity": 817.8828007947426,
+ "equity": 791.3020381852384,
  "day_key": 20801,
- "day_start_equity": 817.8709556288262,
- "consec_losses": 4,
- "paused_until": 1796960100000,
+ "day_start_equity": 798.0437268317728,
+ "consec_losses": 0,
+ "paused_until": 1797275760000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
-  "trend_follow|trend_down": {
-   "n": 250,
-   "ewma": -0.4834,
-   "blocked": 22
-  },
   "baseline|trend_down": {
-   "n": 184,
-   "ewma": -0.4263,
-   "blocked": 13
-  },
-  "baseline|range": {
-   "n": 269,
-   "ewma": -0.359,
-   "blocked": 10
-  },
-  "baseline|trend_up": {
-   "n": 97,
-   "ewma": -0.61,
-   "blocked": 22
+   "n": 264,
+   "ewma": -0.5273,
+   "blocked": 25
   },
   "trend_follow|trend_up": {
-   "n": 94,
-   "ewma": -0.4726,
-   "blocked": 20
+   "n": 127,
+   "ewma": -0.505,
+   "blocked": 1
   },
-  "mean_reversion|range": {
+  "trend_follow|trend_down": {
+   "n": 258,
+   "ewma": -0.4428,
+   "blocked": 22
+  },
+  "baseline|trend_up": {
    "n": 106,
-   "ewma": -0.3743,
-   "blocked": 37
+   "ewma": -0.4504,
+   "blocked": 11
   },
   "baseline|volatile": {
-   "n": 47,
-   "ewma": -0.4591,
-   "blocked": 32
-  },
-  "breakout|volatile": {
-   "n": 13,
-   "ewma": -0.4502,
-   "blocked": 6
-  },
-  "breakout|trend_up": {
-   "n": 69,
-   "ewma": 0.2166,
+   "n": 61,
+   "ewma": -0.5598,
    "blocked": 0
   },
+  "baseline|range": {
+   "n": 405,
+   "ewma": -0.502,
+   "blocked": 8
+  },
+  "mean_reversion|range": {
+   "n": 20,
+   "ewma": -0.3702,
+   "blocked": 15
+  },
+  "breakout|volatile": {
+   "n": 15,
+   "ewma": -0.4457,
+   "blocked": 14
+  },
+  "breakout|trend_up": {
+   "n": 55,
+   "ewma": -0.4344,
+   "blocked": 7
+  },
   "breakout|trend_down": {
-   "n": 80,
-   "ewma": -0.3696,
-   "blocked": 23
+   "n": 20,
+   "ewma": -0.3788,
+   "blocked": 34
   }
  },
  "stats": {
-  "trades": 1209,
-  "wins": 452,
-  "losses": 757,
-  "pnl": -182.11719920525815
+  "trades": 1331,
+  "wins": 503,
+  "losses": 828,
+  "pnl": -208.69796181476073
  },
- "updated": 1797226729893
+ "updated": 1797288337866
 }
