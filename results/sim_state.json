@@ -1,68 +1,68 @@
 {
- "equity": 800.7765667932255,
- "day_key": 20796,
- "day_start_equity": 809.9039496605885,
+ "equity": 817.8828007947426,
+ "day_key": 20801,
+ "day_start_equity": 817.8709556288262,
  "consec_losses": 4,
- "paused_until": 1796811660000,
+ "paused_until": 1796960100000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
-  "baseline|range": {
-   "n": 311,
-   "ewma": -0.5536,
-   "blocked": 10
-  },
   "trend_follow|trend_down": {
-   "n": 206,
-   "ewma": -0.6336,
-   "blocked": 3
+   "n": 250,
+   "ewma": -0.4834,
+   "blocked": 22
   },
   "baseline|trend_down": {
-   "n": 168,
-   "ewma": -0.4369,
-   "blocked": 0
+   "n": 184,
+   "ewma": -0.4263,
+   "blocked": 13
   },
-  "trend_follow|trend_up": {
-   "n": 132,
-   "ewma": -0.4345,
-   "blocked": 38
+  "baseline|range": {
+   "n": 269,
+   "ewma": -0.359,
+   "blocked": 10
   },
   "baseline|trend_up": {
-   "n": 147,
-   "ewma": -0.4693,
-   "blocked": 1
+   "n": 97,
+   "ewma": -0.61,
+   "blocked": 22
+  },
+  "trend_follow|trend_up": {
+   "n": 94,
+   "ewma": -0.4726,
+   "blocked": 20
   },
   "mean_reversion|range": {
-   "n": 17,
-   "ewma": -0.5285,
-   "blocked": 12
+   "n": 106,
+   "ewma": -0.3743,
+   "blocked": 37
   },
   "baseline|volatile": {
-   "n": 15,
-   "ewma": -0.5166,
-   "blocked": 38
+   "n": 47,
+   "ewma": -0.4591,
+   "blocked": 32
   },
   "breakout|volatile": {
-   "n": 53,
-   "ewma": -0.368,
-   "blocked": 18
-  },
-  "breakout|trend_down": {
-   "n": 33,
-   "ewma": -0.5687,
-   "blocked": 2
+   "n": 13,
+   "ewma": -0.4502,
+   "blocked": 6
   },
   "breakout|trend_up": {
-   "n": 23,
-   "ewma": -0.456,
-   "blocked": 3
+   "n": 69,
+   "ewma": 0.2166,
+   "blocked": 0
+  },
+  "breakout|trend_down": {
+   "n": 80,
+   "ewma": -0.3696,
+   "blocked": 23
   }
  },
  "stats": {
-  "trades": 1105,
-  "wins": 393,
-  "losses": 712,
-  "pnl": -199.22343320677228
+  "trades": 1209,
+  "wins": 452,
+  "losses": 757,
+  "pnl": -182.11719920525815
  },
- "updated": 1796831718794
+ "updated": 1797226729893
 }
