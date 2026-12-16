@@ -687929,3 +687929,5 @@
 {"ts": "2026-12-13 06:02 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}
 {"ts": "2026-12-15 02:43 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -12.876"}
 {"ts": "2026-12-15 02:43 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}
+{"ts": "2026-12-16 02:35 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -13.061"}
+{"ts": "2026-12-16 02:35 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}

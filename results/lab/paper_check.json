@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-15 02:43 UTC",
-  "trades": 40,
+  "updated": "2026-12-16 02:35 UTC",
+  "trades": 42,
   "recorded_total": -12.76,
-  "real_total": -12.876,
-  "realism_bias": -0.116,
-  "avg_bias": -0.003,
+  "real_total": -13.061,
+  "realism_bias": -0.301,
+  "avg_bias": -0.007,
   "ambiguous": 0,
   "kind_mismatch": 2,
   "errors": 0
@@ -488,6 +488,30 @@
    "kind_real": "timeout",
    "pnl_recorded": 0.056,
    "pnl_real": 0.1348,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ETHUSDT-1796620287211",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "opened": "12-07 05:11",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.2235,
+   "pnl_real": -0.3105,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1796620287211",
+   "symbol": "BTCUSDT",
+   "side": "long",
+   "opened": "12-07 05:11",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.2238,
+   "pnl_real": 0.1259,
    "ambiguous": false,
    "match": true
   }

@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-15 02:43 UTC",
+ "ts": "2026-12-16 02:35 UTC",
  "phase": "ai_escalation",
- "steps": 4852,
+ "steps": 4853,
  "llm_used_today": 1,
  "llm_day_limit": 6,
  "queue_left": 0,
@@ -48,11 +48,11 @@
   "active_pack": "risk_reduction"
  },
  "paper_realcheck": {
-  "updated": "2026-12-15 02:43 UTC",
-  "trades": 40,
-  "real_total": -12.876,
+  "updated": "2026-12-16 02:35 UTC",
+  "trades": 42,
+  "real_total": -13.061,
   "recorded_total": -12.76,
-  "avg_bias": -0.003
+  "avg_bias": -0.007
  },
  "escalation": {
   "kind": "realism_mismatch",
