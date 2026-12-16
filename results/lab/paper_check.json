@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-16 02:35 UTC",
-  "trades": 42,
-  "recorded_total": -12.76,
-  "real_total": -13.061,
-  "realism_bias": -0.301,
-  "avg_bias": -0.007,
+  "updated": "2026-12-16 05:55 UTC",
+  "trades": 44,
+  "recorded_total": -13.161,
+  "real_total": -13.084,
+  "realism_bias": 0.077,
+  "avg_bias": 0.002,
   "ambiguous": 0,
   "kind_mismatch": 2,
   "errors": 0
@@ -512,6 +512,30 @@
    "kind_real": "timeout",
    "pnl_recorded": 0.2238,
    "pnl_real": 0.1259,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "STRKUSDT-1796619100581",
+   "symbol": "STRKUSDT",
+   "side": "long",
+   "opened": "12-07 04:51",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.3062,
+   "pnl_real": 0.6466,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "ZECUSDT-1796619100581",
+   "symbol": "ZECUSDT",
+   "side": "long",
+   "opened": "12-07 04:51",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.7073,
+   "pnl_real": -0.6695,
    "ambiguous": false,
    "match": true
   }
