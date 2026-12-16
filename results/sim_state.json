@@ -1,68 +1,68 @@
 {
- "equity": 791.3020381852384,
- "day_key": 20801,
- "day_start_equity": 798.0437268317728,
- "consec_losses": 0,
- "paused_until": 1797275760000,
+ "equity": 832.9069659425115,
+ "day_key": 20803,
+ "day_start_equity": 835.7497710772027,
+ "consec_losses": 3,
+ "paused_until": 1797390840000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
-  "baseline|trend_down": {
-   "n": 264,
-   "ewma": -0.5273,
-   "blocked": 25
+  "baseline|range": {
+   "n": 196,
+   "ewma": -0.5279,
+   "blocked": 18
   },
-  "trend_follow|trend_up": {
-   "n": 127,
-   "ewma": -0.505,
-   "blocked": 1
+  "baseline|trend_down": {
+   "n": 98,
+   "ewma": -0.3882,
+   "blocked": 6
   },
   "trend_follow|trend_down": {
-   "n": 258,
-   "ewma": -0.4428,
-   "blocked": 22
+   "n": 90,
+   "ewma": -0.4725,
+   "blocked": 4
   },
   "baseline|trend_up": {
-   "n": 106,
-   "ewma": -0.4504,
+   "n": 146,
+   "ewma": -0.3875,
+   "blocked": 39
+  },
+  "trend_follow|trend_up": {
+   "n": 61,
+   "ewma": -0.5753,
+   "blocked": 5
+  },
+  "mean_reversion|range": {
+   "n": 35,
+   "ewma": -0.5907,
    "blocked": 11
   },
   "baseline|volatile": {
-   "n": 61,
-   "ewma": -0.5598,
-   "blocked": 0
-  },
-  "baseline|range": {
-   "n": 405,
-   "ewma": -0.502,
-   "blocked": 8
-  },
-  "mean_reversion|range": {
-   "n": 20,
-   "ewma": -0.3702,
-   "blocked": 15
-  },
-  "breakout|volatile": {
-   "n": 15,
-   "ewma": -0.4457,
-   "blocked": 14
-  },
-  "breakout|trend_up": {
    "n": 55,
-   "ewma": -0.4344,
-   "blocked": 7
+   "ewma": -0.4769,
+   "blocked": 33
   },
   "breakout|trend_down": {
-   "n": 20,
-   "ewma": -0.3788,
-   "blocked": 34
+   "n": 41,
+   "ewma": -0.4322,
+   "blocked": 8
+  },
+  "breakout|volatile": {
+   "n": 33,
+   "ewma": -0.4971,
+   "blocked": 32
+  },
+  "breakout|trend_up": {
+   "n": 10,
+   "ewma": -0.4568,
+   "blocked": 17
   }
  },
  "stats": {
-  "trades": 1331,
-  "wins": 503,
-  "losses": 828,
-  "pnl": -208.69796181476073
+  "trades": 765,
+  "wins": 245,
+  "losses": 520,
+  "pnl": -167.0930340574879
  },
- "updated": 1797288337866
+ "updated": 1797430983820
 }
