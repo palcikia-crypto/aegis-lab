@@ -687938,3 +687938,7 @@
 {"ts": "2026-12-17 04:16 UTC", "event": "paper_open", "symbol": "SOXLUSDT", "side": "long", "strategy": "baseline", "detail": "equity 955.05"}
 {"ts": "2026-12-17 04:16 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -13.727"}
 {"ts": "2026-12-17 04:16 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}
+{"ts": "2026-12-17 20:46 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -14.3"}
+{"ts": "2026-12-17 20:47 UTC", "event": "data_request", "symbol": "BTCUSDT", "days": 10, "detail": "скачано при следующем бэктесте"}
+{"ts": "2026-12-17 20:47 UTC", "event": "data_request", "symbol": "ETHUSDT", "days": 10, "detail": "скачано при следующем бэктесте"}
+{"ts": "2026-12-17 20:47 UTC", "event": "plan", "detail": "Нужно улучшить систему, чтобы она стабильно обгоняла оригинал по WFO-скору. Для этого можно попробовать изменить параметры, такие как fee_edge_mult, ttl_min, ttl_max, max_concurrent, risk_per_trade, l", "queued": 2, "trigger": "realism_mismatch"}

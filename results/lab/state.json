@@ -1,9 +1,9 @@
 {
- "phase": "ai_escalation",
- "steps": 4856,
- "llm_used": 1,
+ "phase": "evaluate",
+ "steps": 4857,
+ "llm_used": 2,
  "llm_day": "20261217",
- "last_plan_ts": 1797481014154,
+ "last_plan_ts": 1797540410874,
  "baseline_ts": 1794975621027,
  "baseline": {
   "name": "baseline-оригинал",
@@ -25,7 +25,34 @@
    "spread_buffer": 0.0002
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "name": "risk_reduction_2",
+   "params": {
+    "fee_edge_mult": 3.2,
+    "ttl_min": 540,
+    "ttl_max": 720,
+    "max_concurrent": 2,
+    "risk_per_trade": 0.6,
+    "loss_streak_pause": 7
+   },
+   "module": null,
+   "note": "Снижение риска и увеличение паузы после серии проигрышей",
+   "rejected": []
+  },
+  {
+   "name": "volatility_filter",
+   "params": {
+    "vol_spike_min": 1.5
+   },
+   "module": {
+    "name": "volatility_filter",
+    "error": "нет NAME (str, snake_case)"
+   },
+   "note": "Фильтр по волатильности",
+   "rejected": []
+  }
+ ],
  "q_idx": 0,
  "best": {
   "name": "risk_reduction",
@@ -66,7 +93,7 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796877649747,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1797481014004,
+  "realism_mismatch": 1797540410726,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1797430984408,
