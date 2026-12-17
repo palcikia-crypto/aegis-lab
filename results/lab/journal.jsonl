@@ -687935,3 +687935,6 @@
 {"ts": "2026-12-16 05:55 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}
 {"ts": "2026-12-16 15:58 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -13.023"}
 {"ts": "2026-12-16 15:58 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}
+{"ts": "2026-12-17 04:16 UTC", "event": "paper_open", "symbol": "SOXLUSDT", "side": "long", "strategy": "baseline", "detail": "equity 955.05"}
+{"ts": "2026-12-17 04:16 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -13.727"}
+{"ts": "2026-12-17 04:16 UTC", "event": "plan_failed", "detail": "HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"}

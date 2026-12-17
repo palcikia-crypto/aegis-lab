@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-16 15:58 UTC",
-  "trades": 46,
-  "recorded_total": -13.587,
-  "real_total": -13.023,
-  "realism_bias": 0.564,
-  "avg_bias": 0.012,
+  "updated": "2026-12-17 04:16 UTC",
+  "trades": 48,
+  "recorded_total": -14.185,
+  "real_total": -13.727,
+  "realism_bias": 0.458,
+  "avg_bias": 0.01,
   "ambiguous": 0,
   "kind_mismatch": 2,
   "errors": 0
@@ -560,6 +560,30 @@
    "kind_real": "timeout",
    "pnl_recorded": -0.1847,
    "pnl_real": -0.031,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "STRKUSDT-1796615067217",
+   "symbol": "STRKUSDT",
+   "side": "long",
+   "opened": "12-07 03:44",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.125,
+   "pnl_real": 0.0738,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "DOGEUSDT-1796608703753",
+   "symbol": "DOGEUSDT",
+   "side": "short",
+   "opened": "12-07 01:58",
+   "status_recorded": "loss",
+   "kind_real": "loss",
+   "pnl_recorded": -0.723,
+   "pnl_real": -0.7778,
    "ambiguous": false,
    "match": true
   }
