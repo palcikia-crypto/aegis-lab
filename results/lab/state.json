@@ -1,8 +1,8 @@
 {
  "phase": "evaluate",
- "steps": 4857,
- "llm_used": 2,
- "llm_day": "20261217",
+ "steps": 4858,
+ "llm_used": 0,
+ "llm_day": "20261218",
  "last_plan_ts": 1797540410874,
  "baseline_ts": 1794975621027,
  "baseline": {
@@ -53,7 +53,7 @@
    "rejected": []
   }
  ],
- "q_idx": 0,
+ "q_idx": 1,
  "best": {
   "name": "risk_reduction",
   "score": 5.212,
@@ -93,7 +93,7 @@
   "lab_paper_drift": 1795317820514,
   "hunt_sterile": 1796877649747,
   "ml_weak": 1795951883450,
-  "realism_mismatch": 1797540410726,
+  "realism_mismatch": 1797555865749,
   "deep_scan_fail": 1796405666932
  },
  "ml_seen_ts": 1797430984408,

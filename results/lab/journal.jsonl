@@ -687942,3 +687942,7 @@
 {"ts": "2026-12-17 20:47 UTC", "event": "data_request", "symbol": "BTCUSDT", "days": 10, "detail": "скачано при следующем бэктесте"}
 {"ts": "2026-12-17 20:47 UTC", "event": "data_request", "symbol": "ETHUSDT", "days": 10, "detail": "скачано при следующем бэктесте"}
 {"ts": "2026-12-17 20:47 UTC", "event": "plan", "detail": "Нужно улучшить систему, чтобы она стабильно обгоняла оригинал по WFO-скору. Для этого можно попробовать изменить параметры, такие как fee_edge_mult, ttl_min, ttl_max, max_concurrent, risk_per_trade, l", "queued": 2, "trigger": "realism_mismatch"}
+{"ts": "2026-12-18 01:04 UTC", "event": "paper_open", "symbol": "ETHUSDT", "side": "long", "strategy": "baseline", "detail": "equity 956.0"}
+{"ts": "2026-12-18 01:04 UTC", "event": "paper_open", "symbol": "SOXLUSDT", "side": "long", "strategy": "baseline", "detail": "equity 956.0"}
+{"ts": "2026-12-18 01:04 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -13.312"}
+{"ts": "2026-12-18 01:04 UTC", "event": "failed", "name": "risk_reduction_2", "detail": "недостаточно трейдов или противоречивые чанки", "score": -1000000000.0, "pnl": -6.6}

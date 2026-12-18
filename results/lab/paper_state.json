@@ -1,11 +1,80 @@
 {
  "equity": 955.9951207814867,
- "day_key": 20804,
- "day_start_equity": 955.0489007271707,
+ "day_key": 20805,
+ "day_start_equity": 955.9951207814867,
  "consec_losses": 0,
  "paused_until": 1796542739120,
  "halted_until": 0,
- "positions": [],
+ "positions": [
+  {
+   "id": "ETHUSDT-1797555865075",
+   "symbol": "ETHUSDT",
+   "side": "long",
+   "entry": 1454.07,
+   "dist": 7.1535,
+   "rr": 1.8,
+   "tp": 1466.9463,
+   "sl": 1446.9165,
+   "qty": 0.07,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1797555865075,
+   "expires_ts": 1797556585075,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 1454.07,
+    "ema_fast": 1452.623778,
+    "ema_slow": 1450.87,
+    "momentum": 4.43,
+    "vol_spike": 1.293,
+    "atr15": 10.219286,
+    "rsi14": 72.39,
+    "bb_z": 1.367,
+    "don_hi": 1496.68,
+    "don_lo": 1429.33,
+    "adx15": 31.88,
+    "atr_pct": 0.234,
+    "ts": 1797555780000
+   }
+  },
+  {
+   "id": "SOXLUSDT-1797555865075",
+   "symbol": "SOXLUSDT",
+   "side": "long",
+   "entry": 42.64,
+   "dist": 0.4305,
+   "rr": 1.8,
+   "tp": 43.4149,
+   "sl": 42.2095,
+   "qty": 1.453,
+   "risk": 0.7,
+   "ttl": 720,
+   "opened_ts": 1797555865075,
+   "expires_ts": 1797556585075,
+   "status": "open",
+   "source": "lab-paper",
+   "strategy": "baseline",
+   "regime": "trend_up",
+   "features": {
+    "close": 42.64,
+    "ema_fast": 42.573333,
+    "ema_slow": 42.444762,
+    "momentum": 0.26,
+    "vol_spike": 1.368,
+    "atr15": 0.615,
+    "rsi14": 66.04,
+    "bb_z": 1.304,
+    "don_hi": 45.81,
+    "don_lo": 40.83,
+    "adx15": 25.43,
+    "atr_pct": 0.362,
+    "ts": 1797555780000
+   }
+  }
+ ],
  "adapt": {
   "baseline|range": {
    "n": 112,
@@ -54,5 +123,5 @@
   "losses": 215,
   "pnl": -44.004879218513985
  },
- "updated": 1797540409953
+ "updated": 1797555865075
 }

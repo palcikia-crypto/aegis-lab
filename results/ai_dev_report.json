@@ -1,58 +1,6 @@
 {
- "ts": "2026-12-17 20:46:24 UTC",
- "ok": true,
- "latency_s": 6.3,
- "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "thoughts": "Система торгуется с незначительными убытками, последние сделки завершились с убытками. Необходимо проанализировать параметры и стратегии, чтобы найти причину убытков и оптимизировать систему.",
- "params_applied": [
-  {
-   "param": "fee_edge_mult",
-   "value": 2.5,
-   "reason": "Увеличить fee_edge_mult для снижения количества сделок с низкой прибылью"
-  },
-  {
-   "param": "vol_spike_min",
-   "value": 1.7,
-   "reason": "Увеличить vol_spike_min для фильтрации слабых сигналов"
-  }
- ],
- "experiments": [
-  {
-   "name": "baseline (текущий)",
-   "params": {},
-   "score": -1000000000.0,
-   "trades": 122,
-   "wr": 34.4,
-   "pnl": -22.62
-  },
-  {
-   "name": "exp1",
-   "params": {
-    "fee_edge_mult": 2.5,
-    "vol_spike_min": 1.7
-   },
-   "score": -1000000000.0,
-   "trades": 114,
-   "wr": 35.1,
-   "pnl": -19.81
-  },
-  {
-   "name": "exp2",
-   "params": {
-    "atr_k": 0.9,
-    "rr": 2.2
-   },
-   "score": -1000000000.0,
-   "trades": 183,
-   "wr": 27.9,
-   "pnl": -34.93
-  }
- ],
- "experiment_applied": [],
- "module": {
-  "ok": false,
-  "error": "нет NAME (str, snake_case)",
-  "purpose": "Фильтрация сигналов на основе объема и импульса"
- },
- "modules_active": 0
+ "ts": "2026-12-18 01:04:24 UTC",
+ "ok": false,
+ "latency_s": 0.5,
+ "error": "HTTP Error 429: Too Many Requests"
 }
