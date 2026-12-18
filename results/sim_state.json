@@ -1,68 +1,68 @@
 {
- "equity": 832.9069659425115,
- "day_key": 20803,
- "day_start_equity": 835.7497710772027,
- "consec_losses": 3,
- "paused_until": 1797390840000,
+ "equity": 839.6871015788035,
+ "day_key": 20805,
+ "day_start_equity": 840.6028569142624,
+ "consec_losses": 5,
+ "paused_until": 1797517380000,
  "halted_until": 0,
  "positions": [],
  "adapt": {
   "baseline|range": {
-   "n": 196,
-   "ewma": -0.5279,
-   "blocked": 18
-  },
-  "baseline|trend_down": {
-   "n": 98,
-   "ewma": -0.3882,
-   "blocked": 6
-  },
-  "trend_follow|trend_down": {
-   "n": 90,
-   "ewma": -0.4725,
-   "blocked": 4
-  },
-  "baseline|trend_up": {
-   "n": 146,
-   "ewma": -0.3875,
-   "blocked": 39
-  },
-  "trend_follow|trend_up": {
-   "n": 61,
-   "ewma": -0.5753,
-   "blocked": 5
-  },
-  "mean_reversion|range": {
-   "n": 35,
-   "ewma": -0.5907,
-   "blocked": 11
+   "n": 191,
+   "ewma": -0.3647,
+   "blocked": 7
   },
   "baseline|volatile": {
-   "n": 55,
-   "ewma": -0.4769,
-   "blocked": 33
+   "n": 54,
+   "ewma": -0.1657,
+   "blocked": 0
   },
-  "breakout|trend_down": {
+  "mean_reversion|range": {
+   "n": 40,
+   "ewma": -0.4518,
+   "blocked": 28
+  },
+  "baseline|trend_up": {
    "n": 41,
-   "ewma": -0.4322,
-   "blocked": 8
+   "ewma": -0.3719,
+   "blocked": 6
+  },
+  "baseline|trend_down": {
+   "n": 81,
+   "ewma": -0.4702,
+   "blocked": 39
+  },
+  "trend_follow|trend_down": {
+   "n": 84,
+   "ewma": -0.5115,
+   "blocked": 12
+  },
+  "trend_follow|trend_up": {
+   "n": 148,
+   "ewma": -0.4066,
+   "blocked": 10
   },
   "breakout|volatile": {
-   "n": 33,
-   "ewma": -0.4971,
-   "blocked": 32
+   "n": 59,
+   "ewma": -0.3732,
+   "blocked": 18
+  },
+  "breakout|trend_down": {
+   "n": 28,
+   "ewma": -0.4518,
+   "blocked": 0
   },
   "breakout|trend_up": {
-   "n": 10,
-   "ewma": -0.4568,
-   "blocked": 17
+   "n": 53,
+   "ewma": -0.3745,
+   "blocked": 6
   }
  },
  "stats": {
-  "trades": 765,
-  "wins": 245,
-  "losses": 520,
-  "pnl": -167.0930340574879
+  "trades": 779,
+  "wins": 262,
+  "losses": 517,
+  "pnl": -160.31289842119648
  },
- "updated": 1797430983820
+ "updated": 1797585373537
 }
