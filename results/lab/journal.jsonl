@@ -687949,3 +687949,6 @@
 {"ts": "2026-12-19 03:28 UTC", "event": "paper_open", "symbol": "SOLUSDT", "side": "long", "strategy": "baseline", "detail": "equity 955.0"}
 {"ts": "2026-12-19 03:28 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -14.662"}
 {"ts": "2026-12-19 03:28 UTC", "event": "module_rejected", "name": "volatility_filter", "detail": "нет NAME (str, snake_case)"}
+{"ts": "2026-12-19 04:10 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -14.833"}
+{"ts": "2026-12-19 04:10 UTC", "event": "data_request", "symbol": "BTCUSDT", "days": 30, "detail": "скачано при следующем бэктесте"}
+{"ts": "2026-12-19 04:10 UTC", "event": "plan", "detail": "Система испытывает трудности с обгонкой оригинала по WFO-скору, и необходимо найти способы улучшения. Проскальзывание и комиссии негативно влияют на результаты. Можно попробовать изменить параметры, с", "queued": 1, "trigger": "realism_drift"}

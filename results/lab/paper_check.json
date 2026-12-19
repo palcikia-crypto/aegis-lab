@@ -1,11 +1,11 @@
 {
  "summary": {
-  "updated": "2026-12-19 03:28 UTC",
-  "trades": 54,
-  "recorded_total": -13.991,
-  "real_total": -14.662,
-  "realism_bias": -0.671,
-  "avg_bias": -0.012,
+  "updated": "2026-12-19 04:10 UTC",
+  "trades": 56,
+  "recorded_total": -14.077,
+  "real_total": -14.833,
+  "realism_bias": -0.757,
+  "avg_bias": -0.014,
   "ambiguous": 0,
   "kind_mismatch": 3,
   "errors": 0
@@ -656,6 +656,30 @@
    "kind_real": "loss",
    "pnl_recorded": -0.6429,
    "pnl_real": -0.632,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "SOLUSDT-1797650926456",
+   "symbol": "SOLUSDT",
+   "side": "long",
+   "opened": "12-19 03:28",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": -0.2265,
+   "pnl_real": -0.2265,
+   "ambiguous": false,
+   "match": true
+  },
+  {
+   "id": "BTCUSDT-1796601051558",
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "opened": "12-06 23:50",
+   "status_recorded": "timeout",
+   "kind_real": "timeout",
+   "pnl_recorded": 0.1411,
+   "pnl_real": 0.0555,
    "ambiguous": false,
    "match": true
   }

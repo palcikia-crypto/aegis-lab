@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-19 03:28 UTC",
+ "ts": "2026-12-19 04:10 UTC",
  "phase": "evaluate",
- "steps": 4859,
- "llm_used_today": 0,
+ "steps": 4860,
+ "llm_used_today": 1,
  "llm_day_limit": 6,
- "queue_left": 0,
+ "queue_left": 1,
  "checkpoints": 1,
  "baseline": {
   "score": -1000000000.0,
@@ -22,8 +22,7 @@
  },
  "promoted": [],
  "last": {
-  "evaluated": 0,
-  "paper_opened": 1
+  "planned": true
  },
  "patterns": {
   "count": 0,
@@ -41,22 +40,22 @@
   "trades_best": 146
  },
  "paper": {
-  "equity": 955.0,
-  "trades": 368,
+  "equity": 954.78,
+  "trades": 369,
   "wins": 151,
-  "pnl": -45.0,
-  "open": 1,
+  "pnl": -45.22,
+  "open": 0,
   "active_pack": "risk_reduction"
  },
  "paper_realcheck": {
-  "updated": "2026-12-19 03:28 UTC",
-  "trades": 54,
-  "real_total": -14.662,
-  "recorded_total": -13.991,
-  "avg_bias": -0.012
+  "updated": "2026-12-19 04:10 UTC",
+  "trades": 56,
+  "real_total": -14.833,
+  "recorded_total": -14.077,
+  "avg_bias": -0.014
  },
  "escalation": {
-  "kind": "realism_mismatch",
-  "llm_used": 0
+  "kind": "realism_drift",
+  "llm_used": 1
  }
 }
