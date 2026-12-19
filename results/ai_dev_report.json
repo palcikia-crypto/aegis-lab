@@ -1,6 +1,65 @@
 {
- "ts": "2026-12-18 01:04:24 UTC",
- "ok": false,
- "latency_s": 0.5,
- "error": "HTTP Error 429: Too Many Requests"
+ "ts": "2026-12-19 03:28:17 UTC",
+ "ok": true,
+ "latency_s": 9.5,
+ "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+ "thoughts": "Система показывает незначительные убытки, и последовательные проигрыши привели к временной паузе. Необходимо проанализировать параметры и стратегии, чтобы найти причину убытков и оптимизировать систему.",
+ "params_applied": [
+  {
+   "param": "fee_edge_mult",
+   "value": 2.8,
+   "reason": "увеличить fee_edge_mult для снижения убытков"
+  },
+  {
+   "param": "vol_spike_min",
+   "value": 1.6,
+   "reason": "повысить порог волатильности для входа в сделку"
+  }
+ ],
+ "experiments": [
+  {
+   "name": "baseline (текущий)",
+   "params": {},
+   "score": -1000000000.0,
+   "trades": 120,
+   "wr": 25.8,
+   "pnl": -24.36
+  },
+  {
+   "name": "exp1",
+   "params": {
+    "fee_edge_mult": 2.8,
+    "vol_spike_min": 1.6
+   },
+   "score": -1000000000.0,
+   "trades": 84,
+   "wr": 21.4,
+   "pnl": -20.5
+  },
+  {
+   "name": "exp2",
+   "params": {
+    "atr_k": 0.9,
+    "rr": 2.2
+   },
+   "score": -1000000000.0,
+   "trades": 141,
+   "wr": 24.8,
+   "pnl": -26.2
+  },
+  {
+   "name": "exp3",
+   "params": {
+    "ttl_min": 540,
+    "ttl_max": 720
+   },
+   "score": -1000000000.0,
+   "trades": 113,
+   "wr": 39.8,
+   "pnl": -13.48
+  }
+ ],
+ "experiment_applied": [],
+ "module": null,
+ "modules_active": 0
 }

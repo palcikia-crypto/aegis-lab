@@ -687946,3 +687946,6 @@
 {"ts": "2026-12-18 01:04 UTC", "event": "paper_open", "symbol": "SOXLUSDT", "side": "long", "strategy": "baseline", "detail": "equity 956.0"}
 {"ts": "2026-12-18 01:04 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -13.312"}
 {"ts": "2026-12-18 01:04 UTC", "event": "failed", "name": "risk_reduction_2", "detail": "недостаточно трейдов или противоречивые чанки", "score": -1000000000.0, "pnl": -6.6}
+{"ts": "2026-12-19 03:28 UTC", "event": "paper_open", "symbol": "SOLUSDT", "side": "long", "strategy": "baseline", "detail": "equity 955.0"}
+{"ts": "2026-12-19 03:28 UTC", "event": "paper_realcheck", "checked": 2, "match_rate": null, "detail": "lab-paper real_total -14.662"}
+{"ts": "2026-12-19 03:28 UTC", "event": "module_rejected", "name": "volatility_filter", "detail": "нет NAME (str, snake_case)"}
